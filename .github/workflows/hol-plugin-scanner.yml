@@ -16,7 +16,11 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: HOL Plugin Scanner
-        uses: hashgraph-online/ai-plugin-scanner-action@b4ca70a7342b42e712df83f832b464110cb81f18 # v1
+        # v1.2.821 pins plugin-scanner 3.61.0. The older pin asked PyPI for
+        # 2.0.987, which is no longer published, so the job died during
+        # `pip install` on every push without ever scanning anything — an
+        # upstream version bump, not a finding about this repository.
+        uses: hashgraph-online/ai-plugin-scanner-action@6ed3f34b07bbd674da934c532cc7473ab6365d29 # v1.2.821
         with:
           plugin_dir: "."
           mode: scan
