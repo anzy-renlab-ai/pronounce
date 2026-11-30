@@ -1991,3 +1991,6 @@ Inkling 2 Mini | /ˈɪŋklɪŋ ˈtuː ˈmɪni/ | INK ling too mini | product | c
 Nvidia | /ɛnˈvɪdiə/ | en VID ee uh | product | community-consensus | https://en.wikipedia.org/wiki/Nvidia
 NeuG | /ˈnuː ˈdʒiː/ | new gee | product | creator-clarified | https://github.com/alibaba/neug
 Jiff | /dʒɪf/ | jif | project | creator-clarified | https://burntsushi.net/jiff/
+Ternary Bonsai | /ˌbɑːnˈsaɪ/ | bahn SIGH | product | contested | https://dictionary.cambridge.org/us/pronunciation/english/bonsai
+Kandinsky | /kænˈdɪnski/ | kan DIN skee | product | community-consensus | https://en.wikipedia.org/wiki/Wassily_Kandinsky
+Heretic | /ˈhɛrətɪk/ | HAIR uh tik | tool | community-consensus | https://dictionary.cambridge.org/us/pronunciation/english/heretic

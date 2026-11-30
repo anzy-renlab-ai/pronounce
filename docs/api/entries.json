@@ -29833,5 +29833,50 @@
   "audio_url": "https://pronounce.renlab.ai/audio/jiff.mp3",
   "url": "https://pronounce.renlab.ai/word/jiff",
   "date_modified": "2026-11-27"
+},
+{
+  "word": "Ternary Bonsai",
+  "ipa": "/ˌbɑːnˈsaɪ/",
+  "respelling_us": "bahn SIGH",
+  "alt_ipa": ["/ˈbɑːnsaɪ/"],
+  "alt_respelling_us": ["BAHN sigh"],
+  "source_url": "https://dictionary.cambridge.org/us/pronunciation/english/bonsai",
+  "source_label": "Cambridge Dictionary (US), headword bonsai",
+  "category": "product",
+  "confidence": "contested",
+  "notes": "prism-ml's 1.58-bit model line; 2.5 27B reached 542 points on Hacker News on 2026-11-24 and the GGUF card counted 554,000 downloads the following week. The name is the plant, and the two dictionaries split on stress: Cambridge US puts it on the second syllable (bahn-SIGH), the Wikipedia lead on the first (BON-sigh). Both are on the row.",
+  "audio_url": "https://pronounce.renlab.ai/audio/ternary-bonsai.mp3",
+  "url": "https://pronounce.renlab.ai/word/ternary-bonsai",
+  "date_modified": "2026-11-30"
+},
+{
+  "word": "Kandinsky",
+  "ipa": "/kænˈdɪnski/",
+  "respelling_us": "kan DIN skee",
+  "alt_ipa": [],
+  "alt_respelling_us": [],
+  "source_url": "https://en.wikipedia.org/wiki/Wassily_Kandinsky",
+  "source_label": "Wikipedia, Wassily Kandinsky (lead IPAc-en and respell)",
+  "category": "product",
+  "confidence": "community-consensus",
+  "notes": "The image-model family named after the painter. The Wikipedia lead spells the surname out: kan-DIN-skee, stress on the middle syllable. The trap is the first syllable, which is kan, not KAN-din-sky with even beats. Kandinsky-ImageSR-2.0 was published on 2026-11-24.",
+  "audio_url": "https://pronounce.renlab.ai/audio/kandinsky.mp3",
+  "url": "https://pronounce.renlab.ai/word/kandinsky",
+  "date_modified": "2026-11-30"
+},
+{
+  "word": "Heretic",
+  "ipa": "/ˈhɛrətɪk/",
+  "respelling_us": "HAIR uh tik",
+  "alt_ipa": [],
+  "alt_respelling_us": [],
+  "source_url": "https://dictionary.cambridge.org/us/pronunciation/english/heretic",
+  "source_label": "Cambridge Dictionary (US), headword heretic",
+  "category": "tool",
+  "confidence": "community-consensus",
+  "notes": "p-e-w's training-free model-modification tool, archived on 2026-11-28 at 43,900 stars after its Farewell issue took 1,136 points on Hacker News. The English word carries the stress on the first syllable (HAIR-uh-tik); her-ET-ik is the usual misreading.",
+  "audio_url": "https://pronounce.renlab.ai/audio/heretic.mp3",
+  "url": "https://pronounce.renlab.ai/word/heretic",
+  "date_modified": "2026-11-30"
 }
 ]

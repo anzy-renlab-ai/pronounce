@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.45.0 — 2026-11-30
+
+**A 1.58-bit model, a painter's name and an archived heretic.** 3 new entries (1,992 total): Ternary Bonsai, Kandinsky, Heretic.
+
+- **Ternary Bonsai** /ˌbɑːnˈsaɪ/ "bahn SIGH" — prism-ml's 1.58-bit model line. 2.5 27B took 542 points on Hacker News on 2026-11-24, and its GGUF card had passed 554,000 downloads by 11-30. `contested`: Cambridge US stresses the second syllable and the Wikipedia lead the first, so both readings are on the row.
+- **Kandinsky** /kænˈdɪnski/ "kan DIN skee" — the image-model family named after the painter, whose Wikipedia lead respells the surname itself. A standing hole rather than this week's news; ImageSR-2.0 on 11-24 put the name back in the feeds.
+- **Heretic** /ˈhɛrətɪk/ "HAIR uh tik" — p-e-w's training-free model-modification tool, archived on 2026-11-28 at 43,900 stars after its Farewell issue reached 1,136 points on Hacker News. The usual misreading is "her-ET-ik".
+- Rejected after reading their pages: **Tabernetes** (222 points on 11-27; no page states the reading and the comments disagree), **Unkernel** and **Luciole** (transparent compound and a typeface), **Raon** (Korean model, no stated reading), **Google Antigravity** (plain English, nothing to cite), **Abliteration** (no reachable IPA source).
+
 ## v2.44.0 — 2026-11-27
 
 **A Rust library's own author settled how to say its name.** 1 new entry (1,989 total): Jiff.

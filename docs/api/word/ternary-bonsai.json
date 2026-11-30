@@ -1,0 +1,15 @@
+{
+  "word": "Ternary Bonsai",
+  "ipa": "/ˌbɑːnˈsaɪ/",
+  "respelling_us": "bahn SIGH",
+  "alt_ipa": ["/ˈbɑːnsaɪ/"],
+  "alt_respelling_us": ["BAHN sigh"],
+  "source_url": "https://dictionary.cambridge.org/us/pronunciation/english/bonsai",
+  "source_label": "Cambridge Dictionary (US), headword bonsai",
+  "category": "product",
+  "confidence": "contested",
+  "notes": "prism-ml's 1.58-bit model line; 2.5 27B reached 542 points on Hacker News on 2026-11-24 and the GGUF card counted 554,000 downloads the following week. The name is the plant, and the two dictionaries split on stress: Cambridge US puts it on the second syllable (bahn-SIGH), the Wikipedia lead on the first (BON-sigh). Both are on the row.",
+  "audio_url": "https://pronounce.renlab.ai/audio/ternary-bonsai.mp3",
+  "url": "https://pronounce.renlab.ai/word/ternary-bonsai",
+  "date_modified": "2026-11-30"
+}
