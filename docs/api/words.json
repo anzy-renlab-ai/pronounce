@@ -1994,5 +1994,7 @@
   {"word": "Gemini 4 Oxygen", "slug": "gemini-4-oxygen", "category": "product", "confidence": "community-consensus"},
   {"word": "Gemini 4 Krypton", "slug": "gemini-4-krypton", "category": "product", "confidence": "community-consensus"},
   {"word": "Gemini 4 Helium", "slug": "gemini-4-helium", "category": "product", "confidence": "community-consensus"},
-  {"word": "Gemini 4 Cobalt", "slug": "gemini-4-cobalt", "category": "product", "confidence": "community-consensus"}
+  {"word": "Gemini 4 Cobalt", "slug": "gemini-4-cobalt", "category": "product", "confidence": "community-consensus"},
+  {"word": "Mica", "slug": "mica", "category": "cs-term", "confidence": "community-consensus"},
+  {"word": "Ternary", "slug": "ternary", "category": "cs-term", "confidence": "community-consensus"}
 ]

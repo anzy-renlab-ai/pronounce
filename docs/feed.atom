@@ -7,20 +7,6 @@
   <updated>2026-11-30T00:00:00Z</updated>
   <subtitle>How engineers actually pronounce project / product / jargon names. Community-maintained.</subtitle>
   <entry>
-    <title>.htaccess — aitch tee access</title>
-    <link href="https://pronounce.renlab.ai/word/.htaccess"/>
-    <id>https://pronounce.renlab.ai/word/.htaccess</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>.htaccess is pronounced "aitch tee access" (/ˌeɪtʃ tiː ˈæksɛs/). Read as the hidden filename it is: 'H-T-access' /eɪtʃ tiː æksɛs/. The leading dot is never spoken, and the T is always there — 'aitch-access' drops a letter.</summary>
-  </entry>
-  <entry>
-    <title>Unix — YOO niks</title>
-    <link href="https://pronounce.renlab.ai/word/unix"/>
-    <id>https://pronounce.renlab.ai/word/unix</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>Unix is pronounced "YOO niks" (/ˈjuːnɪks/). YOO-niks — first-syllable stress, from the Wikipedia lead's /ˈjuːnɪks/ and respelling 'YOO-niks'; the trademark form is UNIX. Not 'you-NIX'. Originally UNICS, a pun on MULTICS. A ~47k-question Stack Overflow tag the dictionary could not answer.</summary>
-  </entry>
-  <entry>
     <title>pdf — pee dee EF</title>
     <link href="https://pronounce.renlab.ai/word/pdf"/>
     <id>https://pronounce.renlab.ai/word/pdf</id>
@@ -180,5 +166,19 @@
     <id>https://pronounce.renlab.ai/word/gemini-4-cobalt</id>
     <updated>2026-11-30T00:00:00Z</updated>
     <summary>Gemini 4 Cobalt is pronounced "jem in eye four KOH bahlt" (/ˈdʒɛmɪnaɪ ˈfɔːr ˈkoʊbɑːlt/). A preview identifier, models/gemini-cobalt-thinking-preview-001, was reported in Google AI Studio after Neon shipped; Google has not announced it. The reading is the element's: KOH-bahlt in US English, with the second syllable unstressed — not ko-BALT.</summary>
+  </entry>
+  <entry>
+    <title>Mica — MY kuh</title>
+    <link href="https://pronounce.renlab.ai/word/mica"/>
+    <id>https://pronounce.renlab.ai/word/mica</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>Mica is pronounced "MY kuh" (/ˈmaɪkə/). The Windows 11 / Fluent Design material drawn behind window backgrounds: "MY-kuh", two syllables. Not "MEE-kuh". Cambridge US and Dictionary.com both give /ˈmaɪkə/. Three of the week's fastest-growing new GitHub repos are Mica customizers (a backdrop tool, an Explorer blur tool, a DWM glass tool), and the name is only ever written, never said.</summary>
+  </entry>
+  <entry>
+    <title>Ternary — TUR nuh ree</title>
+    <link href="https://pronounce.renlab.ai/word/ternary"/>
+    <id>https://pronounce.renlab.ai/word/ternary</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>Ternary is pronounced "TUR nuh ree" (/ˈtɜːrnəri/). First-syllable stress, three syllables: TUR-nuh-ree, with a short final i. The trap is "ter-NAIR-ee", which moves the stress onto a syllable English does not stress. Shared vocabulary this week on both sides of the field: the ternary operator (?:) in code, and ternary quantization for 1.58-bit models — the Ternary Bonsai row is the product named after it.</summary>
   </entry>
 </feed>

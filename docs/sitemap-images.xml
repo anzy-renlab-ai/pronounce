@@ -7984,4 +7984,12 @@
     <image:image><image:loc>https://pronounce.renlab.ai/og/gemini-4-cobalt.png</image:loc><image:caption>How to pronounce Gemini 4 Cobalt — OG card</image:caption></image:image>
     <image:image><image:loc>https://pronounce.renlab.ai/badge/gemini-4-cobalt.svg</image:loc><image:caption>Pronunciation badge for Gemini 4 Cobalt</image:caption></image:image>
   </url>
+  <url><loc>https://pronounce.renlab.ai/word/mica</loc>
+    <image:image><image:loc>https://pronounce.renlab.ai/og/mica.png</image:loc><image:caption>How to pronounce Mica — OG card</image:caption></image:image>
+    <image:image><image:loc>https://pronounce.renlab.ai/badge/mica.svg</image:loc><image:caption>Pronunciation badge for Mica</image:caption></image:image>
+  </url>
+  <url><loc>https://pronounce.renlab.ai/word/ternary</loc>
+    <image:image><image:loc>https://pronounce.renlab.ai/og/ternary.png</image:loc><image:caption>How to pronounce Ternary — OG card</image:caption></image:image>
+    <image:image><image:loc>https://pronounce.renlab.ai/badge/ternary.svg</image:loc><image:caption>Pronunciation badge for Ternary</image:caption></image:image>
+  </url>
 </urlset>

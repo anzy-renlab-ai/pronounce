@@ -1998,3 +1998,5 @@ Gemini 4 Oxygen | /ˈdʒɛmɪnaɪ ˈfɔːr ˈɑːksɪdʒən/ | jem in eye four A
 Gemini 4 Krypton | /ˈdʒɛmɪnaɪ ˈfɔːr ˈkrɪptɑːn/ | jem in eye four KRIP tahn | product | community-consensus | https://dictionary.cambridge.org/us/pronunciation/english/krypton
 Gemini 4 Helium | /ˈdʒɛmɪnaɪ ˈfɔːr ˈhiːliəm/ | jem in eye four HEE lee um | product | community-consensus | https://dictionary.cambridge.org/us/pronunciation/english/helium
 Gemini 4 Cobalt | /ˈdʒɛmɪnaɪ ˈfɔːr ˈkoʊbɑːlt/ | jem in eye four KOH bahlt | product | community-consensus | https://dictionary.cambridge.org/us/pronunciation/english/cobalt
+Mica | /ˈmaɪkə/ | MY kuh | cs-term | community-consensus | https://dictionary.cambridge.org/us/pronunciation/english/mica
+Ternary | /ˈtɜːrnəri/ | TUR nuh ree | cs-term | community-consensus | https://www.dictionary.com/browse/ternary

@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.47.0 — 2026-11-30
+
+**Two words the week's front page only ever shows written.** 2 new entries (1,998 total): Mica, Ternary.
+
+- **Mica** /ˈmaɪkə/ "MY-kuh" — the Windows 11 material the Fluent Design system draws behind window backgrounds. Three of the week's fastest-growing new GitHub repos are Mica customizers (a backdrop tool, an Explorer blur tool, a DWM glass tool), which is where most people meet the word — in a lowercase commit message, never out loud. It is two syllables with a long i, not "MEE-kuh"; Cambridge US and Dictionary.com agree on /ˈmaɪkə/.
+- **Ternary** /ˈtɜːrnəri/ "TUR-nuh-ree" — vocabulary both halves of the field used this week: the ternary operator in code, and ternary quantization for 1.58-bit models, the family the `Ternary Bonsai` row is named for. Stress falls on the first syllable and the last is a short i; "ter-NAIR-ee" moves the stress onto a syllable English does not stress. Dictionary.com's US entry is the citation.
+- Rejected after reading their pages: **Ladybird** (the browser's alpha was the week's big launch, but the reading is its spelling), **Stalwart** (an ordinary English word and its maker states no reading), **Cogentic**, **Unkernel**, **Reloc**, **Captae**, **kelvaroq**, **ohmwork**, **waifu2x** (no page states a reading — `waifu2x` in particular has no citable entry in any reachable dictionary).
+
 ## v2.46.0 — 2026-11-30
 
 **The next four element names, ready before Google says them.** 4 new entries (1,996 total): Gemini 4 Oxygen, Krypton, Helium, Cobalt.
