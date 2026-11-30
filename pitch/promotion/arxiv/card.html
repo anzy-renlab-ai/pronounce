@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<title>arxiv card</title>
+<style>
+  :root { --ink:#f5f2ea; --dim:#9aa3ad; --accent:#7adfbb; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:100%; height:100vh; overflow:hidden; background:#0d1117; }
+  body {
+    display:flex; flex-direction:column; justify-content:space-between;
+    padding:5vh 7vw; color:var(--ink); height:100vh;
+    font-family:-apple-system,"PingFang SC","Helvetica Neue",Arial,sans-serif;
+  }
+  .top { font-size:2.1vw; letter-spacing:.22em; color:var(--dim); text-transform:uppercase; }
+  .hook { font-size:3.1vw; line-height:1.5; color:var(--dim); margin-top:2.4vh; max-width:26em; }
+  .head { margin-top:4vh; }
+  .word { font-size:12.5vw; font-weight:700; letter-spacing:-.02em; line-height:1; }
+  .say  { font-size:6.2vw; font-weight:700; color:var(--accent); margin-top:2.5vh; letter-spacing:-.01em; }
+  .ipa  { font-family:"SF Mono",ui-monospace,Menlo,monospace; font-size:3.1vw; color:var(--ink); opacity:.75; margin-top:2.2vh; }
+  .why  { font-size:2.9vw; line-height:1.55; margin-top:3.6vh; max-width:24em; }
+  .why b { color:var(--accent); font-weight:700; }
+  .main { flex:1 1 auto; min-height:0; display:flex; flex-direction:column; justify-content:center; }
+  .bottom { flex:0 0 auto; display:flex; justify-content:space-between; align-items:flex-end; border-top:1px solid #222a33; padding-top:2.2vh; margin-top:2vh; }
+  .url  { font-family:"SF Mono",ui-monospace,Menlo,monospace; font-size:2.5vw; color:var(--ink); letter-spacing:-.01em; }
+  .tag  { font-size:2.8vh; color:var(--dim); white-space:nowrap; }
+  .url  { white-space:nowrap; }
+</style>
+<body>
+  <div class="main">
+    <div class="top">pronounce · 1,998 条开发者发音</div>
+    <div class="hook">真的开始 deep research，谁能绕过读 paper？<br>读 paper，就一定会用到这个词。</div>
+    <div class="head">
+      <div class="word">arXiv</div>
+      <div class="say">读 archive</div>
+      <div class="ipa">/ˈɑːrkaɪv/ · AR-kive</div>
+    </div>
+    <div class="why">X 不是字母 X，是希腊字母 <b>chi</b> —— 和 Knuth 给 <b>TeX</b> 起名（X 读 "tech"）是同一个路子。arXiv 自己的项目史页面写得很清楚。不是 "arks-iv"。</div>
+  </div>
+  <div class="bottom">
+    <div class="url">pronounce.renlab.ai/word/arxiv</div>
+  </div>
+</body>
+</html>
