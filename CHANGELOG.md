@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.46.0 — 2026-11-30
+
+**The next four element names, ready before Google says them.** 4 new entries (1,996 total): Gemini 4 Oxygen, Krypton, Helium, Cobalt.
+
+- **Oxygen** and **Krypton** were reported in testing on 2026-11-20; **Helium** is the Flash-Lite name expected the week after; **Cobalt** surfaced as a preview identifier, `models/gemini-cobalt-thinking-preview-001`, in Google AI Studio after Neon shipped. None of the four has been announced, and each row's note says so.
+- The readings are the elements' own, from Cambridge US: AHK-sih-jun, KRIP-tahn, HEE-lee-um, KOH-bahlt. The traps are the ones the spellings invite — a long i in krypton, an "eye" in oxygen's second syllable, ko-BALT for cobalt.
+- The four shipped names (Argon, Carbon, Hydrogen, Neon) were already rows; these keep the dictionary level with the leaks instead of a release behind them.
+
 ## v2.45.0 — 2026-11-30
 
 **A 1.58-bit model, a painter's name and an archived heretic.** 3 new entries (1,992 total): Ternary Bonsai, Kandinsky, Heretic.

@@ -1,0 +1,15 @@
+{
+  "word": "Gemini 4 Cobalt",
+  "ipa": "/ˈdʒɛmɪnaɪ ˈfɔːr ˈkoʊbɑːlt/",
+  "respelling_us": "jem in eye four KOH bahlt",
+  "alt_ipa": [],
+  "alt_respelling_us": [],
+  "source_url": "https://dictionary.cambridge.org/us/pronunciation/english/cobalt",
+  "source_label": "Cambridge Dictionary (US), headword cobalt",
+  "category": "product",
+  "confidence": "community-consensus",
+  "notes": "A preview identifier, models/gemini-cobalt-thinking-preview-001, was reported in Google AI Studio after Neon shipped; Google has not announced it. The reading is the element's: KOH-bahlt in US English, with the second syllable unstressed — not ko-BALT.",
+  "audio_url": "https://pronounce.renlab.ai/audio/gemini-4-cobalt.mp3",
+  "url": "https://pronounce.renlab.ai/word/gemini-4-cobalt",
+  "date_modified": "2026-11-30"
+}

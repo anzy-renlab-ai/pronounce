@@ -1994,3 +1994,7 @@ Jiff | /dʒɪf/ | jif | project | creator-clarified | https://burntsushi.net/jif
 Ternary Bonsai | /ˌbɑːnˈsaɪ/ | bahn SIGH | product | contested | https://dictionary.cambridge.org/us/pronunciation/english/bonsai
 Kandinsky | /kænˈdɪnski/ | kan DIN skee | product | community-consensus | https://en.wikipedia.org/wiki/Wassily_Kandinsky
 Heretic | /ˈhɛrətɪk/ | HAIR uh tik | tool | community-consensus | https://dictionary.cambridge.org/us/pronunciation/english/heretic
+Gemini 4 Oxygen | /ˈdʒɛmɪnaɪ ˈfɔːr ˈɑːksɪdʒən/ | jem in eye four AHK sih jun | product | community-consensus | https://dictionary.cambridge.org/us/pronunciation/english/oxygen
+Gemini 4 Krypton | /ˈdʒɛmɪnaɪ ˈfɔːr ˈkrɪptɑːn/ | jem in eye four KRIP tahn | product | community-consensus | https://dictionary.cambridge.org/us/pronunciation/english/krypton
+Gemini 4 Helium | /ˈdʒɛmɪnaɪ ˈfɔːr ˈhiːliəm/ | jem in eye four HEE lee um | product | community-consensus | https://dictionary.cambridge.org/us/pronunciation/english/helium
+Gemini 4 Cobalt | /ˈdʒɛmɪnaɪ ˈfɔːr ˈkoʊbɑːlt/ | jem in eye four KOH bahlt | product | community-consensus | https://dictionary.cambridge.org/us/pronunciation/english/cobalt

@@ -7,34 +7,6 @@
   <updated>2026-11-30T00:00:00Z</updated>
   <subtitle>How engineers actually pronounce project / product / jargon names. Community-maintained.</subtitle>
   <entry>
-    <title>winapi — win A P I</title>
-    <link href="https://pronounce.renlab.ai/word/winapi"/>
-    <id>https://pronounce.renlab.ai/word/winapi</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>winapi is pronounced "win A P I" (/wɪn ˌeɪ piː ˈaɪ/). 'win ay-pee-eye': the word 'win', then three letters. Never 'why-nappy'.</summary>
-  </entry>
-  <entry>
-    <title>Delphi — DEL fy</title>
-    <link href="https://pronounce.renlab.ai/word/delphi"/>
-    <id>https://pronounce.renlab.ai/word/delphi</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>Delphi is pronounced "DEL fy" (/ˈdɛlfaɪ/). The Greek oracle, with a long i: DEL-fy /ˈdɛlfaɪ/, two syllables. Not 'del-fee'.</summary>
-  </entry>
-  <entry>
-    <title>Cordova — cor DOH vuh</title>
-    <link href="https://pronounce.renlab.ai/word/cordova"/>
-    <id>https://pronounce.renlab.ai/word/cordova</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>Cordova is pronounced "cor DOH vuh" (/kɔːrˈdoʊvə/). Stress on the middle syllable: kor-DOH-vuh /kɔːrˈdoʊvə/, named after the Spanish city.</summary>
-  </entry>
-  <entry>
-    <title>Hibernate — HIGH ber nate</title>
-    <link href="https://pronounce.renlab.ai/word/hibernate"/>
-    <id>https://pronounce.renlab.ai/word/hibernate</id>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>Hibernate is pronounced "HIGH ber nate" (/ˈhaɪbərneɪt/). The English verb, first-syllable stress: HIGH-ber-nate /ˈhaɪbərneɪt/. Not 'hih-BER-nut'.</summary>
-  </entry>
-  <entry>
     <title>.htaccess — aitch tee access</title>
     <link href="https://pronounce.renlab.ai/word/.htaccess"/>
     <id>https://pronounce.renlab.ai/word/.htaccess</id>
@@ -180,5 +152,33 @@
     <id>https://pronounce.renlab.ai/word/heretic</id>
     <updated>2026-11-30T00:00:00Z</updated>
     <summary>Heretic is pronounced "HAIR uh tik" (/ˈhɛrətɪk/). p-e-w's training-free model-modification tool, archived on 2026-11-28 at 43,900 stars after its Farewell issue took 1,136 points on Hacker News. The English word carries the stress on the first syllable (HAIR-uh-tik); her-ET-ik is the usual misreading.</summary>
+  </entry>
+  <entry>
+    <title>Gemini 4 Oxygen — jem in eye four AHK sih jun</title>
+    <link href="https://pronounce.renlab.ai/word/gemini-4-oxygen"/>
+    <id>https://pronounce.renlab.ai/word/gemini-4-oxygen</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>Gemini 4 Oxygen is pronounced "jem in eye four AHK sih jun" (/ˈdʒɛmɪnaɪ ˈfɔːr ˈɑːksɪdʒən/). The next element name in Gemini 4's lineup: reported in testing on 2026-11-20, not yet released. The reading is the element's, so it follows Cambridge: stress on the first syllable, and the second is a short i, not eye.</summary>
+  </entry>
+  <entry>
+    <title>Gemini 4 Krypton — jem in eye four KRIP tahn</title>
+    <link href="https://pronounce.renlab.ai/word/gemini-4-krypton"/>
+    <id>https://pronounce.renlab.ai/word/gemini-4-krypton</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>Gemini 4 Krypton is pronounced "jem in eye four KRIP tahn" (/ˈdʒɛmɪnaɪ ˈfɔːr ˈkrɪptɑːn/). Reported in testing alongside Oxygen on 2026-11-20 and not yet released. The reading is the element's: KRIP with a short i, then tahn — not krip-TOHN and not a long i as the spelling invites.</summary>
+  </entry>
+  <entry>
+    <title>Gemini 4 Helium — jem in eye four HEE lee um</title>
+    <link href="https://pronounce.renlab.ai/word/gemini-4-helium"/>
+    <id>https://pronounce.renlab.ai/word/gemini-4-helium</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>Gemini 4 Helium is pronounced "jem in eye four HEE lee um" (/ˈdʒɛmɪnaɪ ˈfɔːr ˈhiːliəm/). The element name reported for the Flash-Lite tier, expected the week after 2026-11-20 and not released at the time of writing. HEE-lee-um, stress on the first syllable; the trap is saying it with three even beats.</summary>
+  </entry>
+  <entry>
+    <title>Gemini 4 Cobalt — jem in eye four KOH bahlt</title>
+    <link href="https://pronounce.renlab.ai/word/gemini-4-cobalt"/>
+    <id>https://pronounce.renlab.ai/word/gemini-4-cobalt</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>Gemini 4 Cobalt is pronounced "jem in eye four KOH bahlt" (/ˈdʒɛmɪnaɪ ˈfɔːr ˈkoʊbɑːlt/). A preview identifier, models/gemini-cobalt-thinking-preview-001, was reported in Google AI Studio after Neon shipped; Google has not announced it. The reading is the element's: KOH-bahlt in US English, with the second syllable unstressed — not ko-BALT.</summary>
   </entry>
 </feed>

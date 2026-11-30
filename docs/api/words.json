@@ -1990,5 +1990,9 @@
   {"word": "Jiff", "slug": "jiff", "category": "project", "confidence": "creator-clarified"},
   {"word": "Ternary Bonsai", "slug": "ternary-bonsai", "category": "product", "confidence": "contested"},
   {"word": "Kandinsky", "slug": "kandinsky", "category": "product", "confidence": "community-consensus"},
-  {"word": "Heretic", "slug": "heretic", "category": "tool", "confidence": "community-consensus"}
+  {"word": "Heretic", "slug": "heretic", "category": "tool", "confidence": "community-consensus"},
+  {"word": "Gemini 4 Oxygen", "slug": "gemini-4-oxygen", "category": "product", "confidence": "community-consensus"},
+  {"word": "Gemini 4 Krypton", "slug": "gemini-4-krypton", "category": "product", "confidence": "community-consensus"},
+  {"word": "Gemini 4 Helium", "slug": "gemini-4-helium", "category": "product", "confidence": "community-consensus"},
+  {"word": "Gemini 4 Cobalt", "slug": "gemini-4-cobalt", "category": "product", "confidence": "community-consensus"}
 ]
