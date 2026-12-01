@@ -72,7 +72,19 @@ below came from a failure, not from theory. Read this before posting anywhere.
 - `/post/create?postType=video` and the post-list page were both empty. Do not keep
   retrying; report the account/entry limitation and stop.
 
-### 快手 / Bluesky — check the session before planning anything
+### 快手 — works, but needs a real click and ≤4 topics
+- Logged in when `cp.kuaishou.com/article/publish/video` renders the editor instead of
+  redirecting to `passport.kuaishou.com`.
+- Upload the mp4 by DataTransfer injection (the thumbnail appears within ~10s).
+- Description: the contenteditable near 作品描述. **At most 4 hashtags** — a fifth is
+  rejected with 「最多只能添加4个话题」 and the page jumps back to the top, which looks
+  exactly like a silent failure.
+- A JS `.click()` on 立即发布 / 发布 does nothing. Scroll it into view
+  (`scrollIntoView({block:'center'})`), screenshot, and click with `cliclick`.
+- A captcha may appear before publishing; it needs a human. Ask, then continue.
+- Verify on `cp.kuaishou.com/article/manage/video` — the item shows under 待发布 as 审核中.
+
+### Bluesky — check the session before planning anything
 - 快手: `cp.kuaishou.com/*` redirects to `passport.kuaishou.com/.../login` when logged
   out. Test the redirect, not the tab title.
 - Bluesky: logged in only when `[data-testid="composeFAB"]` exists; the Discover feed
