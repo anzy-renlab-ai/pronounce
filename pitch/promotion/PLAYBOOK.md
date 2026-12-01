@@ -75,12 +75,19 @@ below came from a failure, not from theory. Read this before posting anywhere.
 ### 快手 — works, but needs a real click and ≤4 topics
 - Logged in when `cp.kuaishou.com/article/publish/video` renders the editor instead of
   redirecting to `passport.kuaishou.com`.
-- Upload the mp4 by DataTransfer injection (the thumbnail appears within ~10s).
+- **The upload box only accepts a real file selection.** An injected File can make the
+  thumbnail appear, but the page clears it and no post is created — the 2026-12-01 run
+  "published" three times this way and produced nothing. Uploading here needs the OS file
+  picker (⌘⇧G → path), which does take focus; say so before doing it.
 - Description: the contenteditable near 作品描述. **At most 4 hashtags** — a fifth is
   rejected with 「最多只能添加4个话题」 and the page jumps back to the top, which looks
   exactly like a silent failure.
-- A JS `.click()` on 立即发布 / 发布 does nothing. Scroll it into view
-  (`scrollIntoView({block:'center'})`), screenshot, and click with `cliclick`.
+- A JS `.click()` on 立即发布 / 发布 does nothing, and after the real click the page can
+  take 8–10 seconds to move; the first two seconds look like a dead button. Scroll it into
+  view (`scrollIntoView({block:'center'})`), screenshot, and click with `cliclick`.
+- 作者声明 (「内容为AI生成」) exists only in the publish screen — it cannot be edited after
+  the fact. Set it before clicking 发布; the AI-labeling duty applies on Douyin and
+  WeChat Channels too.
 - A captcha may appear before publishing; it needs a human. Ask, then continue.
 - Verify on `cp.kuaishou.com/article/manage/video` — the item shows under 待发布 as 审核中.
 
