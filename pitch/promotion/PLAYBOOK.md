@@ -34,6 +34,12 @@ below came from a failure, not from theory. Read this before posting anywhere.
 - Post 1, then open `/<handle>/status/<id>`, click `[data-testid="reply"]`, insert,
   click `[data-testid="tweetButton"]`. Verify on `/<handle>/with_replies` — the thread
   page itself only lists the first two.
+- **Paragraph breaks do not survive insertion.** `insertText` with `\n\n` gets its
+  break swallowed and the text can land twice; `insertParagraph` inserts the second
+  block twice, and if the caret is still at the start (after `selectAllChildren` +
+  `deleteFromDocument`) the blocks come out reversed. Put the caret at the end with a
+  collapsed Range first, and post a single block — split length across posts of a
+  thread rather than paragraph breaks inside one.
 - X redirects `/home` to `/i/premium_sign_up` on some accounts; that is X, not us.
 
 ### 小红书 — works, but the submit button is a closed shadow DOM
