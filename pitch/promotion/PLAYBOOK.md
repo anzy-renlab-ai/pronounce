@@ -71,31 +71,37 @@ below came from a failure, not from theory. Read this before posting anywhere.
 - A plain `.click()` on the `button` whose text is 发布 works; it navigates to
   `content/manage`. Verify: the 作品 count increments and the item shows at the top.
 
-### 视频号 — not available through the web console (as of 2026-12-01)
-- `/platform/post/create` renders only the shell (`视频号 · 助手 45`), sometimes a dialog
-  「暂时无法使用该功能」 or 「切换视频号 / 取消切换」. `/platform/post/list` is equally
-  blank. There is no file input, so nothing can be uploaded or published.
-- `/post/create?postType=video` and the post-list page were both empty. Do not keep
-  retrying; report the account/entry limitation and stop.
+### 视频号 — works once you find the wujie shadow root
+- `/platform/post/create` looks like a bare shell (`视频号 · 助手 | 30`, no text, no
+  inputs) because the whole app is mounted inside `document.querySelector('wujie-app').shadowRoot`.
+  Query the shadow root, not the document: that is where `input[type=file]`, the
+  `.input-editor` description box and the buttons live.
+- Upload by DataTransfer injection into that input; a 9:16 mp4 was accepted and the
+  editor appeared with a cover preview.
+- 短标题 rejects "特殊字符" — a Chinese comma fails with 「标题包含特殊字符…逗号可用空格代替」.
+  Use a space. The 发表 button then posts and redirects to `/platform/post/list`.
+- 视频标注 → 「含AI生成内容」 is a select; click the option through
+  `.ant-select-item-option-content` (a coordinate click lands on the cover picker instead).
+- `/post/create` → `login.html` just means the session expired; the QR is normal.
 
-### 快手 — works, but needs a real click and ≤4 topics
+### 快手 — upload by injection, publish by real click
 - Logged in when `cp.kuaishou.com/article/publish/video` renders the editor instead of
   redirecting to `passport.kuaishou.com`.
-- **The upload box only accepts a real file selection.** An injected File can make the
-  thumbnail appear, but the page clears it and no post is created — the 2026-12-01 run
-  "published" three times this way and produced nothing. Uploading here needs the OS file
-  picker (⌘⇧G → path), which does take focus; say so before doing it.
+- No file input exists until the upload widget mounts; assign the File to the
+  `input[type=file]` and dispatch `change`. On 2026-12-02 a 6-second 9:16 mp4 was accepted
+  and a `blob:` video appeared in the editor; the 2026-12-01 run saw the same File cleared.
+  Retry — it is not reliably impossible.
 - Description: the contenteditable near 作品描述. **At most 4 hashtags** — a fifth is
   rejected with 「最多只能添加4个话题」 and the page jumps back to the top, which looks
   exactly like a silent failure.
-- A JS `.click()` on 立即发布 / 发布 does nothing, and after the real click the page can
-  take 8–10 seconds to move; the first two seconds look like a dead button. Scroll it into
-  view (`scrollIntoView({block:'center'})`), screenshot, and click with `cliclick`.
-- 作者声明 (「内容为AI生成」) exists only in the publish screen — it cannot be edited after
-  the fact. Set it before clicking 发布; the AI-labeling duty applies on Douyin and
-  WeChat Channels too.
+- 作者声明 → 「内容为AI生成」 is an ant select; click the option through
+  `.ant-select-item-option-content` (a coordinate click lands on the cover picker
+  instead). It cannot be edited after publishing.
+- A JS `.click()` on 发布 does nothing, and after the real click the page can take 8–10
+  seconds to move; the first two seconds look like a dead button. Scroll it into view
+  (`scrollIntoView({block:'center'})`), screenshot, and click with `cliclick`.
 - A captcha may appear before publishing; it needs a human. Ask, then continue.
-- Verify on `cp.kuaishou.com/article/manage/video` — the item shows under 待发布 as 审核中.
+- Verify on `cp.kuaishou.com/article/manage/video` — 作品 count, 审核中.
 
 ### Bluesky — check the session before planning anything
 - 快手: `cp.kuaishou.com/*` redirects to `passport.kuaishou.com/.../login` when logged
