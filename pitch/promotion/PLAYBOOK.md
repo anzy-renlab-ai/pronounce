@@ -184,6 +184,19 @@ below came from a failure, not from theory. Read this before posting anywhere.
   `change`. The drop zone runs the same check through `DragEvent('drop', {dataTransfer})`.
   The file is not the problem: `renbench-9x16.mp4` is H.264 High, yuv420p, 1080×1920, 6 s,
   161 KB, the same shape as the 12-01 video 快手 took.
+- **Keep the tab visible until the upload is done.** What worked on 2026-12-04 at 15:36:
+  the tab shown, `change` dispatched, then left in front while the status went 上传中 from
+  0% to 99% and a `video` and a cover image appeared, about 11 seconds; only then was the
+  tab switched back. The first try switched back after 0.8 s and the upload failed (three
+  requests ended with status 0 after 33 to 42 s). 重新上传 opens the file picker (a JS
+  click sends nothing) and 刷新 did nothing by a JS click or by a real one; to retry,
+  dispatch `change` again.
+- **Set 作者声明 before anything else.** With the owner at the machine the form can be
+  published the moment it looks ready: on 2026-12-04 发布 was pressed at 15:37 while the
+  hashtags were still being typed, and the post went out without 内容为AI生成. `编辑作品`
+  (`article/edit/video?workId=…`) changes the description afterwards (a JS click on its
+  发布 saves) and has no 作者声明 field. Hashtags stay plain text there; the editor turned
+  `#AI` into no chip.
 - Description: the contenteditable near 作品描述. **At most 4 hashtags** — a fifth is
   rejected with 「最多只能添加4个话题」 and the page jumps back to the top, which looks
   exactly like a silent failure.
