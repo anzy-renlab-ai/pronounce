@@ -32,7 +32,9 @@ below came from a failure, not from theory. Read this before posting anywhere.
    CGSSessionScreenIsLocked` prints 1 and `lsappinfo front` names `loginwindow` while the
    owner's screen is locked. Locked, nothing can be clicked and no QR code can be scanned. On
    2026-12-04 the 小红书 form was filled and checked at 11:36 and the screen was locked at
-   11:37. The form stayed ready in its tab and the channel was recorded as not posted.
+   11:37. The form stayed ready in its tab and the channel was recorded as not posted; the
+   owner pressed 发布 at 14:01 and it went out (also `ioreg -c IOHIDSystem`, field
+   `HIDIdleTime`, tells whether the owner is at the keyboard).
 
 ## Channel-by-channel notes
 
@@ -121,6 +123,12 @@ below came from a failure, not from theory. Read this before posting anywhere.
   Leave it off when the copy is agent-written. 公开可见 is a select, not a switch; 定时发布
   and 允许正文复制 are switches.
 - Only the publish needs the real click. Check the screen is unlocked first (rule 7).
+- **The filled form waits.** On 2026-12-04 it stood complete in its tab from 11:36 to 14:01,
+  and the owner's own click on 发布 published it. A background press does not exist: Chrome's
+  accessibility tree carries the web content of the front window only (tried 2026-12-04 with
+  `AXUIElementPerformAction`), so a button in a hidden window cannot be pressed that way.
+- After publishing the tab lands on `publish?source=&published=true`. Proof is
+  `new/note-manager`: the note is the first card, under 已发布, with 审核中 empty.
 
 ### 抖音 — works, scriptable end to end
 - Page: `creator.douyin.com/creator-micro/content/upload?default-tab=3` (发布图文).
@@ -159,13 +167,23 @@ below came from a failure, not from theory. Read this before posting anywhere.
   paragraph leaves no empty first line. 发表 by JS click worked from the hidden tab, and the
   toast said 已发表.
 
-### 快手 — upload by injection, publish by real click
+### 快手 — the upload starts only while the tab is visible; publish by real click
 - Logged in when `cp.kuaishou.com/article/publish/video` renders the editor instead of
   redirecting to `passport.kuaishou.com`.
-- No file input exists until the upload widget mounts; assign the File to the
-  `input[type=file]` and dispatch `change`. On 2026-12-02 a 6-second 9:16 mp4 was accepted
-  and a `blob:` video appeared in the editor; the 2026-12-01 run saw the same File cleared.
-  Retry — it is not reliably impossible.
+- **Why an injected file "gets cleared".** The page's `verifyFile` measures the video with
+  `getFileDuration`, which is `new Audio(URL.createObjectURL(file))` waiting for
+  `loadedmetadata`. A media element in a hidden tab fires nothing: on 2026-12-04 neither
+  `loadedmetadata` nor `error` came in 15 s, also after the blob URL was revoked. The change
+  handler has already reset the input by then, the page looks idle, and
+  `performance.getEntriesByType('resource')` shows no request. Whether the 12-02 tab that
+  took the file was visible was not recorded, so treat visibility as the rule: inject while
+  the tab is visible. Raise the window, switch to the tab, dispatch `change`, switch back
+  (about three seconds of the owner's screen), or the owner drops the file in.
+- The page takes about 20 seconds to render in a hidden tab. Its input is the single
+  `input[type=file][accept*="video"]`: assign `input.files = dt.files` and dispatch
+  `change`. The drop zone runs the same check through `DragEvent('drop', {dataTransfer})`.
+  The file is not the problem: `renbench-9x16.mp4` is H.264 High, yuv420p, 1080×1920, 6 s,
+  161 KB, the same shape as the 12-01 video 快手 took.
 - Description: the contenteditable near 作品描述. **At most 4 hashtags** — a fifth is
   rejected with 「最多只能添加4个话题」 and the page jumps back to the top, which looks
   exactly like a silent failure.
@@ -177,9 +195,6 @@ below came from a failure, not from theory. Read this before posting anywhere.
   (`scrollIntoView({block:'center'})`), screenshot, and click with `cliclick`.
 - A captcha may appear before publishing; it needs a human. Ask, then continue.
 - Verify on `cp.kuaishou.com/article/manage/video` — 作品 count, 审核中.
-- On 2026-12-04 the injected File was cleared by the input on four tries in a row (on 12-02
-  it was accepted). It is neither reliably impossible nor reliable. The publish page took
-  about 20 seconds to render in a hidden tab.
 
 ### Bluesky — check the session before planning anything
 - 快手: `cp.kuaishou.com/*` redirects to `passport.kuaishou.com/.../login` when logged
@@ -194,6 +209,43 @@ below came from a failure, not from theory. Read this before posting anywhere.
 - r/programming bans LLM-written content and "I made this" posts outright.
 - r/LocalLLaMA enforces a 1/10 self-promotion rule and requires disclosure.
 - Treat Reddit as manual unless the submission is verifiably received.
+
+### Comments — answering them from hidden tabs (first done 2026-12-04)
+- **抖音.** `creator-micro/interactive/comment` opens on the newest work. 选择作品 opens a
+  side sheet with every work and its comment count; click the card (`.card-OiVt4v` whose text
+  holds 发布于…). A comment row is `.container-sXKyMs`; 回复 is the `.item-M3fSkJ` that ends in
+  回复. The click opens `div[contenteditable].input-d24X73` inside that row, with 取消 and
+  发送 (`aria-disabled="true"` while empty). One synthetic paste lands the text; a JS click on
+  发送 answers 回复成功. Proof: the reply is listed under the comment as 安子岩 作者 刚刚.
+  `content/manage` gives 播放 / 点赞 / 评论 / 分享 / 收藏 per work.
+- **快手.** `cp.kuaishou.com/article/comment` opens on the newest video. 选择视频
+  (`.comment__header__video-btn`) opens a drawer whose `.video-item` rows are the videos;
+  click one to switch. 回复 on a `.comment-item` shows `.comment-input__wrapper`, whose
+  `.comment-input` keeps a `disabled` attribute and is editable anyway. One synthetic paste,
+  then a JS click on `.sure-btn` (it has `sure-btn--is-active` when ready). Proof: a row
+  reading 五花肉讲ai回复<name>: 刚刚 with the text.
+- **视频号.** The route is `/platform/comment` (`/platform/comment/list` redirects home);
+  it takes about 15 s and lists each video with its comment count. 评论管理 on a post card
+  does nothing by script.
+- **小红书.** `/new/comment-manager?noteId=<id>` loads the note header, and the comment list
+  answers 您当前登录的账号没有权限访问 (two retries and a reload, 2026-12-04). The note ids
+  sit in each card's `data-impression` attribute on `new/note-manager` as escaped JSON.
+  `/new/comment` does not exist. The note cards' five counters carry no text headers.
+- **X and LinkedIn.** `/notifications` lists replies and mentions; on 2026-12-04 the posts had
+  none.
+- **Reply text.** Facts only from the post, the dictionary rows and the day's copy file. No
+  link, address, hashtag, @, emoji or ask; at most 40 Chinese characters; two replies under
+  one post must differ. One useful draft rule from the check: "最容易读错的是 Neon" is a
+  ranking the sources do not state; name the reading instead. The drafts and the checks of
+  2026-12-04 are in `2026-12-04-renbench.md`.
+- Read every platform's own list again after posting and quote the row.
+
+### Reading a page through `execute javascript`
+- A result above about 10 KB fails with -39 (文件结尾错误). Return at most 5,000 characters a
+  call, in slices.
+- `missing value` means the script threw. On 2026-12-04 it was a placeholder left in a
+  generated script by a `sed` without `g`.
+- `id of tabs` comes back as text. Compare with `as integer`, or the lookup never matches.
 
 ## Copy rules
 - Hook first, the wrong reading named early, one memorable reason, one link.
