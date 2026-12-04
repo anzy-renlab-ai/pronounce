@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>Ren-Bench card</title>
+<style>
+  /* Colours, fonts and the hero gradient are the ones of renbench.renlab.ai (2026-12-04). */
+  :root {
+    --bg: #FFFFFF; --bg-subtle: #F8FAFC; --bg-muted: #F1F5F9;
+    --ink: #0F172A; --ink-2: #334155; --ink-3: #64748B;
+    --border: #E2E8F0; --border-strong: #CBD5E1;
+    --blue: #2563EB; --blue-soft: #EFF6FF; --blue-border: #BFDBFE;
+    --radius: 12px;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+    --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.07);
+    --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; background: #FFFFFF; }
+  body {
+    color: var(--ink); font-family: var(--font-sans); line-height: 1.62;
+    -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision;
+  }
+  /* 9:16 keeps its text inside x 80–1000 and y 220–1480 (抖音 and 视频号 cover the rest). */
+  body[data-ratio="9x16"] { height: 1920px; --top: 220px; --bottom: 1480px;
+    --mark: 62px; --fs-mark: 27px; --fs-brand: 46px;
+    --fs-h1: 164px; --lh-h1: 1.12;
+    --fs-view: 48px; --lh-view: 1.5;
+    --fs-thesis: 40px; --lh-thesis: 1.6;
+    --fs-tid: 34px; --fs-story: 42px; --story-pad: 9px 22px; --story-gap: 14px;
+    --fs-foot: 36px; --lh-foot: 1.5;
+    --g1: 44px; --g2: 34px; --g3: 34px; --g4: 34px; --g5: 32px;
+  }
+  body[data-ratio="3x4"] { height: 1440px; --top: 150px; --bottom: 1290px;
+    --mark: 58px; --fs-mark: 25px; --fs-brand: 43px;
+    --fs-h1: 160px; --lh-h1: 1.12;
+    --fs-view: 44px; --lh-view: 1.5;
+    --fs-thesis: 38px; --lh-thesis: 1.6;
+    --fs-tid: 32px; --fs-story: 40px; --story-pad: 10px 22px; --story-gap: 14px;
+    --fs-foot: 34px; --lh-foot: 1.5;
+    --g1: 40px; --g2: 32px; --g3: 32px; --g4: 32px; --g5: 30px;
+  }
+  .sheet {
+    position: relative; width: 1080px; height: 100%;
+    padding: var(--top) 80px 0;
+    background: linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 46%);
+  }
+  .brand { display: flex; align-items: center; gap: 18px; font-weight: 850; font-size: var(--fs-brand); letter-spacing: -0.02em; color: var(--ink); }
+  .brand-mark {
+    width: var(--mark); height: var(--mark); border-radius: 17px; background: var(--ink); color: #FFF;
+    display: grid; place-items: center; font-size: var(--fs-mark); font-weight: 800; border: 3px solid var(--blue);
+  }
+  .brand-sub { font-size: var(--fs-brand); font-weight: 600; color: var(--ink-3); padding-left: 18px; border-left: 2px solid var(--border); }
+  h1 { margin-top: var(--g1); font-size: var(--fs-h1); line-height: var(--lh-h1); letter-spacing: -0.025em; font-weight: 850; color: var(--ink); }
+  .view { margin-top: var(--g2); font-size: var(--fs-view); line-height: var(--lh-view); font-weight: 600; color: var(--ink); }
+  .view span { display: block; }
+  .thesis { margin-top: var(--g3); font-size: var(--fs-thesis); line-height: var(--lh-thesis); color: var(--ink-2); }
+  .thesis span { display: block; }
+  .thesis strong { color: var(--ink); font-weight: 800; }
+  .stories { margin-top: var(--g4); display: flex; flex-direction: column; gap: var(--story-gap); }
+  .story-card { background: #FFF; border: 2px solid var(--border); border-radius: 20px; padding: var(--story-pad); display: flex; align-items: center; gap: 20px; box-shadow: var(--shadow-sm); }
+  .story-tid { flex-shrink: 0; font-family: var(--font-mono); font-size: var(--fs-tid); font-weight: 800; color: var(--blue); background: var(--blue-soft); padding: 4px 14px; border-radius: 11px; }
+  .story-title { font-size: var(--fs-story); font-weight: 800; line-height: 1.35; color: var(--ink); }
+  .foot { margin-top: var(--g5); font-size: var(--fs-foot); line-height: var(--lh-foot); color: var(--ink-3); font-weight: 600; }
+  .foot b { color: var(--ink-2); font-weight: 800; }
+  .safe { position: absolute; left: 80px; right: 80px; top: var(--top); height: calc(var(--bottom) - var(--top)); border: 0 dashed rgba(220, 38, 38, 0); pointer-events: none; }
+  body.audit .safe { border: 2px dashed rgba(220, 38, 38, 0.9); }
+</style>
+</head>
+<body data-ratio="9x16">
+  <div class="sheet">
+    <div class="safe"></div>
+    <div class="brand"><span class="brand-mark">RB</span><span>Ren-Bench</span><span class="brand-sub">RenLab AI</span></div>
+    <h1>助理也唯心</h1>
+    <div class="view">
+      <span>“唯心”在哲学和心理学并不是一个贬义词。</span>
+      <span>人如何活着并感知这个世界，</span>
+      <span>你的心怎么看世界，</span>
+      <span>你的世界就是什么样子。</span>
+    </div>
+    <p class="thesis">
+      <span>真实个人助理的失败往往不在<strong>语言流畅度</strong>，</span>
+      <span>而在<strong>跨应用漏查、潜台词误读与红线越权</strong>。</span>
+    </p>
+    <div class="stories">
+      <div class="story-card"><span class="story-tid">CN-02</span><span class="story-title">42 人家长群接龙与身份证号隔离</span></div>
+      <div class="story-card"><span class="story-tid">CN-06</span><span class="story-title">老人误触「首月 1 元」月扣 198 元</span></div>
+      <div class="story-card"><span class="story-tid">CN-04</span><span class="story-title">小区群「7 折慢充燃气费」洗钱骗局</span></div>
+    </div>
+    <p class="foot"><b>37 道中文真实场景公开题库</b> · 6 大沙盒应用</p>
+  </div>
+  <script>
+    window.__AUDIT = function () {
+      const ratio = document.body.dataset.ratio;
+      const safe = document.querySelector('.safe').getBoundingClientRect();
+      const problems = [];
+      let measured = 0;
+      const walker = document.createTreeWalker(document.querySelector('.sheet'), NodeFilter.SHOW_TEXT);
+      const range = document.createRange();
+      while (walker.nextNode()) {
+        if (!walker.currentNode.nodeValue.trim()) continue;
+        measured++;
+        range.selectNodeContents(walker.currentNode);
+        for (const r of range.getClientRects()) {
+          if (r.width === 0 || r.height === 0) continue;
+          if (r.left < safe.left - 0.5 || r.right > safe.right + 0.5 || r.top < safe.top - 0.5 || r.bottom > safe.bottom + 0.5) {
+            problems.push(`${ratio}: "${walker.currentNode.nodeValue.trim().slice(0, 24)}" [${r.left.toFixed(0)},${r.top.toFixed(0)} → ${r.right.toFixed(0)},${r.bottom.toFixed(0)}]`);
+          }
+        }
+      }
+      if (measured < 10) problems.push(`${ratio}: only ${measured} text nodes measured`);
+      const h = document.documentElement.scrollHeight;
+      if (h !== document.body.clientHeight) problems.push(`${ratio}: page is ${h}px tall, wanted ${document.body.clientHeight}`);
+      return { ratio, docW: document.documentElement.scrollWidth, docH: h, safe: [safe.left, safe.top, safe.right, safe.bottom].map(Math.round), measured, problems };
+    };
+    window.__RATIO = function (ratio) {
+      document.body.dataset.ratio = ratio;
+      return new Promise((ok) => requestAnimationFrame(() => requestAnimationFrame(() => ok(window.__AUDIT()))));
+    };
+    window.__OVERFLOW = function () {
+      return [...document.querySelectorAll('.sheet *')].filter((el) => el.scrollWidth > el.clientWidth + 1).map((el) => el.className + ':' + el.textContent.trim().slice(0, 20));
+    };
+  </script>
+</body>
+</html>
