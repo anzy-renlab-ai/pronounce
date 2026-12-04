@@ -3,7 +3,7 @@
 Written 2026-12-01 after a run that wasted hours on avoidable errors. Every rule
 below came from a failure, not from theory. Read this before posting anywhere.
 
-## The six rules that would have saved the day
+## The seven rules that would have saved the day
 
 1. **Look at the screen before you click.** Screen recording is authorized on this
    machine (`screencapture -x file.png` works). Guessing a coordinate from
@@ -28,6 +28,11 @@ below came from a failure, not from theory. Read this before posting anywhere.
    opening one raises Chrome in front of the owner. On 2026-12-04 Chrome had eleven tabs
    and none on any platform. Record the channel as not posted, reason "no tab open",
    and tell the owner which pages to leave open.
+7. **Read the lock state before a real click.** `ioreg -n Root -d1 -a | grep -c
+   CGSSessionScreenIsLocked` prints 1 and `lsappinfo front` names `loginwindow` while the
+   owner's screen is locked. Locked, nothing can be clicked and no QR code can be scanned. On
+   2026-12-04 the 小红书 form was filled and checked at 11:36 and the screen was locked at
+   11:37. The form stayed ready in its tab and the channel was recorded as not posted.
 
 ## Channel-by-channel notes
 
@@ -45,27 +50,43 @@ below came from a failure, not from theory. Read this before posting anywhere.
   collapsed Range first, and post a single block — split length across posts of a
   thread rather than paragraph breaks inside one.
 - X redirects `/home` to `/i/premium_sign_up` on some accounts; that is X, not us.
+- **`insertText` can put the text in twice**, in a visible tab and in a hidden one (two fills
+  of three on 2026-12-04). The first read-back shows one copy; three seconds later there are
+  two. One synthetic paste puts it in once and it stays: a `ClipboardEvent('paste')` with
+  `text/plain` in its `clipboardData`, fired on the Draft.js editable. Read the box back
+  after three seconds before pressing Post.
+- **The reply modal does not open in a hidden tab.** The click on `[data-testid="reply"]`
+  leaves the dialog at height 0. `https://x.com/compose/post?in_reply_to=<id>` puts the home
+  timeline's top box into reply mode instead: the page shows "Replying to @handle", the editor
+  is `[data-testid="tweetTextarea_0"]` and the button is `[data-testid="tweetButtonInline"]`
+  with the text Reply. Its `text=` parameter prefilled nothing. Posting worked from the hidden
+  tab both times.
+- Proof of the thread without the page: `curl -x http://127.0.0.1:7897
+  'https://cdn.syndication.twimg.com/tweet-result?id=<id>&token=a&lang=en'` returns
+  `in_reply_to_status_id_str`. Direct, without the proxy, the host does not answer.
 
-### LinkedIn — added 2026-12-04; the first scripted post is still to be made
+### LinkedIn — works from a background tab (first scripted post 2026-12-04, 11:28)
 - The owner added it on 2026-12-04 ("你后面把 linkin也加入发布的平台之一"). It needs a
   tab on linkedin.com with a live session. Logged out, the site lands on `/login` or
   `/authwall`: that is the owner's scan, not a retry.
-- The bullets below are the expected shape, written before any post was made. Read the
-  DOM you find, and after the first post that works replace them with what it really is.
-- Compose: `https://www.linkedin.com/sharing/share-offsite/?url=<encoded link>` is
-  LinkedIn's own share box with the link in it. Navigate the existing tab there with
-  `location.assign`.
-- Text: the editor is a `div[role="textbox"]` contenteditable, so
-  `document.execCommand('insertText', false, text)`, as on X. One block, link in the
-  same post.
-- Read the box's text back and compare it with the copy before clicking. The Post button
-  is the primary action in the share box (`button.share-actions__primary-action`, text
-  "Post"); class names drift, so find it by its text.
-- Verify on the owner's own activity
-  (`https://www.linkedin.com/in/<handle>/recent-activity/all/`): quote the first line
-  and the time.
-- When the box cannot be driven from a background tab, stop. Do not take focus for
-  LinkedIn. Record it as not posted with what you saw.
+- `https://www.linkedin.com/sharing/share-offsite/?url=<link>` now redirects to
+  `https://www.linkedin.com/sharing/compose`, a full page, and drops the link. Put the link
+  into the text instead. The owner's UI is in Chinese.
+- The editor is `div.tiptap.ProseMirror[role="textbox"][contenteditable="true"]`, placeholder
+  分享您的看法… . One synthetic paste (`ClipboardEvent` with `text/plain`, as on X) of the
+  single block lands it exactly, with no doubling. A URL inside the text becomes a preview
+  card: 正在加载预览… for about ten seconds, then the page title and its host.
+- The panel's header shows 公开发布 (visibility), 评论: 任何人 and 添加协作者. The submit
+  button is the one `button` whose text is `动态` (Post in the English UI), at the bottom
+  right of the panel. It reads `disabled=false` while the box is empty, so guard the click
+  with the read-back.
+- `button.click()` publishes from the hidden tab. The page then lands on
+  `/feed/?shareActive=true&url=…&shareUrl=…` with the new post first in the feed, marked 现在.
+- Verify on the owner's activity page: `/in/me/recent-activity/all/` redirects to
+  `/in/<handle>/recent-activity/all/`. Before the first post it read 目前没有可查看的内容;
+  after it the post is the first item with a relative time. The DOM carries no activity id
+  and no permalink, and the comment button does not reveal one.
+- No focus was taken.
 
 ### 小红书 — works, but the submit button is a closed shadow DOM
 - Page: `creator.xiaohongshu.com/publish/publish?target=image` (图文) or `target=video`.
@@ -86,6 +107,20 @@ below came from a failure, not from theory. Read this before posting anywhere.
   `new/note-manager` as 审核中.
 - Without that click the button click *appears* to work (page resets, 草稿箱 count
   increments) but only drafts accumulate. Drafts are the signature of this failure.
+- **The fill works from a hidden tab** (2026-12-04, about two minutes). The image goes in
+  through `input.upload-input`. The body lands as one synthetic paste with a blank line
+  between paragraphs (15 `<p>`, read back equal to the copy). Each topic is typed as `#word`
+  and picked from `#creator-editor-topic-container .item` four seconds later; 唯心, 哲学,
+  AI助手, 个人助理 and 人工智能 all exist as topics.
+- **The AI declaration is the select under 内容设置** named 添加内容类型声明
+  (`aria-label="内容类型声明"`). Synthetic clicks on it open nothing. Its options sit hidden
+  in the DOM (虚构演绎，仅供娱乐, 笔记含AI合成内容, 来源转载); firing the pointer sequence on
+  the `.d-option` whose `.d-option-name` is 笔记含AI合成内容 selects it, and the select then
+  reads 笔记含AI合成内容.
+- 声明原创 is a switch in the same section (`.custom-switch-card` with a hidden checkbox).
+  Leave it off when the copy is agent-written. 公开可见 is a select, not a switch; 定时发布
+  and 允许正文复制 are switches.
+- Only the publish needs the real click. Check the screen is unlocked first (rule 7).
 
 ### 抖音 — works, scriptable end to end
 - Page: `creator.douyin.com/creator-micro/content/upload?default-tab=3` (发布图文).
@@ -95,6 +130,16 @@ below came from a failure, not from theory. Read this before posting anywhere.
 - Body: the contenteditable with `data-placeholder` containing 描述.
 - A plain `.click()` on the `button` whose text is 发布 works; it navigates to
   `content/manage`. Verify: the 作品 count increments and the item shows at the top.
+- 图文, 2026-12-04, from a hidden tab with the screen locked: the image goes in through
+  `input[type=file][accept*="image/"]`; the page moves to `content/post/image?…` and reports
+  已添加1张图片. The title placeholder is 添加作品标题. The Slate editor takes one paste with
+  a newline between lines, and blank lines stay as empty lines. The topic list and its rows
+  (`.mention-suggest-F02Ddw .tag-dVUDkJ`), the 自主声明 dialog and a JS click on 发布 all
+  worked as on the video form.
+- The comment manager (`creator-micro/interactive/comment`) opened on the newest work by
+  itself. Its `comment/list/select` request carries `aweme_id`, which gives
+  `https://www.douyin.com/video/<aweme_id>`. The comment box is
+  `div[contenteditable].input-d24X73` and 发送 sits to its right; a JS click sends it.
 
 ### 视频号 — works once you find the wujie shadow root
 - `/platform/post/create` looks like a bare shell (`视频号 · 助手 | 30`, no text, no
@@ -108,6 +153,11 @@ below came from a failure, not from theory. Read this before posting anywhere.
 - 视频标注 → 「含AI生成内容」 is a select; click the option through
   `.ant-select-item-option-content` (a coordinate click lands on the cover picker instead).
 - `/post/create` → `login.html` just means the session expired; the QR is normal.
+- On the list page the shadow root's `html` element returns an empty `innerText`; read
+  `root.querySelector('body').innerText`. On 2026-12-04 位置 came filled with 华盛顿 and the
+  two location actions from 12-01 cleared it. `wx-step` with `__APPEND__ true` for the first
+  paragraph leaves no empty first line. 发表 by JS click worked from the hidden tab, and the
+  toast said 已发表.
 
 ### 快手 — upload by injection, publish by real click
 - Logged in when `cp.kuaishou.com/article/publish/video` renders the editor instead of
@@ -127,6 +177,9 @@ below came from a failure, not from theory. Read this before posting anywhere.
   (`scrollIntoView({block:'center'})`), screenshot, and click with `cliclick`.
 - A captcha may appear before publishing; it needs a human. Ask, then continue.
 - Verify on `cp.kuaishou.com/article/manage/video` — 作品 count, 审核中.
+- On 2026-12-04 the injected File was cleared by the input on four tries in a row (on 12-02
+  it was accepted). It is neither reliably impossible nor reliable. The publish page took
+  about 20 seconds to render in a hidden tab.
 
 ### Bluesky — check the session before planning anything
 - 快手: `cp.kuaishou.com/*` redirects to `passport.kuaishou.com/.../login` when logged
