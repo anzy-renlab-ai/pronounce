@@ -3,7 +3,7 @@
 Written 2026-12-01 after a run that wasted hours on avoidable errors. Every rule
 below came from a failure, not from theory. Read this before posting anywhere.
 
-## The five rules that would have saved the day
+## The six rules that would have saved the day
 
 1. **Look at the screen before you click.** Screen recording is authorized on this
    machine (`screencapture -x file.png` works). Guessing a coordinate from
@@ -24,6 +24,10 @@ below came from a failure, not from theory. Read this before posting anywhere.
    `atob(base64) → Uint8Array → new File([...]) → DataTransfer → input.files → dispatch
    change`. Verified working on 小红书 (图片 and 视频), 抖音 (图文), 视频号 (never got far
    enough). No file picker, no focus theft.
+6. **No tab, no post.** A channel whose site has no open tab cannot be published, and
+   opening one raises Chrome in front of the owner. On 2026-12-04 Chrome had eleven tabs
+   and none on any platform. Record the channel as not posted, reason "no tab open",
+   and tell the owner which pages to leave open.
 
 ## Channel-by-channel notes
 
@@ -41,6 +45,27 @@ below came from a failure, not from theory. Read this before posting anywhere.
   collapsed Range first, and post a single block — split length across posts of a
   thread rather than paragraph breaks inside one.
 - X redirects `/home` to `/i/premium_sign_up` on some accounts; that is X, not us.
+
+### LinkedIn — added 2026-12-04; the first scripted post is still to be made
+- The owner added it on 2026-12-04 ("你后面把 linkin也加入发布的平台之一"). It needs a
+  tab on linkedin.com with a live session. Logged out, the site lands on `/login` or
+  `/authwall`: that is the owner's scan, not a retry.
+- The bullets below are the expected shape, written before any post was made. Read the
+  DOM you find, and after the first post that works replace them with what it really is.
+- Compose: `https://www.linkedin.com/sharing/share-offsite/?url=<encoded link>` is
+  LinkedIn's own share box with the link in it. Navigate the existing tab there with
+  `location.assign`.
+- Text: the editor is a `div[role="textbox"]` contenteditable, so
+  `document.execCommand('insertText', false, text)`, as on X. One block, link in the
+  same post.
+- Read the box's text back and compare it with the copy before clicking. The Post button
+  is the primary action in the share box (`button.share-actions__primary-action`, text
+  "Post"); class names drift, so find it by its text.
+- Verify on the owner's own activity
+  (`https://www.linkedin.com/in/<handle>/recent-activity/all/`): quote the first line
+  and the time.
+- When the box cannot be driven from a background tab, stop. Do not take focus for
+  LinkedIn. Record it as not posted with what you saw.
 
 ### 小红书 — works, but the submit button is a closed shadow DOM
 - Page: `creator.xiaohongshu.com/publish/publish?target=image` (图文) or `target=video`.
