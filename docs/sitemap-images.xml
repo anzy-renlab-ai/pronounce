@@ -7992,4 +7992,8 @@
     <image:image><image:loc>https://pronounce.renlab.ai/og/ternary.png</image:loc><image:caption>How to pronounce Ternary — OG card</image:caption></image:image>
     <image:image><image:loc>https://pronounce.renlab.ai/badge/ternary.svg</image:loc><image:caption>Pronunciation badge for Ternary</image:caption></image:image>
   </url>
+  <url><loc>https://pronounce.renlab.ai/word/ty</loc>
+    <image:image><image:loc>https://pronounce.renlab.ai/og/ty.png</image:loc><image:caption>How to pronounce ty — OG card</image:caption></image:image>
+    <image:image><image:loc>https://pronounce.renlab.ai/badge/ty.svg</image:loc><image:caption>Pronunciation badge for ty</image:caption></image:image>
+  </url>
 </urlset>

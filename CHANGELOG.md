@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.48.0 — 2026-12-04
+
+**A two-letter name that is not "tie".** 1 new entry (1,999 total): ty.
+
+- **ty** /ˌtiː ˈwaɪ/ "tee why" — Astral's Python type checker and language server, at 1.0 since 2026-12-01 (724 points on Hacker News; the launch post says ty is now the default type checker at OpenAI). It is said as the two letters. The spelling says otherwise: the name Ty, the text-speak "ty", and this dictionary's own Typst and Tyk rows all read "Ty" as /taɪ/. Astral's README FAQ settles it: It's pronounced as "tee - why" (/tiː waɪ/).
+- Rejected after reading their pages: **Luciole Mono** (a 190-point Show HN font of 2026-11-28; the French word has Wiktionary's /ly.sjɔl/, but the maker states no reading, so a row would rest on one dictionary). The 24 Stack Overflow tags the dictionary still cannot answer (iphone, wordpress, chrome, swing and the rest) stay out: they read as spelled.
+
 ## v2.47.0 — 2026-11-30
 
 **Two words the week's front page only ever shows written.** 2 new entries (1,998 total): Mica, Ternary.

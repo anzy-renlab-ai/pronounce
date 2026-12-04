@@ -1,0 +1,15 @@
+{
+  "word": "ty",
+  "ipa": "/ˌtiː ˈwaɪ/",
+  "respelling_us": "tee why",
+  "alt_ipa": [],
+  "alt_respelling_us": [],
+  "source_url": "https://github.com/astral-sh/ty#how-do-you-pronounce-ty",
+  "source_label": "Astral ty README FAQ — \"How do you pronounce ty?\"",
+  "category": "tool",
+  "confidence": "creator-clarified",
+  "notes": "Astral's Python type checker and language server, written in Rust as an alternative to mypy and Pyright; 1.0 came on 2026-12-01, and the launch post says ty is now the default type checker at OpenAI. Said as the two letters, \"tee-why\", never \"tie\": the name Ty, the text-speak \"ty\" and this dictionary's own Typst and Tyk rows all read \"Ty\" as /taɪ/, so the spelling points the wrong way. The README FAQ settles it: It's pronounced as \"tee - why\" (/tiː waɪ/). The project styles the name lowercase, \"Just ty, please.\"",
+  "audio_url": "https://pronounce.renlab.ai/audio/ty.mp3",
+  "url": "https://pronounce.renlab.ai/word/ty",
+  "date_modified": "2026-12-04"
+}
