@@ -99,6 +99,7 @@ co-marketing) before adding another awesome-list submission.
 
 ## Daily log
 
+- 2026-12-04 · no promo — no new word · top changelog still v2.47.0 (2026-11-30), data/pronunciations.tsv untouched since 11-30; nothing newer than the 12-03 line, so nothing was published on any channel · 53★
 - 2026-12-03 · no release · 0 added · 拒绝：**Astryx**（Meta 新设计系统，34k★，README 和站点都不给读音）、**Univer**（GitHub 周榜第 14，官网和 README 都不给读音）、**uv**（Astral 的 Python 包管理器，官方文档没有发音说明）、**SQLAlchemy**（官方 FAQ 不写读音，社区「sequel-alchemy」找不到可引的出处）、**asyncio**（Python 文档只说 async I/O，不写读音）· 近 7 天 GitHub 周榜前 15 全是 agent 技能和工具包（plannotator、ffmpeg-skill、chrome-devtools-mcp、ag-ui），名字都按拼写读，没有需要单独立条的词 · 53★
 - 2026-12-03 · no promo — no new word · top changelog still v2.47.0 (2026-11-30), data/pronunciations.tsv untouched since 11-30; nothing newer than the 12-02 line, so nothing was published on any channel · 53★
 - 2026-12-02 · no release · 0 added · 拒绝：**tkinter**（5.2 万 SO 提问，社区读「tee-kay-inter」，但 Python 官方文档只说它是 Tk interface，Wiki 也不给发音——没有出处，不硬写）、**CodeIgniter**（官方文档和维基都不给读音）、**WinForms / PowerShell / iPhone / WordPress / Windows / Visual Studio**（拼写即读音，收进来只是稀释）· 覆盖表那 24 个洞绝大多数是「知道怎么读只是没收录」的词，Android / Oracle 其实早就在字典里（覆盖脚本按 tag 匹配不到条目）· 近 7 天 GitHub 新仓库前 25 仍是 SEO 垃圾仓和游戏下载站，HN 本周 Show HN 没有新术语 —— 今天没有配得上质量线的词 · 53★
