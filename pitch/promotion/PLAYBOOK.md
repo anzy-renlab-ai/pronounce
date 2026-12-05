@@ -28,6 +28,12 @@ below came from a failure, not from theory. Read this before posting anywhere.
    opening one raises Chrome in front of the owner. On 2026-12-04 Chrome had eleven tabs
    and none on any platform. Record the channel as not posted, reason "no tab open",
    and tell the owner which pages to leave open.
+- **Read the tab list before anything else.** It happened again on 2026-12-05: ten tabs, none
+  on a platform, the screen locked since the night before. On such a morning the only channel
+  the run can post to is GitHub Discussions, which goes through `gh` (with
+  `HTTPS_PROXY=http://127.0.0.1:7897`, `createDiscussion` in the Announcements category) and
+  needs no browser. Build the copy and the assets anyway and mark the other channels "no tab
+  open"; they can go out later from the same file.
 7. **Read the lock state before a real click.** `ioreg -n Root -d1 -a | grep -c
    CGSSessionScreenIsLocked` prints 1 and `lsappinfo front` names `loginwindow` while the
    owner's screen is locked. Locked, nothing can be clicked and no QR code can be scanned. On
