@@ -1997,5 +1997,6 @@
   {"word": "Gemini 4 Cobalt", "slug": "gemini-4-cobalt", "category": "product", "confidence": "community-consensus"},
   {"word": "Mica", "slug": "mica", "category": "cs-term", "confidence": "community-consensus"},
   {"word": "Ternary", "slug": "ternary", "category": "cs-term", "confidence": "community-consensus"},
-  {"word": "ty", "slug": "ty", "category": "tool", "confidence": "creator-clarified"}
+  {"word": "ty", "slug": "ty", "category": "tool", "confidence": "creator-clarified"},
+  {"word": "Iosevka", "slug": "iosevka", "category": "product", "confidence": "creator-clarified"}
 ]

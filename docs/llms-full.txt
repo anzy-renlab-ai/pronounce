@@ -2001,3 +2001,4 @@ Gemini 4 Cobalt | /ˈdʒɛmɪnaɪ ˈfɔːr ˈkoʊbɑːlt/ | jem in eye four KOH 
 Mica | /ˈmaɪkə/ | MY kuh | cs-term | community-consensus | https://dictionary.cambridge.org/us/pronunciation/english/mica
 Ternary | /ˈtɜːrnəri/ | TUR nuh ree | cs-term | community-consensus | https://www.dictionary.com/browse/ternary
 ty | /ˌtiː ˈwaɪ/ | tee why | tool | creator-clarified | https://github.com/astral-sh/ty#how-do-you-pronounce-ty
+Iosevka | /ˌjoʊˈsɛvkə/ | yo SEV kuh | product | creator-clarified | https://github.com/be5invis/Iosevka

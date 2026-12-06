@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.49.0 — 2026-12-06
+
+**A font name that starts with "yo".** 1 new entry (2,000 total): Iosevka.
+
+- **Iosevka** /ˌjoʊˈsɛvkə/ "yo SEV kuh" — the open-source monospace typeface family for code by Belleve Invis, on GitHub since 2015 with 23,491 stars. The name opens with Io, which English readers meet as EYE-oh or EE-oh. The maker reads it another way: the README's first sentence prints the IPA after the name, [ˌjɔˈseβ.kʰa], the same answer the maker gave in issue #219 in 2017 and on Zhihu in 2016. In English the first syllable is "yo" and the stress falls on "sev".
+- Rejected after checking their sources: **qm** (Y Combinator Labs' multiplayer agent harness, 16,362 stars; its makers say the two letter names at 1:17 of YC's video of 2026-11-28, which is the reading the spelling already gives, so the row would teach nothing), and **Reims**, **Lyra**, **Crashtral** (no maker's statement yet, and too new for a consensus).
+
 ## v2.48.0 — 2026-12-04
 
 **A two-letter name that is not "tie".** 1 new entry (1,999 total): ty.

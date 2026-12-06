@@ -7996,4 +7996,8 @@
     <image:image><image:loc>https://pronounce.renlab.ai/og/ty.png</image:loc><image:caption>How to pronounce ty — OG card</image:caption></image:image>
     <image:image><image:loc>https://pronounce.renlab.ai/badge/ty.svg</image:loc><image:caption>Pronunciation badge for ty</image:caption></image:image>
   </url>
+  <url><loc>https://pronounce.renlab.ai/word/iosevka</loc>
+    <image:image><image:loc>https://pronounce.renlab.ai/og/iosevka.png</image:loc><image:caption>How to pronounce Iosevka — OG card</image:caption></image:image>
+    <image:image><image:loc>https://pronounce.renlab.ai/badge/iosevka.svg</image:loc><image:caption>Pronunciation badge for Iosevka</image:caption></image:image>
+  </url>
 </urlset>
