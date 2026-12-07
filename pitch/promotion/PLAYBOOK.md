@@ -215,6 +215,11 @@ below came from a failure, not from theory. Read this before posting anywhere.
 - A captcha may appear before publishing; it needs a human. Ask, then continue.
 - Verify on `cp.kuaishou.com/article/manage/video` — 作品 count, 审核中.
 
+### 2026-12-07 — three additions that saved the day
+- **cliclick takes screen points, not pixels.** On this 3024×1964 display the Retina factor is 2: divide screenshot pixel coordinates before clicking. A click in pixel space lands somewhere else and looks like a dead button. 小红书 published on the first click once this was fixed.
+- **快手 image posts upload by a DragEvent drop, not by setting `input.files`.** The change handler ran and cleared the input, the page never advanced; dispatching `dragenter`, `dragover`, `drop` with the same `DataTransfer` on the drop zone worked. A JS `.click()` on 发布 then published the 图文 (unlike the video form). The 图文 form has no 作者声明 AI option, so put 「内容由AI生成」 in the description.
+- **视频号 video mark** lives in the wujie shadow root as `.option-main` inside `.mark-tag-select`; the ant-select option classes never appear. 位置 clears through the `.location-item` reading 不显示位置, not through a 删除 chip.
+
 ### Bluesky — check the session before planning anything
 - 快手: `cp.kuaishou.com/*` redirects to `passport.kuaishou.com/.../login` when logged
   out. Test the redirect, not the tab title.
