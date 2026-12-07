@@ -1,0 +1,15 @@
+{
+  "word": "Alpamayo",
+  "ipa": "/ˌæl pəˈmaɪ oʊ/",
+  "respelling_us": "al puh MY oh",
+  "alt_ipa": [],
+  "alt_respelling_us": [],
+  "source_url": "https://www.youtube.com/watch?v=3cmv7AAQHH0&t=1s",
+  "source_label": "NVIDIA Developer, \"Introducing NVIDIA Alpamayo 2 Edge\" (0:01)",
+  "category": "product",
+  "confidence": "creator-clarified",
+  "notes": "NVIDIA's open vision-language-action model family for autonomous vehicles; Alpamayo 2 Edge, the 2B in-vehicle model, was introduced on 2026-11-19. NVIDIA's own launch video says the name at 0:02: \"We are excited to release Alpamayo 2 Edge.\" The middle syllable carries the stress and rhymes with \"my\": al-puh-MY-oh, not \"al-puh-MAY-oh\" or a Spanish \"al-pah-MAH-yo\".",
+  "audio_url": "https://pronounce.renlab.ai/audio/alpamayo.mp3",
+  "url": "https://pronounce.renlab.ai/word/alpamayo",
+  "date_modified": "2026-12-07"
+}

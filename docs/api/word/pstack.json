@@ -1,0 +1,15 @@
+{
+  "word": "pstack",
+  "ipa": "/ˌpiː ˈstæk/",
+  "respelling_us": "P stack",
+  "alt_ipa": [],
+  "alt_respelling_us": [],
+  "source_url": "https://www.youtube.com/watch?v=hlmqHG-KDtw&t=782s",
+  "source_label": "Lauren Tan (poteto), \"why your AI code is slop\" (13:02)",
+  "category": "project",
+  "confidence": "creator-clarified",
+  "notes": "Lauren Tan's (@poteto) stack of skills for coding agents, in Cursor's official plugin repository and ported to Claude Code, Codex and other harnesses. She says it as two words and explains the name in her talk on AI-written code: \"in my plugin pstack, potato stack.\" Written lowercase; the P is a letter, not the word \"pee\" spoken separately.",
+  "audio_url": "https://pronounce.renlab.ai/audio/pstack.mp3",
+  "url": "https://pronounce.renlab.ai/word/pstack",
+  "date_modified": "2026-12-07"
+}

@@ -1,11 +1,11 @@
 {
   "categories": [
-    {"name": "product", "count": 803},
-    {"name": "acronym", "count": 366},
+    {"name": "product", "count": 805},
+    {"name": "acronym", "count": 367},
     {"name": "cs-term", "count": 290},
     {"name": "tool", "count": 225},
-    {"name": "person", "count": 107},
-    {"name": "project", "count": 104},
+    {"name": "person", "count": 108},
+    {"name": "project", "count": 105},
     {"name": "abbreviation", "count": 53},
     {"name": "cli-tool", "count": 52}
   ]

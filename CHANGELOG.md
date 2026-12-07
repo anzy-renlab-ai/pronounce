@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.50.0 — 2026-12-07
+
+**A post-quantum name, a hosting company, and the maker of pstack.** 5 new entries (2,005 total): Alpamayo, ML-KEM, Hetzner, pstack, poteto.
+
+- **ML-KEM** /ˌɛm ɛl ˈkɛm/ "M L chem" — NIST's key-encapsulation standard (FIPS 203) and the name of the post-quantum algorithm the NSA's advisory of 2026-12-02 tells everyone to migrate to. KEM is a word that rhymes with "chem", not a spelling-out. At 14:00 of Jean-Philippe Aumasson's Black Hat Asia 2026 talk he runs through "ML-KEM, aka Kyber, ML-DSA aka Dilithium", and a podcast on the two names says it the same way nine times. The trap is its siblings: ML-DSA and SLH-DSA are spelled out letter by letter.
+- **Hetzner** /ˈhɛts nɚ/ "hets nuhr" — the German hoster whose Inference API for open-weight models launched on 2026-12-01 and reached 564 points on Hacker News that day. The z is /ts/, as in "pretzel", and the company's own launch clip says it that way at 0:13. Hacker News carries more than a hundred "Hertzner" spellings from people writing down what they thought they heard.
+- **Alpamayo** /ˌæl pəˈmaɪ oʊ/ "al puh MY oh" — NVIDIA's open vision-language-action model family for autonomous vehicles, with Alpamayo 2 Edge introduced on 2026-11-19. NVIDIA's launch video says the name at 0:02 and the stress lands on a syllable that rhymes with "my". Two reading candidates were settled by machine: a phoneme model applied to three separate utterances turned up the same glide every time.
+- **pstack** /ˌpiː ˈstæk/ "P stack" and **poteto** /pəˈteɪ toʊ/ "puh TAY toe" — Lauren Tan's skills stack for coding agents and the handle she publishes under (Chinese developers call her 土豆姐). She says both in her talk "why your AI code is slop": the name at 0:04 and the plugin at 13:02, where she explains it as "potato stack".
+- Rejected after reading their sources: **Kyber** (its evidence is good, three experts on video, but ML-KEM already carries the week's story and the row teaches the same lesson), **CellGemma** (the reading is what the spelling and the existing Gemma row already give; no one in the 581-point thread asked how to say it), **KuroCat** (README ties the name to the black cat, but maker etymology is not a stated reading and no official clip has a voice) and **llama.cpp** (the maker was not found saying the name; the common readings are the ones the spelling gives).
+
 ## v2.49.0 — 2026-12-06
 
 **A font name that starts with "yo".** 1 new entry (2,000 total): Iosevka.

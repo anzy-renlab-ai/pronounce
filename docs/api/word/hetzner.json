@@ -1,0 +1,15 @@
+{
+  "word": "Hetzner",
+  "ipa": "/ˈhɛts nɚ/",
+  "respelling_us": "hets nuhr",
+  "alt_ipa": [],
+  "alt_respelling_us": [],
+  "source_url": "https://www.youtube.com/watch?v=RYDMcFXK47k&t=13s",
+  "source_label": "Hetzner official launch clip, \"Hetzner Inference API is available now\" (0:13)",
+  "category": "product",
+  "confidence": "creator-clarified",
+  "notes": "The German hosting company, named for its founder, whose Inference API for open-weight models launched on 2026-12-01 and reached 564 points on Hacker News that day. The z is /ts/, as in \"pretzel\" and \"blitz\": HETS-nuhr, never \"hez\" and with no r after the t. Hacker News carries more than a hundred \"Hertzner\" spellings from people spelling what they thought they heard. Hetzner's own launch clip says it at 0:13: \"Hetzner Inference API. Open-weight models hosted in the EU.\"",
+  "audio_url": "https://pronounce.renlab.ai/audio/hetzner.mp3",
+  "url": "https://pronounce.renlab.ai/word/hetzner",
+  "date_modified": "2026-12-07"
+}

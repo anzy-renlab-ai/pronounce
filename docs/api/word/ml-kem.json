@@ -1,0 +1,15 @@
+{
+  "word": "ML-KEM",
+  "ipa": "/ˌɛm ɛl ˈkɛm/",
+  "respelling_us": "M L chem",
+  "alt_ipa": [],
+  "alt_respelling_us": [],
+  "source_url": "https://www.youtube.com/watch?v=_M0of-6aLpk&t=840s",
+  "source_label": "Jean-Philippe Aumasson (Taurus CSO) @ Black Hat Asia 2026 (14:00)",
+  "category": "acronym",
+  "confidence": "community-consensus",
+  "notes": "NIST's post-quantum key-encapsulation standard (FIPS 203), the rename of CRYSTALS-Kyber, and the algorithm this week's NSA advisory tells developers to migrate to. KEM is said as a word that rhymes with \"chem\", not spelled K-E-M: at Black Hat Asia 2026 (14:00) Jean-Philippe Aumasson runs through \"ML-KEM, aka Kyber, ML-DSA aka Dilithium\", and the Root Causes podcast says \"ML-KEM\" the same way nine times in its episode on the two names. The sibling standards ML-DSA and SLH-DSA are spelled out, which is the trap.",
+  "audio_url": "https://pronounce.renlab.ai/audio/ml-kem.mp3",
+  "url": "https://pronounce.renlab.ai/word/ml-kem",
+  "date_modified": "2026-12-07"
+}

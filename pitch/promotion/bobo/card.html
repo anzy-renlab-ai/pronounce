@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<title>bobo card</title>
+<style>
+  :root { --ink:#f5f2ea; --dim:#9aa3ad; --accent:#ffb454; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:100%; height:100vh; overflow:hidden; background:#0d1117; }
+  body {
+    display:flex; flex-direction:column; justify-content:space-between;
+    padding:5vh 7vw; color:var(--ink); height:100vh;
+    font-family:-apple-system,"PingFang SC","Helvetica Neue",Arial,sans-serif;
+  }
+  .top { font-size:2.1vw; letter-spacing:.22em; color:var(--dim); }
+  .hook { font-size:3.1vw; line-height:1.5; color:var(--dim); margin-top:2.4vh; max-width:26em; }
+  .head { margin-top:4vh; }
+  .word { font-size:11.5vw; font-weight:700; letter-spacing:-.02em; line-height:1.05; }
+  .say  { font-size:5.4vw; font-weight:700; color:var(--accent); margin-top:2.5vh; letter-spacing:-.01em; }
+  .ipa  { font-size:3.1vw; color:var(--ink); opacity:.75; margin-top:2.2vh; }
+  .why  { font-size:2.9vw; line-height:1.55; margin-top:3.6vh; max-width:24em; }
+  .why b { color:var(--accent); font-weight:700; }
+  .main { flex:1 1 auto; min-height:0; display:flex; flex-direction:column; justify-content:center; }
+  .bottom { flex:0 0 auto; display:flex; justify-content:space-between; align-items:flex-end; border-top:1px solid #222a33; padding-top:2.2vh; margin-top:2vh; }
+  .url  { font-size:2.6vw; color:var(--ink); letter-spacing:-.01em; white-space:nowrap; }
+</style>
+<body>
+  <div class="main">
+    <div class="top">bobo · 给主播的直播话术</div>
+    <div class="hook">十个平台的开播工具，<br>官方文档里都没有提词。</div>
+    <div class="head">
+      <div class="word">没有提词器</div>
+      <div class="say">官方提词在电商后台</div>
+      <div class="ipa">抖音百应 · 快手 · TikTok Shop</div>
+    </div>
+    <div class="why">抖音、快手、视频号、小红书、B站、京东、拼多多、虎牙、YY、斗鱼，开播 App 和直播伴侣的官方文档里都没有提词。<b>词是人写的或提前导入的</b>，不是 AI 现写。</div>
+  </div>
+  <div class="bottom">
+    <div class="url">bobo · 直播话术提示词</div>
+  </div>
+</body>
+</html>

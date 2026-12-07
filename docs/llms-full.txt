@@ -2002,3 +2002,8 @@ Mica | /ˈmaɪkə/ | MY kuh | cs-term | community-consensus | https://dictionary
 Ternary | /ˈtɜːrnəri/ | TUR nuh ree | cs-term | community-consensus | https://www.dictionary.com/browse/ternary
 ty | /ˌtiː ˈwaɪ/ | tee why | tool | creator-clarified | https://github.com/astral-sh/ty#how-do-you-pronounce-ty
 Iosevka | /ˌjoʊˈsɛvkə/ | yo SEV kuh | product | creator-clarified | https://github.com/be5invis/Iosevka
+Alpamayo | /ˌæl pəˈmaɪ oʊ/ | al puh MY oh | product | creator-clarified | https://www.youtube.com/watch?v=3cmv7AAQHH0&t=1s
+ML-KEM | /ˌɛm ɛl ˈkɛm/ | M L chem | acronym | community-consensus | https://www.youtube.com/watch?v=_M0of-6aLpk&t=840s
+Hetzner | /ˈhɛts nɚ/ | hets nuhr | product | creator-clarified | https://www.youtube.com/watch?v=RYDMcFXK47k&t=13s
+pstack | /ˌpiː ˈstæk/ | P stack | project | creator-clarified | https://www.youtube.com/watch?v=hlmqHG-KDtw&t=782s
+poteto | /pəˈteɪ toʊ/ | puh TAY toe | person | creator-clarified | https://www.youtube.com/watch?v=hlmqHG-KDtw&t=3s
