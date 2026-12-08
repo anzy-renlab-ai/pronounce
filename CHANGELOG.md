@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.51.0 — 2026-12-08
+
+**Paseo in its maker's voice, and two names said against their spelling.** 3 new entries (2,008 total): Paseo, Thesys, Infisical.
+
+- **Paseo** /pəˈseɪ oʊ/ "puh SAY oh" — the open source agentic development environment for running Claude Code, Codex, Copilot and other coding agents from a desk, a phone or a terminal (27,417 stars). It is the Spanish word for a leisurely stroll, and the stress lands on the second syllable: puh-SAY-oh, or pah-SAY-oh with a longer first vowel, the two readings Merriam-Webster lists. Never "PASS-ee-oh" or "PAY-see-oh". Mohamed Boudra, who built it, says it at 0:06 of his own demo video: "Today I want to demo the remote features on Paseo."
+- **Thesys** /ˈθiː sɪs/ "THEE sis" — the generative UI company behind C1 and the maintainer of OpenUI (20,691 stars). It sounds exactly like "thesis": co-founder and CEO Rabi Shanker Guha introduces himself with it at 0:21 of MongoDB Ventures' interview, "I'm the co-founder and CEO of Thesys".
+- **Infisical** /ɪnˈfɪz ɪ kəl/ "in FIZ ickle" — the open source secrets manager (33,111 stars). The middle s is voiced, so the whole name sounds exactly like "in physical": co-founder Tony Dang says it at 0:00 of Algora's founder interview, "My name's Tony. I'm one of the co-founders of Infisical". A phoneme model returns the same sequence for his name and for the two words.
+- Rejected after checking their sources: **Strata** and **Archify** (no maker's statement found: neither README says how to say the name, and only third-party videos exist) and **llama.cpp** (again: a 72-minute interview with its maker was transcribed word by word, and he says "the llama" but never the repository's name).
+
 ## v2.50.0 — 2026-12-07
 
 **A post-quantum name, a hosting company, and the maker of pstack.** 5 new entries (2,005 total): Alpamayo, ML-KEM, Hetzner, pstack, poteto.

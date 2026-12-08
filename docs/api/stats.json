@@ -1,7 +1,7 @@
 {
-  "total": 2005,
-  "with_source": 1346,
-  "source_coverage_pct": 67.1,
-  "by_category": {"project": 105,"acronym": 367,"person": 108,"cs-term": 290,"tool": 225,"product": 805,"abbreviation": 53,"cli-tool": 52},
-  "by_confidence": {"contested": 185,"creator-clarified": 96,"community-consensus": 1724}
+  "total": 2008,
+  "with_source": 1349,
+  "source_coverage_pct": 67.2,
+  "by_category": {"project": 105,"acronym": 367,"person": 108,"cs-term": 290,"tool": 226,"product": 807,"abbreviation": 53,"cli-tool": 52},
+  "by_confidence": {"contested": 185,"creator-clarified": 99,"community-consensus": 1724}
 }

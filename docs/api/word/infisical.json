@@ -1,0 +1,15 @@
+{
+  "word": "Infisical",
+  "ipa": "/ɪnˈfɪz ɪ kəl/",
+  "respelling_us": "in FIZ ickle",
+  "alt_ipa": [],
+  "alt_respelling_us": [],
+  "source_url": "https://www.youtube.com/watch?v=T9oFAxu_jAM",
+  "source_label": "Tony Dang (Infisical co-founder) @ Algora TV founder interview (0:00)",
+  "category": "product",
+  "confidence": "creator-clarified",
+  "notes": "Open source secrets manager that grew into a security stack for certificates, access and AI agents (github.com/Infisical/infisical, 33,111 stars on 2026-12-08). The s in the middle is voiced, so the name sounds exactly like \"in physical\": in-FIZ-ih-kul, never \"in-FISS-ih-kul\". Co-founder Tony Dang introduces himself with it at 0:00 of Algora's founder interview, \"My name's Tony. I'm one of the co-founders of Infisical\", and the founders say it the same way through YC's Root Access episode.",
+  "audio_url": "https://pronounce.renlab.ai/audio/infisical.mp3",
+  "url": "https://pronounce.renlab.ai/word/infisical",
+  "date_modified": "2026-12-08"
+}

@@ -2003,5 +2003,8 @@
   {"word": "ML-KEM", "slug": "ml-kem", "category": "acronym", "confidence": "community-consensus"},
   {"word": "Hetzner", "slug": "hetzner", "category": "product", "confidence": "creator-clarified"},
   {"word": "pstack", "slug": "pstack", "category": "project", "confidence": "creator-clarified"},
-  {"word": "poteto", "slug": "poteto", "category": "person", "confidence": "creator-clarified"}
+  {"word": "poteto", "slug": "poteto", "category": "person", "confidence": "creator-clarified"},
+  {"word": "Paseo", "slug": "paseo", "category": "tool", "confidence": "creator-clarified"},
+  {"word": "Thesys", "slug": "thesys", "category": "product", "confidence": "creator-clarified"},
+  {"word": "Infisical", "slug": "infisical", "category": "product", "confidence": "creator-clarified"}
 ]

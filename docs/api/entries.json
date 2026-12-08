@@ -30073,5 +30073,50 @@
   "audio_url": "https://pronounce.renlab.ai/audio/poteto.mp3",
   "url": "https://pronounce.renlab.ai/word/poteto",
   "date_modified": "2026-12-07"
+},
+{
+  "word": "Paseo",
+  "ipa": "/pəˈseɪ oʊ/",
+  "respelling_us": "puh SAY oh",
+  "alt_ipa": ["/pɑˈseɪ oʊ/"],
+  "alt_respelling_us": ["pah SAY oh"],
+  "source_url": "https://www.youtube.com/watch?v=l7WOYqOazj8&t=5s",
+  "source_label": "Mohamed Boudra (Paseo creator), \"I built a desktop and mobile app for coding agents\" (0:06)",
+  "category": "tool",
+  "confidence": "creator-clarified",
+  "notes": "Open source agentic development environment (github.com/getpaseo/paseo, 27,417 stars on 2026-12-08) that runs Claude Code, Codex, Copilot and other coding agents from a desktop, a phone or a terminal. The name is the Spanish word for a leisurely stroll, which English borrowed (Merriam-Webster: pə-ˈsā-(ˌ)ō). The stress is on the second syllable and that syllable is \"say\": puh-SAY-oh, never \"PASS-ee-oh\", \"PAY-see-oh\" or \"puh-ZEE-oh\". Mohamed Boudra, who built it, says it at 0:06 of his own demo video: \"Today I want to demo the remote features on Paseo.\" \"Pah SAY oh\", with a longer first vowel, is the other dictionary reading.",
+  "audio_url": "https://pronounce.renlab.ai/audio/paseo.mp3",
+  "url": "https://pronounce.renlab.ai/word/paseo",
+  "date_modified": "2026-12-08"
+},
+{
+  "word": "Thesys",
+  "ipa": "/ˈθiː sɪs/",
+  "respelling_us": "THEE sis",
+  "alt_ipa": [],
+  "alt_respelling_us": [],
+  "source_url": "https://www.youtube.com/watch?v=wuRIC0ZIFlc&t=21s",
+  "source_label": "Rabi Shanker Guha (Thesys CEO) @ MongoDB Ventures (0:21)",
+  "category": "product",
+  "confidence": "creator-clarified",
+  "notes": "The company behind C1, a generative UI API, and the maintainer of OpenUI, \"the open standard for generative UI\" (github.com/thesysdev/openui, 20,691 stars on 2026-12-08). It is said exactly like the academic word: THEE-sis, with a long e and the y a short i. Co-founder and CEO Rabi Shanker Guha introduces himself with it at 0:21 of MongoDB Ventures' interview, \"I'm the co-founder and CEO of Thesys\", and says it the same way on WisdomPlexus's podcast (0:30, 3:21). Not \"thuh-SEECE\", \"THESS-iss\" or \"the ZICE\".",
+  "audio_url": "https://pronounce.renlab.ai/audio/thesys.mp3",
+  "url": "https://pronounce.renlab.ai/word/thesys",
+  "date_modified": "2026-12-08"
+},
+{
+  "word": "Infisical",
+  "ipa": "/ɪnˈfɪz ɪ kəl/",
+  "respelling_us": "in FIZ ickle",
+  "alt_ipa": [],
+  "alt_respelling_us": [],
+  "source_url": "https://www.youtube.com/watch?v=T9oFAxu_jAM",
+  "source_label": "Tony Dang (Infisical co-founder) @ Algora TV founder interview (0:00)",
+  "category": "product",
+  "confidence": "creator-clarified",
+  "notes": "Open source secrets manager that grew into a security stack for certificates, access and AI agents (github.com/Infisical/infisical, 33,111 stars on 2026-12-08). The s in the middle is voiced, so the name sounds exactly like \"in physical\": in-FIZ-ih-kul, never \"in-FISS-ih-kul\". Co-founder Tony Dang introduces himself with it at 0:00 of Algora's founder interview, \"My name's Tony. I'm one of the co-founders of Infisical\", and the founders say it the same way through YC's Root Access episode.",
+  "audio_url": "https://pronounce.renlab.ai/audio/infisical.mp3",
+  "url": "https://pronounce.renlab.ai/word/infisical",
+  "date_modified": "2026-12-08"
 }
 ]
