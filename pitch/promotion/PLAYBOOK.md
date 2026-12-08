@@ -272,12 +272,32 @@ below came from a failure, not from theory. Read this before posting anywhere.
 - `id of tabs` comes back as text. Compare with `as integer`, or the lookup never matches.
 
 ## Copy rules
-- Hook first, the wrong reading named early, one memorable reason, one link.
+- Hook first: what the thing is and its story, or the maker's own line. Name the wrong reading
+  early, give one memorable reason and one link.
 - No asks for stars, upvotes, shares or follows. Ever. It is bannable on Reddit and
   against HN's guidelines.
 - Chinese channels get Chinese copy (hook in the first line), not a translation of the
   English thread.
 - Publish verbatim from the day's file; do not improvise in the composer.
+- **The nine-point gate** (owner, 2026-12-08: 「至少需要 9分再发吧」, after calling the earlier
+  posts 「垃圾 没意义」). Nothing goes out on any channel, not even the GitHub Discussion, until
+  blind readers give both the X thread and the 小红书 note a mean of 9 or more out of 10.
+  Readers get the copy alone and a fixed scale: 1 to 3 you scroll away, 4 to 5 you read it and
+  feel nothing, 6 to 7 you remember one thing, 8 you open the link or save it, 9 you forward it
+  or quote a line and can say why, 10 you go and do the thing. Three readers per version, three
+  fresh readers on the winner, at most three rounds. Never tell the readers which score is
+  wanted and never widen the scale to pass. Below 9, publish nothing and say so in the ledger.
+  On 2026-12-08 the pstack copy scored 6 and 5 after two rounds and went out as Discussion #57
+  anyway; that is what the gate is for.
+- Run the review as one Workflow with at most four agents in flight (a semaphore in the
+  script) and a retry after a pause for each failed agent. Ten agents at once were stopped by
+  the provider on 2026-12-08, and the owner's instruction was 「你自己控制速率重试呀」.
+- What readers rejected on 2026-12-07 and 2026-12-08: opening with 「X is two words」 (it
+  answers a question nobody asked); a name with no word on what the thing is (two readers took
+  pstack for the Linux command that prints stack traces); a view count or a star count in the
+  text (read as padding); 「this week's release」 before the names (reads as a product update);
+  IPA in a Chinese body; a punchline the reader cannot add up; 「each with a source link」 (658
+  rows have none); a title whose spaces push it over the limit.
 
 ## Report format
 One line per channel: posted + URL + platform status, or not posted + the exact reason.
