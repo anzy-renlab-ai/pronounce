@@ -1,6 +1,6 @@
 {
   "name": "pronounce",
-  "version": "2.51.0",
+  "version": "2.51.1",
   "description": "Pronounce developer jargon out loud — 2008+ confidence-tagged entries (Neon, Carbon, Hydrogen, Argon, GIF, JSON, JWT, …). Ships the pronounce-word skill and the pronounce MCP server.",
   "author": {
     "name": "anzy-renlab-ai",

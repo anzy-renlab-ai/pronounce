@@ -1,10 +1,16 @@
 # Changelog
 
+## v2.51.1 — 2026-12-08
+
+**Two notes no longer assume a pronoun.** No entries change (2,008 total).
+
+The notes of v2.51.0 said of Paseo "his own demo video" and of Infisical that its co-founder "introduces himself". Neither Mohamed Boudra's nor Tony Dang's public profile states a pronoun, so both notes now name the person and leave the pronoun out, and Paseo's clip label reads "a demo upload on their own channel". The readings, the sources and the clips are unchanged. The same phrase in the v2.51.0 entry below was corrected on the same day.
+
 ## v2.51.0 — 2026-12-08
 
 **Paseo in its maker's voice, and two names said against their spelling.** 3 new entries (2,008 total): Paseo, Thesys, Infisical.
 
-- **Paseo** /pəˈseɪ oʊ/ "puh SAY oh" — the open source agentic development environment for running Claude Code, Codex, Copilot and other coding agents from a desk, a phone or a terminal (27,417 stars). It is the Spanish word for a leisurely stroll, and the stress lands on the second syllable: puh-SAY-oh, or pah-SAY-oh with a longer first vowel, the two readings Merriam-Webster lists. Never "PASS-ee-oh" or "PAY-see-oh". Mohamed Boudra, who built it, says it at 0:06 of his own demo video: "Today I want to demo the remote features on Paseo."
+- **Paseo** /pəˈseɪ oʊ/ "puh SAY oh" — the open source agentic development environment for running Claude Code, Codex, Copilot and other coding agents from a desk, a phone or a terminal (27,417 stars). It is the Spanish word for a leisurely stroll, and the stress lands on the second syllable: puh-SAY-oh, or pah-SAY-oh with a longer first vowel, the two readings Merriam-Webster lists. Never "PASS-ee-oh" or "PAY-see-oh". Mohamed Boudra, who built it, says it at 0:06 of a demo video on their own channel: "Today I want to demo the remote features on Paseo."
 - **Thesys** /ˈθiː sɪs/ "THEE sis" — the generative UI company behind C1 and the maintainer of OpenUI (20,691 stars). It sounds exactly like "thesis": co-founder and CEO Rabi Shanker Guha introduces himself with it at 0:21 of MongoDB Ventures' interview, "I'm the co-founder and CEO of Thesys".
 - **Infisical** /ɪnˈfɪz ɪ kəl/ "in FIZ ickle" — the open source secrets manager (33,111 stars). The middle s is voiced, so the whole name sounds exactly like "in physical": co-founder Tony Dang says it at 0:00 of Algora's founder interview, "My name's Tony. I'm one of the co-founders of Infisical". A phoneme model returns the same sequence for his name and for the two words.
 - Rejected after checking their sources: **Strata** and **Archify** (no maker's statement found: neither README says how to say the name, and only third-party videos exist) and **llama.cpp** (again: a 72-minute interview with its maker was transcribed word by word, and he says "the llama" but never the repository's name).
