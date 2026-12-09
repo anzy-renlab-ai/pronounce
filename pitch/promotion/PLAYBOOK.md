@@ -40,9 +40,40 @@ below came from a failure, not from theory. Read this before posting anywhere.
    2026-12-04 the 小红书 form was filled and checked at 11:36 and the screen was locked at
    11:37. The form stayed ready in its tab and the channel was recorded as not posted; the
    owner pressed 发布 at 14:01 and it went out (also `ioreg -c IOHIDSystem`, field
-   `HIDIdleTime`, tells whether the owner is at the keyboard).
+   `HIDIdleTime`, tells whether the owner is at the keyboard). `HIDIdleTime` was under 300 ms all
+   evening on 2026-12-08 while the owner typed in other apps, so it only tells that somebody is at
+   the keyboard, not that it is free.
+8. **Talk to the owner's Chrome by process id, never by name (2026-12-08).** `tell application
+   "Google Chrome"` reaches any running Chrome with that bundle id. On 2026-12-08 a headless Chrome
+   left by another session since 02:59 took every command sent by name: the tab list showed its one
+   window with the bobo waitlist page, and `execute javascript` answered 「通过 AppleScript 执行
+   JavaScript 的功能已关闭」 while the owner's Chrome had that switch on. Two reports that day
+   said "Chrome has one tab" and the owner was asked to turn the switch on; both were wrong, and
+   the owner was brought four takeovers of about one second before the cause was found. Read with
+   `pitch/promotion/tools/cjs.swift` (below) before saying anything about tabs or switches.
 
 ## Channel-by-channel notes
+
+### Reaching one Chrome by process id (2026-12-08)
+- Build once: `swiftc -O pitch/promotion/tools/cjs.swift -o /tmp/cjs`. The owner's Chrome is the
+  `Google Chrome` line of `ps -axo pid,command` without `--headless`. `cjs wlist <pid>` lists
+  windows (index, id, active tab index, name) and `cjs tlist <pid> <window-index>` lists tabs
+  (index, id, title, address). Window and tab indexes follow z-order, so look them up by id before
+  each call: `CPID=<pid> CWID=<window id> CTID=<tab id> pitch/promotion/tools/wtab <js-file>…`
+  runs scripts in that tab and prints each value or error. The wrapper refuses to run without the
+  three ids, so it cannot land in yesterday's tab by accident.
+- What works by process id: reading any property and `execute javascript`, in hidden tabs too.
+- What is refused by process id: `make new tab` (-1701), the open-URL event (-1708) and
+  `set active tab index` (-1708). No page can be opened and no tab brought forward this way.
+- With no platform tab open and the owner unwilling to open any, the run of 2026-12-08 borrowed
+  one background tab of theirs (a page of their own site) and moved it from platform to platform
+  with `location.assign`, after telling them. Say which tab, and put it back at the end.
+- Find all of this out by process id, with the screen left alone. Do not test on the owner's
+  screen: the owner's words that evening were 「怎么 突然 又折腾我呀」 and 「你别玩我」.
+- The owner opened no page that evening. The pages of the runs of 2026-11-26 and 2026-12-04 were
+  opened by the agent, after 「视频号 你弄吧」 and three times 「抓我」. When the owner said
+  「之前就是你打开的」 they were right about those, and the answer 「六家的页面本来就开着」 was
+  wrong.
 
 ### X / Twitter — works, fully scriptable
 - Compose at `https://x.com/compose/post`; the editor is a contenteditable and React
@@ -72,6 +103,19 @@ below came from a failure, not from theory. Read this before posting anywhere.
 - Proof of the thread without the page: `curl -x http://127.0.0.1:7897
   'https://cdn.syndication.twimg.com/tweet-result?id=<id>&token=a&lang=en'` returns
   `in_reply_to_status_id_str`. Direct, without the proxy, the host does not answer.
+- **From a hidden tab, by process id (2026-12-08, 18:36 to 18:55, three posts).** The composer of
+  `/compose/post` mounts in a hidden tab and Post enables within seconds. On
+  `/compose/post?in_reply_to=<id>` the page holds two composers: the home timeline's inline one
+  (`tweetButtonInline`, empty and disabled) and the reply dialog (`[role="dialog"]` holding
+  `tweetTextarea_0` and `tweetButton`, "Reply回复"). Find the editor that holds the text, then the
+  button inside that editor's dialog; the inline button stays disabled and a guard that reads it
+  stops a good post. The dialog's button took up to ten seconds to enable. A picture goes in
+  through the dialog's `input[data-testid="fileInput"]` (base64 → File → DataTransfer → `files` →
+  `change`); its `src` still reads `blob:` when Post is pressed, and the picture arrives. The
+  toast's link is the new post. Press only when the text is equal, the button is enabled, the page
+  says "Replying to @handle" and the address carries the parent's id.
+- `api.fxtwitter.com/<handle>/status/<id>` gives `text`, `replying_to_status` and `media.all`
+  through the proxy; it is the read-back for a whole thread.
 
 ### LinkedIn — works from a background tab (first scripted post 2026-12-04, 11:28)
 - The owner added it on 2026-12-04 ("你后面把 linkin也加入发布的平台之一"). It needs a
@@ -150,6 +194,16 @@ below came from a failure, not from theory. Read this before posting anywhere.
   a newline between lines, and blank lines stay as empty lines. The topic list and its rows
   (`.mention-suggest-F02Ddw .tag-dVUDkJ`), the 自主声明 dialog and a JS click on 发布 all
   worked as on the video form.
+- **Image post from a hidden tab, 2026-12-08, stopped half way.** The image form is
+  `content/post/image?…`; its input is `input[type=file][accept*="image/png"]`, the title counts
+  `0/20`, the declaration box reads 请选择自主声明 until it is set. A paste with `\n\n` between
+  paragraphs gives one `.ace-line` per paragraph and keeps the empty lines. `#程序员` typed after
+  `insertParagraph` opened the list and became a chip. `#英语发音` typed next stayed plain text
+  and opened no list. The caret helper had put the caret at the end of that `.ace-line`, after the
+  chip and its trailing spaces; whether that is why the list stayed shut was not found out before
+  the owner stopped the run. The form was left half filled with 发布 enabled, which is not to
+  happen again: finish a form or clear it before a turn ends, and when the owner stops a run, say
+  in the report that a filled form is still open.
 - The comment manager (`creator-micro/interactive/comment`) opened on the newest work by
   itself. Its `comment/list/select` request carries `aweme_id`, which gives
   `https://www.douyin.com/video/<aweme_id>`. The comment box is
@@ -272,6 +326,12 @@ below came from a failure, not from theory. Read this before posting anywhere.
 - `id of tabs` comes back as text. Compare with `as integer`, or the lookup never matches.
 
 ## Copy rules
+- **No site address on what 抖音, 快手 and 视频号 show.** The owner's rule of 2026-11-26
+  (「套路一般都是 评论区 放 这种链接」): the card and the video for these three carry the GitHub
+  name in their footer and no address (`card-noaddr.html` beside `card.html`, 2026-12-08), and the
+  address goes in the first comment. 小红书 is the exception: its comments are a violation zone,
+  so its card carries the address and its body says 「地址在图上」. A body that says 「地址在图上」
+  is wrong on 抖音: write 「地址在评论区」 there.
 - Hook first: what the thing is and its story, or the maker's own line. Name the wrong reading
   early, give one memorable reason and one link.
 - No asks for stars, upvotes, shares or follows. Ever. It is bannable on Reddit and

@@ -1,0 +1,23 @@
+#!/bin/zsh
+# wtab <js-file>... : run scripts in one tab of one Chrome, found by ids, not by z-order indexes.
+#
+#   CPID  process id of the Chrome to talk to (the owner's is the "Google Chrome"
+#         process without --headless in `ps -axo pid,command`)
+#   CWID  window id, CTID  tab id, both read with `cjs wlist` and `cjs tlist`
+#   CJS   the built helper (default /tmp/cjs); build it once with
+#         swiftc -O pitch/promotion/tools/cjs.swift -o /tmp/cjs
+#
+# Each script file must end with an expression; its value or its error is printed.
+# Nothing here switches a tab or raises a window.
+CJS=${CJS:-/tmp/cjs}
+if [ -z "$CPID" ] || [ -z "$CWID" ] || [ -z "$CTID" ] || [ $# -eq 0 ]; then
+  echo "usage: CPID=<pid> CWID=<window id> CTID=<tab id> wtab <js-file>..." >&2
+  exit 2
+fi
+wi=$($CJS wlist $CPID | awk -F' \\| ' -v id=$CWID '$2==id{print $1}')
+if [ -z "$wi" ]; then echo "window $CWID not found in Chrome $CPID"; exit 1; fi
+ti=$($CJS tlist $CPID $wi | awk -F' \\| ' -v id=$CTID '$2==id{print $1}')
+if [ -z "$ti" ]; then echo "tab $CTID not found in window $CWID"; exit 1; fi
+for f in "$@"; do
+  $CJS js $CPID $wi $ti "$f" || exit 1
+done
