@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.52.0 — 2026-12-16
+
+**A star-name model said the maker's way.** 1 new entry (2,009 total): Vega.
+
+- **Vega** /ˈveɪ ɡə/ "VAY guh" — Niantic Spatial's real-world foundation model for physical AI, introduced on 2026-12-08 and discussed on Hacker News this week (497 points). Vega is also the name of the star in Lyra, which English dictionaries give as both VEE-guh and VAY-guh. At 0:05 of Niantic Spatial's own launch interview, CTO Brian McClendon says: "Today, we're launching Vega, our unified real-world foundation model for physical AI" — and says it the same way at 1:56 and 3:36. All three have the diphthong of "say" (the second formant rises from about 1650 to 2150 Hz while the first falls from about 440 to 320 Hz); the same speaker's /i/ in "speed" holds a steady formant near 2200 Hz. Not the VEE-guh of the star.
+- Rejected after reading their sources: **Sculta** (29,246 stars in two weeks, but no maker statement or community consensus found), **Olo**, **Covex**, **Zword**, **Tear** (no stated reading in their docs or threads) and **Skydive** (the spelling gives the reading). The 24 Stack Overflow tags the dictionary still cannot answer (iphone, wordpress, windows and the rest) stay out: they read as spelled.
+
 ## v2.51.1 — 2026-12-08
 
 **Two notes no longer assume a pronoun.** No entries change (2,008 total).

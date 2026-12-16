@@ -30118,5 +30118,20 @@
   "audio_url": "https://pronounce.renlab.ai/audio/infisical.mp3",
   "url": "https://pronounce.renlab.ai/word/infisical",
   "date_modified": "2026-12-08"
+},
+{
+  "word": "Vega",
+  "ipa": "/ˈveɪ ɡə/",
+  "respelling_us": "VAY guh",
+  "alt_ipa": ["/ˈviː ɡə/"],
+  "alt_respelling_us": ["VEE guh"],
+  "source_url": "https://www.youtube.com/watch?v=aNpavcLgR0U&t=5s",
+  "source_label": "Brian McClendon (Niantic Spatial CTO), \"He Helped Build Google Earth. Now He's Building Vega\" (0:05)",
+  "category": "product",
+  "confidence": "creator-clarified",
+  "notes": "Niantic Spatial's real-world foundation model for physical AI, introduced on 2026-12-08 (nianticspatial.com/blog/vega). Vega is also the name of the star in Lyra, and dictionaries list both VEE-guh and VAY-guh for it. Niantic Spatial CTO Brian McClendon says the company's reading three times in its own launch interview: at 0:05, \"Today, we're launching Vega, our unified real-world foundation model for physical AI\"; at 1:56, \"So Niantic Spatial's Vega model can now build localization maps at incredible speed\"; and at 3:36. All three have the /eɪ/ diphthong of \"say\" — the second formant glides from about 1650 to 2150 Hz while the first falls from about 440 to 320 Hz — where the same speaker's /i/ in \"speed\" holds a steady formant near 2200 Hz. Not the VEE-guh of the star.",
+  "audio_url": "https://pronounce.renlab.ai/audio/vega.mp3",
+  "url": "https://pronounce.renlab.ai/word/vega",
+  "date_modified": "2026-12-16"
 }
 ]
