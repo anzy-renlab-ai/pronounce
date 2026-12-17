@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<title>Skydive / Gemini card</title>
+<style>
+  :root { --ink:#f5f2ea; --dim:#9aa3ad; --accent:#7adfbb; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:100%; height:100vh; overflow:hidden; background:#0d1117; }
+  body {
+    display:flex; flex-direction:column; justify-content:space-between;
+    padding:5vh 7vw; color:var(--ink); height:100vh;
+    font-family:-apple-system,"PingFang SC","Helvetica Neue",Arial,sans-serif;
+  }
+  .top { font-size:2.1vw; letter-spacing:.22em; color:var(--dim); text-transform:uppercase; }
+  .hook { font-size:3.1vw; line-height:1.5; color:var(--dim); margin-top:2.4vh; max-width:26em; }
+  .head { margin-top:2.8vh; }
+  .row { margin-top:2.6vh; }
+  .word { font-size:8.8vw; font-weight:700; letter-spacing:-.02em; line-height:1; }
+  .say  { font-size:4.6vw; font-weight:700; color:var(--accent); margin-top:1.1vh; letter-spacing:-.01em; }
+  .ipa  { font-family:"SF Mono",ui-monospace,Menlo,monospace; font-size:2.6vw; color:var(--ink); opacity:.75; margin-top:.8vh; }
+  .why  { font-size:2.7vw; line-height:1.55; margin-top:2.4vh; max-width:26em; }
+  .why b { color:var(--accent); font-weight:700; }
+  .main { flex:1 1 auto; min-height:0; display:flex; flex-direction:column; justify-content:center; }
+  .bottom { flex:0 0 auto; display:flex; justify-content:space-between; align-items:flex-end; border-top:1px solid #222a33; padding-top:2.2vh; margin-top:2vh; }
+  .url  { font-family:"SF Mono",ui-monospace,Menlo,monospace; font-size:2.5vw; color:var(--ink); letter-spacing:-.01em; white-space:nowrap; }
+</style>
+<body>
+  <div class="main">
+    <div class="top">pronounce · 2,009 条开发者发音</div>
+    <div class="hook">OpenAI 的 Skydive 和 Google 的 Gemini：<br>一个送分，一个有坑。</div>
+    <div class="head">
+      <div class="row">
+        <div class="word">Skydive</div>
+        <div class="say">读 SKY-dive</div>
+        <div class="ipa">/ˈskaɪdaɪv/ · 就是「跳伞」</div>
+      </div>
+      <div class="row">
+        <div class="word">Gemini</div>
+        <div class="say">读 JEM-in-eye</div>
+        <div class="ipa">/ˈdʒɛmɪnaɪ/ · 结尾是 eye，不是 ni</div>
+      </div>
+    </div>
+    <div class="why">Skydive 就是 sky + dive，重音在 SKY。Gemini 跟双子座同音，重音在 JEM，最后一个音是 <b>eye</b>。</div>
+  </div>
+  <div class="bottom">
+    <div class="url">pronounce.renlab.ai/word/gemini</div>
+  </div>
+</body>
+</html>
