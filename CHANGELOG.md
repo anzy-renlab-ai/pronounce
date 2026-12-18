@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.53.0 — 2026-12-18
+
+**An element name for Google's newest frontier cybersecurity model.** 1 new entry (2,010 total): Gemini Titanium.
+
+- **Gemini Titanium** /ˈdʒɛmɪnaɪ taɪˈteɪniəm/ "jem in eye tie TAY nee um" — Google DeepMind's frontier cybersecurity model, announced on 2026-12-16 and on Hacker News the same day (740 points). Access is limited to vetted partners through the new Fairwind Beacon tier of the Fairwind Program, and Google says it builds on the safety and security stack of its Gemini 4 models. The name is the element, like the sibling rows Gemini 4 Oxygen, Krypton, Helium and Cobalt. Cambridge US gives titanium as /taɪˈteɪ.ni.əm/: stress the middle syllable, "tie-TAY-nee-um" — the first vowel is the /aɪ/ of "tie", not "TIE-tan-ee-um" or "tih-TAN-ee-um". UK English opens with a short i, /tɪˈteɪ.ni.əm/. Google's announcement is text only, so the row stays `community-consensus` on the dictionary reading.
+- Rejected after reading their sources: **Gemini Live 1** and **Gemini Live Duplex 1** (announced 12-16; "Live" and "Duplex" are ordinary English words whose readings the spellings give), **Gemini Decision 2** (ordinary word), **Muse Ember 1.1** ("Ember" already has a row and "Muse" reads as spelled), **Lyria 4** (no dictionary entry and no stated reading found), **Mistral 5 Nano and Flash** (ordinary words; Mistral already has a row), **Rune** (OpenCode's Rust UI framework, 942 points on 12-17, reads as spelled), **Pi1** and **iDroid** (no stated reading), **Pangram** and **Magnolia** (ordinary English words), and the week's Skydive clones (freefall, opensky, DeskDive, divemakeup, AnyDive and the rest: plain compounds). The 24 Stack Overflow tags the dictionary still cannot answer (iphone, wordpress, windows and the rest) stay out: they read as spelled.
+
 ## v2.52.0 — 2026-12-16
 
 **A star-name model said the maker's way.** 1 new entry (2,009 total): Vega.

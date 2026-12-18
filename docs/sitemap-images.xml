@@ -8036,4 +8036,8 @@
     <image:image><image:loc>https://pronounce.renlab.ai/og/vega.png</image:loc><image:caption>How to pronounce Vega — OG card</image:caption></image:image>
     <image:image><image:loc>https://pronounce.renlab.ai/badge/vega.svg</image:loc><image:caption>Pronunciation badge for Vega</image:caption></image:image>
   </url>
+  <url><loc>https://pronounce.renlab.ai/word/gemini-titanium</loc>
+    <image:image><image:loc>https://pronounce.renlab.ai/og/gemini-titanium.png</image:loc><image:caption>How to pronounce Gemini Titanium — OG card</image:caption></image:image>
+    <image:image><image:loc>https://pronounce.renlab.ai/badge/gemini-titanium.svg</image:loc><image:caption>Pronunciation badge for Gemini Titanium</image:caption></image:image>
+  </url>
 </urlset>
