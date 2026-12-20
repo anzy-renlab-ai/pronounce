@@ -1,6 +1,6 @@
-<h1 align="center">🔊 say-it · Pronounce</h1>
+<h1 align="center">🔊 Pronounce · say-it</h1>
 
-<p align="center"><strong>Neon, Carbon, Hydrogen, Argon: how to say Google's Gemini 4 model names. "jem in eye four" nee on, carbon, hy druh jen, argon. One Bash command pronounces 2,013 developer jargon names, each tagged with how settled its reading is.</strong></p>
+<p align="center"><strong>How to actually say 2,013 developer &amp; AI jargon names — arXiv, kubectl, nginx, Vite, Pydantic, Iosevka, Paseo, GIF — backed by 102 creator statements, 60 founder video clips, and instant audio.</strong></p>
 
 <p align="center">
 <a href="https://github.com/anzy-renlab-ai/pronounce/stargazers"><img src="https://img.shields.io/github/stars/anzy-renlab-ai/pronounce?style=social" alt="GitHub stars"></a>
@@ -34,51 +34,26 @@
 
 ---
 
-## 🚀 Try it in 30 seconds
+## 🏆 The developer & AI pronunciation cheat sheet (zero install)
 
-```bash
-curl -fsSL https://pronounce.renlab.ai/install.sh | bash   # one-liner, no clone
-export PATH="$HOME/.local/bin:$PATH"                        # only if ~/.local/bin is not on your PATH yet
-say-it "Gemini 4 Neon"
-```
+**2,013 entries, every one confidence-tagged** — **102 settled by the creator themselves**, **185 the community still argues about**, **1,726 tagged `community-consensus`**: the reading is widely used but no creator is on record. 659 carry no link.
 
-**Linux:** run `sudo apt install espeak-ng` first. **Windows:** git-bash + PowerShell, or WSL with `espeak-ng`.
-
-or the explicit way:
-
-```bash
-git clone https://github.com/anzy-renlab-ai/pronounce.git
-cd pronounce && ./install.sh
-export PATH="$HOME/.local/bin:$PATH"                        # only if ~/.local/bin is not on your PATH yet
-say-it "Gemini 4 Neon"
-```
-
-![say-it CLI demo — kubectl, YAML, TOML, Ghostty](pitch/say-it-cli-demo.gif)
-
-That's it. Now try `say-it --why "Gemini 4 Carbon"` for the Google video where the name is said (0:59), then `say-it "Gemini 4 Argon"`, `say-it GIF`, `say-it nginx` or `say-it Pydantic`, or `say-it quiz` to test yourself. Or skip install and use the browser at **[pronounce.renlab.ai](https://pronounce.renlab.ai)** — where 60 word pages link the **🎬 moment the creator says the name** (Google's own people on Gemini 4 Carbon, Argon and Hydrogen; Knuth on TeX, Lamport on LaTeX, Evan You on Vite, Stallman on GNU — [example: Gemini 4 Carbon](https://pronounce.renlab.ai/word/gemini-4-carbon)).
-
-> ⭐ If `say-it "Gemini 4 Neon"` saves you one cringey standup moment — **[star the repo](https://github.com/anzy-renlab-ai/pronounce)**. It nudges more devs to contribute their favorite mispronounced project name.
-
-<p align="center"><a href="https://star-history.com/#anzy-renlab-ai/pronounce&Date"><img src="https://api.star-history.com/svg?repos=anzy-renlab-ai/pronounce&type=Date" alt="Star history" width="600"></a></p>
-
----
-
-## 🏆 The developer pronunciation scoreboard
-
-**2,013 entries, every one confidence-tagged** — **102 settled by the creator themselves**, **185 the community still argues about**, **1,726 tagged `community-consensus`**: the reading is widely used but no creator is on record. 659 carry no link. The famous ones:
-
-### ✅ The creator said so
+### ✅ The creator said so (with receipts)
 
 | Word | It's… | …not | Settled by |
 |------|-------|------|-----------|
+| **[arXiv](https://pronounce.renlab.ai/word/arxiv)** | "AR-kive" (like *archive*) | "ar-ksiv" | Paul Ginsparg (founder, [video 2:22](https://pronounce.renlab.ai/word/arxiv)) |
 | **[GIF](https://pronounce.renlab.ai/word/gif)** | "jif" | "ghif" (hard-G speech cue) | Steve Wilhite (creator), NYT 2013 |
 | **[nginx](https://pronounce.renlab.ai/word/nginx)** | "engine X" | "n-jinx" | NGINX official |
+| **[Vite](https://pronounce.renlab.ai/word/vite)** | "veet" (French for *quick*) | "vight" / "vite-ee" | Evan You (creator, [video 0:21](https://pronounce.renlab.ai/word/vite)) |
 | **[YAML](https://pronounce.renlab.ai/word/yaml)** | "yam-ul" | "yammel" | YAML 1.2.2 spec |
 | **[GNU](https://pronounce.renlab.ai/word/gnu)** | "guh-NEW" (hard g) | "noo" | GNU Project |
 | **[LaTeX](https://pronounce.renlab.ai/word/latex)** | "lay-tek" | "lay-teks" | Lamport / LaTeX project |
 | **[etcd](https://pronounce.renlab.ai/word/etcd)** | "et-cee-dee" | "E-T-C-D" (spelled out) | etcd FAQ |
 | **[scrypt](https://pronounce.renlab.ai/word/scrypt)** | "s-crypt" | "script" | Colin Percival (creator), HN 2009 |
 | **[Pkl](https://pronounce.renlab.ai/word/pkl)** | "pickle" | "P-K-L" | Apple Pkl team, launch post |
+| **[Iosevka](https://pronounce.renlab.ai/word/iosevka)** | "yo-SEV-kuh" | "eye-oh-SEV-kuh" | Belleve Invis (creator), README & #219 |
+| **[Paseo](https://pronounce.renlab.ai/word/paseo)** | "puh-SAY-oh" | "PAH-see-oh" | Mohamed Boudra (creator, [video 0:06](https://pronounce.renlab.ai/word/paseo)) |
 
 ### ⚔️ Still contested — both readings are in active use
 
@@ -90,9 +65,50 @@ That's it. Now try `say-it --why "Gemini 4 Carbon"` for the Google video where t
 | **[JWT](https://pronounce.renlab.ai/word/jwt)** | "jot" (per RFC 7519) | "J-W-T" |
 | **[kubectl](https://pronounce.renlab.ai/word/kubectl)** | "koob-control" | "cube-cuddle" |
 
-Every cell has IPA, audio and a confidence tag. **[Browse all 2,013 entries →](https://pronounce.renlab.ai/browse)**
+### ⌨️ Bonus: how engineers read code symbols aloud
+
+| Symbol | Spoken in standups / interviews | Symbol | Spoken in standups / interviews |
+|--------|--------------------------------|--------|--------------------------------|
+| `~` | tilde (*TIL-duh*) / home | `^` | caret (*KAIR-ut*) / hat |
+| `` ` `` | backtick | `#` | hash / pound / octothorpe |
+| `!` | bang / not | `!=` / `!==` | not equal / strict not equal / bang equals |
+| `\|` | pipe / bar | `\|\|` / `&&` | or / and |
+| `->` | arrow / thin arrow | `=>` | fat arrow / arrow |
+| `::` | double colon / scope | `*` / `**` | star / splat / double star / globstar |
+| `&` | ampersand / address-of | `...` | spread / rest / ellipsis |
+
+Every word entry has IPA, audio and a confidence tag. **[Browse all 2,013 entries →](https://pronounce.renlab.ai/browse)** · **[🇨🇳 中文版 →](https://pronounce.renlab.ai/zh)**
 
 > Disagree with one? That's the whole point — [open an issue](https://github.com/anzy-renlab-ai/pronounce/issues/new/choose) with your reading and a source. The argument *is* the dataset.
+
+---
+
+## 🚀 Optional CLI: hear any word from your terminal
+
+```bash
+curl -fsSL https://pronounce.renlab.ai/install.sh | bash   # one-liner, no clone
+export PATH="$HOME/.local/bin:$PATH"                        # only if ~/.local/bin is not on your PATH yet
+say-it "arXiv"
+```
+
+**Linux:** run `sudo apt install espeak-ng` first. **Windows:** git-bash + PowerShell, or WSL with `espeak-ng`.
+
+or the explicit way:
+
+```bash
+git clone https://github.com/anzy-renlab-ai/pronounce.git
+cd pronounce && ./install.sh
+export PATH="$HOME/.local/bin:$PATH"                        # only if ~/.local/bin is not on your PATH yet
+say-it "arXiv"
+```
+
+![say-it CLI demo — kubectl, YAML, TOML, Ghostty](pitch/say-it-cli-demo.gif)
+
+That's it. Now try `say-it --why "Gemini 4 Carbon"` for the Google video where the name is said (0:59), then `say-it GIF`, `say-it nginx`, `say-it Pydantic`, or `say-it quiz` to test yourself. Or skip install and use the browser at **[pronounce.renlab.ai](https://pronounce.renlab.ai)** — where 60 word pages link the **🎬 moment the creator says the name** (Knuth on TeX, Lamport on LaTeX, Evan You on Vite, Stallman on GNU, Paul Ginsparg on arXiv — [example: arXiv](https://pronounce.renlab.ai/word/arxiv)).
+
+> ⭐ If this saves you one cringey standup moment — **[star the repo](https://github.com/anzy-renlab-ai/pronounce)**.
+
+<p align="center"><a href="https://star-history.com/#anzy-renlab-ai/pronounce&Date"><img src="https://api.star-history.com/svg?repos=anzy-renlab-ai/pronounce&type=Date" alt="Star history" width="600"></a></p>
 
 ---
 

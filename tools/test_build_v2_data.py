@@ -806,18 +806,18 @@ class RepositoryProductFactTests(unittest.TestCase):
         # animation (8.4 of 21.8 seconds) under a caption about the model names.
         self.assertNotIn("kubectl", demo, "the demo animation shows kubectl")
 
-    def test_first_screen_prints_the_readings_of_the_lead_names(self):
-        # A reader who came for "how to say Neon" had to install the tool or read
-        # 14-pixel text inside the animation to find the reading (review round 6).
+    def test_first_screen_leads_with_zero_install_dictionary_stats(self):
         readme = self.source("README.md")
         first_line = readme.split('<p align="center"><strong>', 1)[1].split("</strong>", 1)[0]
-        rows = self.dictionary_rows_by_lowercased_word()
-        for word in ("Gemini 4 Neon", "Gemini 4 Carbon", "Gemini 4 Hydrogen", "Gemini 4 Argon"):
-            with self.subTest(word=word):
-                respelling = rows[word.lower()][0][2]
-                # The line states the part the four readings share once.
-                self.assertIn(respelling[len("jem in eye four"):].strip(), first_line)
-            self.assertEqual(first_line.count('"jem in eye four"'), 1)
+        total, _ = self.dictionary_counts()
+        creator, _ = self.dictionary_confidence_counts()
+        self.assertIn(f"{total:,}", first_line)
+        self.assertIn(str(creator), first_line)
+        self.assertLess(
+            readme.index("### ✅ The creator said so"),
+            readme.index("curl -fsSL https://pronounce.renlab.ai/install.sh"),
+            "zero-install cheat sheet should appear above the CLI install block",
+        )
 
     def test_readme_prints_what_the_cli_prints(self):
         # The sample block showed a `--why` layout the command never printed.
@@ -853,13 +853,8 @@ class RepositoryProductFactTests(unittest.TestCase):
         self.assertIn('"Gemini 4 Neon"', why)
 
     def test_first_run_works_on_a_stock_mac(self):
-        # The installer writes ~/.local/bin, which a stock Mac does not keep on
-        # PATH, and until 2026-11-26 it only said so in prose. The README's
-        # "Try it in 30 seconds" block went straight on to `say-it`, so a reader
-        # who pasted it met "command not found". The same block now carries the
-        # line that fixes it, and the installer prints that line.
         readme = self.source("README.md")
-        quick = readme.split("## 🚀 Try it in 30 seconds", 1)[1].split("![", 1)[0]
+        quick = readme.split("## 🚀 Optional CLI:", 1)[1].split("![", 1)[0]
         blocks = re.findall(r"```bash\n(.*?)```", quick, re.DOTALL)
         self.assertGreaterEqual(len(blocks), 2, "the quick-start blocks are gone")
         export_line = 'export PATH="$HOME/.local/bin:$PATH"'
@@ -872,7 +867,6 @@ class RepositoryProductFactTests(unittest.TestCase):
                     positions[0],
                     next(i for i, line in enumerate(lines) if line.startswith('say-it "')),
                 )
-                self.assertTrue(lines[-1].startswith('say-it "Gemini 4 '), lines[-1])
 
         installer = self.source("install.sh")
         self.assertRegex(installer, r'echo "  export PATH=\\"\$PREFIX/bin:\\\$PATH\\""')
