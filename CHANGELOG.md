@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.54.0 — 2026-12-20
+
+**Genome, a gas and a race bend: three names that do not read as spelled.** 3 new entries (2,013 total): GNM, Gemini Helium, Chicane.
+
+- **GNM** /ˈdʒiːnoʊm/ "JEE nome" — Google's open-source 3D parametric human model ecosystem (GNM Head, and GNM Prediction released 2026-12-17), at #1 on GitHub trending on 2026-12-20 with 3,228 stars. GNM stands for Generative aNthropometric Model, and the README states the reading: "GNM - pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome." Say the word "genome" — not the letters G-N-M.
+- **Gemini Helium** /ˈdʒɛmɪnaɪ ˈhiːliəm/ "jem in eye HEE lee um" — Google's model for high-volume workloads, launched 2026-12-18 (814 points on Hacker News the same day), the successor to Gemini Hydrogen and named without the 4 of November's Gemini 4 rows. The pre-release row Gemini 4 Helium was added on 11-30 from the leak; Google's own channel says the shipped name at 0:07 of "Archive Classification: Gemini Helium": "So, I asked Gemini Helium inside Anti-Gravity to pull 10,000 open access works from museums and save them locally." Read it like the gas: HEE-lee-um.
+- **Chicane** /ʃɪˈkeɪn/ "shih KANE" — Manifold's open-source reverse proxy that sends AI attack agents into decoy files and fake credentials (announced 2026-12-17; 79 points on Hacker News on 12-19). It is the English word for the bends that slow race cars down: stress the second syllable, shih-KANE; Dictionary.com also lists the American variant chih-KANE (/tʃɪˈkeɪn/).
+- Rejected after reading their sources: **Anthropic's Rattle** (a Rust-like dependently typed research language, 800 points on 12-18, but "Rattle" is an everyday word and reads as spelled), **Muse Glimmer 1.5** and **Muse Video 2** (Meta models; ordinary words), **GPT-Live-1.2** (ordinary words), **MITNC-1.0** (the MIT + No Claude License, 1,811 points; an acronym), **Claudn't** (a joke refusal chatbot, 228 points; no stated reading), **SSHush** and **PiSKuit** (no stated reading), **Swarmholler**, **NoModem**, **freefall / opensky / DeskDive / divemakeup** and the other Skydive clones (plain compounds or spelling-given readings). The 24 Stack Overflow tags the dictionary still cannot answer (iphone, wordpress, windows and the rest) stay out: they read as spelled.
+
 ## v2.53.0 — 2026-12-18
 
 **An element name for Google's newest frontier cybersecurity model.** 1 new entry (2,010 total): Gemini Titanium.

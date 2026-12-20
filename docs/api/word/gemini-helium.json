@@ -1,0 +1,15 @@
+{
+  "word": "Gemini Helium",
+  "ipa": "/ˈdʒɛmɪnaɪ ˈhiːliəm/",
+  "respelling_us": "jem in eye HEE lee um",
+  "alt_ipa": [],
+  "alt_respelling_us": [],
+  "source_url": "https://www.youtube.com/watch?v=ZDYE_WrlS0M&t=7s",
+  "source_label": "Google @ \"Archive Classification: Gemini Helium\" (0:07)",
+  "category": "product",
+  "confidence": "creator-clarified",
+  "notes": "Google's Gemini model for high-volume workloads, launched 2026-12-18 (blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/; 814 points on Hacker News the same day). Google calls it Gemini Helium, without the 4 of the November Gemini 4 names, and positions it as the successor to Gemini Hydrogen. On Google's own channel, the speaker in \"Archive Classification: Gemini Helium\" says at 0:07: \"So, I asked Gemini Helium inside Anti-Gravity to pull 10,000 open access works from museums and save them locally.\" Read it like the gas: HEE-lee-um, stress on the first syllable — not he-LEE-um.",
+  "audio_url": "https://pronounce.renlab.ai/audio/gemini-helium.mp3",
+  "url": "https://pronounce.renlab.ai/word/gemini-helium",
+  "date_modified": "2026-12-20"
+}

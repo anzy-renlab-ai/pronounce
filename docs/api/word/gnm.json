@@ -1,0 +1,15 @@
+{
+  "word": "GNM",
+  "ipa": "/ˈdʒiːnoʊm/",
+  "respelling_us": "JEE nome",
+  "alt_ipa": [],
+  "alt_respelling_us": [],
+  "source_url": "https://github.com/google/GNM/blob/main/README.md",
+  "source_label": "google/GNM README: \"GNM - pronounced as genome (/ˈdʒiː.noʊm/)\"",
+  "category": "product",
+  "confidence": "creator-clarified",
+  "notes": "Google's open-source 3D parametric human model ecosystem: GNM Head, and GNM Prediction, released 2026-12-17 (3,228 stars on GitHub and #1 on GitHub trending on 2026-12-20). GNM stands for Generative aNthropometric Model, and the README states the reading itself: \"GNM - pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome.\" Say the word \"genome\" — JEE-nome — not the letters G-N-M and not \"gunm\".",
+  "audio_url": "https://pronounce.renlab.ai/audio/gnm.mp3",
+  "url": "https://pronounce.renlab.ai/word/gnm",
+  "date_modified": "2026-12-20"
+}

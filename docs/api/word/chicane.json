@@ -1,0 +1,15 @@
+{
+  "word": "Chicane",
+  "ipa": "/ʃɪˈkeɪn/",
+  "respelling_us": "shih KANE",
+  "alt_ipa": ["/tʃɪˈkeɪn/"],
+  "alt_respelling_us": ["chih KANE"],
+  "source_url": "https://www.dictionary.com/browse/chicane",
+  "source_label": "Dictionary.com — chicane: American /ʃɪˈkeɪn, tʃɪ-/ [shi-kayn, chi-], British /ʃɪˈkeɪn/",
+  "category": "tool",
+  "confidence": "community-consensus",
+  "notes": "Manifold's open-source reverse proxy that diverts AI attack agents and scanners into decoy files and fake credentials (github.com/manifold-security/chicane, announced 2026-12-17; 79 points on Hacker News on 12-19). The name is the English word chicane — the bends that slow race cars down, or a trick. Cambridge gives /ʃɪˈkeɪn/ for both UK and US: stress the second syllable, shih-KANE, with the ch of \"ship\". Dictionary.com also lists the American variant chih-KANE (/tʃɪˈkeɪn/). Neither Manifold's announcement nor the README states a reading.",
+  "audio_url": "https://pronounce.renlab.ai/audio/chicane.mp3",
+  "url": "https://pronounce.renlab.ai/word/chicane",
+  "date_modified": "2026-12-20"
+}

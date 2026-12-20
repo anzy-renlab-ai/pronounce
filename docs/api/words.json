@@ -2008,5 +2008,8 @@
   {"word": "Thesys", "slug": "thesys", "category": "product", "confidence": "creator-clarified"},
   {"word": "Infisical", "slug": "infisical", "category": "product", "confidence": "creator-clarified"},
   {"word": "Vega", "slug": "vega", "category": "product", "confidence": "creator-clarified"},
-  {"word": "Gemini Titanium", "slug": "gemini-titanium", "category": "product", "confidence": "community-consensus"}
+  {"word": "Gemini Titanium", "slug": "gemini-titanium", "category": "product", "confidence": "community-consensus"},
+  {"word": "GNM", "slug": "gnm", "category": "product", "confidence": "creator-clarified"},
+  {"word": "Gemini Helium", "slug": "gemini-helium", "category": "product", "confidence": "creator-clarified"},
+  {"word": "Chicane", "slug": "chicane", "category": "tool", "confidence": "community-consensus"}
 ]
