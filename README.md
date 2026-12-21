@@ -16,7 +16,7 @@
 🌐 <a href="https://pronounce.renlab.ai"><strong>pronounce.renlab.ai</strong></a> ·
 🇨🇳 <a href="https://pronounce.renlab.ai/zh" hreflang="zh-Hans">中文</a> ·
 📖 <a href="https://pronounce.renlab.ai/browse">Browse</a> ·
-🎯 <a href="https://pronounce.renlab.ai/quiz">Quiz</a> ·
+🎯 <a href="https://pronounce.renlab.ai/duel"><strong>Say-It Duel (Audio PK)</strong></a> ·
 🎮 <a href="https://pronounce.renlab.ai/daily">Dev Jargon 5</a> ·
 🎤 <a href="https://pronounce.renlab.ai/#hero-search">Voice search</a> ·
 🔗 Short link to any entry: <code>pronounce.renlab.ai/say/&lt;word&gt;</code> ·
@@ -28,7 +28,7 @@
 
 <p align="center">
   <a href="https://github.com/anzy-renlab-ai/pronounce/releases/download/v2.5.0/promo.mp4"><strong>▶ Watch the 47-second promo</strong> (with voice)</a> ·
-  <a href="https://pronounce.renlab.ai/quiz">🎯 Try the quiz</a> ·
+  <a href="https://pronounce.renlab.ai/duel"><strong>⚔️ Play Say-It Duel (Blind Audio PK)</strong></a> ·
   <a href="https://pronounce.renlab.ai/#hero-search">🎤 Voice search</a>
 </p>
 
