@@ -1,9 +1,9 @@
 {
   "categories": [
-    {"name": "product", "count": 811},
+    {"name": "product", "count": 813},
     {"name": "acronym", "count": 367},
     {"name": "cs-term", "count": 290},
-    {"name": "tool", "count": 227},
+    {"name": "tool", "count": 228},
     {"name": "person", "count": 108},
     {"name": "project", "count": 105},
     {"name": "abbreviation", "count": 53},

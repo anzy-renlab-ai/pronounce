@@ -8052,4 +8052,16 @@
     <image:image><image:loc>https://pronounce.renlab.ai/og/chicane.png</image:loc><image:caption>How to pronounce Chicane — OG card</image:caption></image:image>
     <image:image><image:loc>https://pronounce.renlab.ai/badge/chicane.svg</image:loc><image:caption>Pronunciation badge for Chicane</image:caption></image:image>
   </url>
+  <url><loc>https://pronounce.renlab.ai/word/garak</loc>
+    <image:image><image:loc>https://pronounce.renlab.ai/og/garak.png</image:loc><image:caption>How to pronounce garak — OG card</image:caption></image:image>
+    <image:image><image:loc>https://pronounce.renlab.ai/badge/garak.svg</image:loc><image:caption>Pronunciation badge for garak</image:caption></image:image>
+  </url>
+  <url><loc>https://pronounce.renlab.ai/word/gpt-ada</loc>
+    <image:image><image:loc>https://pronounce.renlab.ai/og/gpt-ada.png</image:loc><image:caption>How to pronounce GPT-Ada — OG card</image:caption></image:image>
+    <image:image><image:loc>https://pronounce.renlab.ai/badge/gpt-ada.svg</image:loc><image:caption>Pronunciation badge for GPT-Ada</image:caption></image:image>
+  </url>
+  <url><loc>https://pronounce.renlab.ai/word/ada</loc>
+    <image:image><image:loc>https://pronounce.renlab.ai/og/ada.png</image:loc><image:caption>How to pronounce Ada — OG card</image:caption></image:image>
+    <image:image><image:loc>https://pronounce.renlab.ai/badge/ada.svg</image:loc><image:caption>Pronunciation badge for Ada</image:caption></image:image>
+  </url>
 </urlset>

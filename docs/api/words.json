@@ -2011,5 +2011,8 @@
   {"word": "Gemini Titanium", "slug": "gemini-titanium", "category": "product", "confidence": "community-consensus"},
   {"word": "GNM", "slug": "gnm", "category": "product", "confidence": "creator-clarified"},
   {"word": "Gemini Helium", "slug": "gemini-helium", "category": "product", "confidence": "creator-clarified"},
-  {"word": "Chicane", "slug": "chicane", "category": "tool", "confidence": "community-consensus"}
+  {"word": "Chicane", "slug": "chicane", "category": "tool", "confidence": "community-consensus"},
+  {"word": "garak", "slug": "garak", "category": "tool", "confidence": "creator-clarified"},
+  {"word": "GPT-Ada", "slug": "gpt-ada", "category": "product", "confidence": "community-consensus"},
+  {"word": "Ada", "slug": "ada", "category": "product", "confidence": "community-consensus"}
 ]

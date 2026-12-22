@@ -30193,5 +30193,50 @@
   "audio_url": "https://pronounce.renlab.ai/audio/chicane.mp3",
   "url": "https://pronounce.renlab.ai/word/chicane",
   "date_modified": "2026-12-20"
+},
+{
+  "word": "garak",
+  "ipa": "/ˈɡæræk/",
+  "respelling_us": "GAIR ack",
+  "alt_ipa": [],
+  "alt_respelling_us": [],
+  "source_url": "https://github.com/NVIDIA/garak/blob/main/FAQ.md#how-do-i-pronounce-garak",
+  "source_label": "NVIDIA/garak FAQ: \"Emphasis on the first bit, GA-rak. Both 'a's like a in English 'hat', or à in French, or /æ/ in IPA.\"",
+  "category": "tool",
+  "confidence": "creator-clarified",
+  "notes": "NVIDIA's open-source LLM vulnerability scanner (github.com/NVIDIA/garak, 12,083 stars and trending on GitHub on 2026-12-22; arXiv:2406.11036, short for Generative AI Red-teaming & Assessment Kit, named after Elim Garak of Star Trek: Deep Space Nine). The very first item in FAQ.md states the creator's reading: \"Emphasis on the first bit, GA-rak. Both 'a's like a in English 'hat', or à in French, or /æ/ in IPA.\" Stress the first syllable — GAIR-ack — not guh-RACK.",
+  "audio_url": "https://pronounce.renlab.ai/audio/garak.mp3",
+  "url": "https://pronounce.renlab.ai/word/garak",
+  "date_modified": "2026-12-22"
+},
+{
+  "word": "GPT-Ada",
+  "ipa": "/ˌdʒiː piː ˈtiː ˈeɪdə/",
+  "respelling_us": "G P T EY duh",
+  "alt_ipa": [],
+  "alt_respelling_us": [],
+  "source_url": "https://www.dictionary.com/browse/ada",
+  "source_label": "Dictionary.com — Ada: /ˈeɪdə/ [ay-duh]",
+  "category": "product",
+  "confidence": "community-consensus",
+  "notes": "OpenAI's scientific research model and the first model available through the OpenAI Voyager program, announced 2026-12-21 (openai.com/index/gpt-ada-physics/; 355 points on Hacker News that day). Named after Ada Lovelace like OpenAI's earlier text-embedding-ada-002. Dictionary.com gives Ada as /ˈeɪdə/ (AY-duh, with the long A of \"day\"), not \"AH-duh\" and not \"EYE-duh\". Neither OpenAI's blog post nor its accompanying video says the model name aloud, so the row is community-consensus on the standard English name.",
+  "audio_url": "https://pronounce.renlab.ai/audio/gpt-ada.mp3",
+  "url": "https://pronounce.renlab.ai/word/gpt-ada",
+  "date_modified": "2026-12-22"
+},
+{
+  "word": "Ada",
+  "ipa": "/ˈeɪdə/",
+  "respelling_us": "EY duh",
+  "alt_ipa": [],
+  "alt_respelling_us": [],
+  "source_url": "https://www.dictionary.com/browse/ada",
+  "source_label": "Dictionary.com — Ada: /ˈeɪdə/ [ay-duh]",
+  "category": "product",
+  "confidence": "community-consensus",
+  "notes": "The strongly typed systems programming language named after Ada Lovelace (1980; still used in aerospace and safety-critical software), NVIDIA's Ada Lovelace GPU architecture, and the namesake of OpenAI's Ada embeddings and GPT-Ada. Dictionary.com gives /ˈeɪdə/ (AY-duh, with the long A of \"day\") — not \"AH-duh\" and not \"EYE-duh\".",
+  "audio_url": "https://pronounce.renlab.ai/audio/ada.mp3",
+  "url": "https://pronounce.renlab.ai/word/ada",
+  "date_modified": "2026-12-22"
 }
 ]

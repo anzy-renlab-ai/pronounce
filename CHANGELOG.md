@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.55.0 — 2026-12-22
+
+**NVIDIA's LLM scanner garak (both a's as in "hat"), plus GPT-Ada & Ada.**
+3 new entries (2,016 total): garak, GPT-Ada, Ada.
+
+- **garak** /ˈɡæræk/ "GAIR ack" — NVIDIA's open-source LLM vulnerability scanner (github.com/NVIDIA/garak, 12,083 stars and +678 stars on GitHub trending on 2026-12-22; arXiv:2406.11036). The very first item in FAQ.md states the creator's reading: "Emphasis on the first bit, GA-rak. Both 'a's like a in English 'hat', or à in French, or /æ/ in IPA." Stress the first syllable, not guh-RACK.
+- **GPT-Ada** /ˌdʒiː piː ˈtiː ˈeɪdə/ "G P T EY duh" — OpenAI's frontier science model and the first model available through OpenAI Voyager, announced 2026-12-21 (355 points on Hacker News). OpenAI's blog post and launch video do not say the name aloud, so the row stays `community-consensus` on Dictionary.com's Ada (/ˈeɪdə/, AY-duh — not AH-duh or EYE-duh).
+- **Ada** /ˈeɪdə/ "EY duh" — the systems programming language named after Ada Lovelace, NVIDIA's Ada Lovelace GPU architecture, and the namesake of OpenAI's Ada embeddings and GPT-Ada (previously missing even though `Lovelace` was in the dictionary). Dictionary.com gives /ˈeɪdə/ (AY-duh).
+- Rejected after reading their sources: **Cinetic** (Leonxlnx/cinetic, 9,345 stars, #1 on GitHub trending; `docs/brand/README.md` explains "cine + kinetic" without stating a reading, and its launch video narration uses stock Kokoro-82M TTS), **anarlog** (fastrepl/anarlog, 12,750 stars, renamed from Hyprnote/char; no stated reading), **FLiTo** (apple/FLiTo, #7 trending on Hugging Face, arXiv:2612.29504; no stated reading), **SpaceXSI** (154 points on HN; Frontier Model Forum announcement states no reading), **Opus 5.6 / Sonnet 5.6 / Kimi K3.2 Flash** (base names already in the dictionary), **OpenAI Voyager / Pi Roam / Darktable** (ordinary English words), and **NemoChonk / slean / techo5** (no stated non-obvious reading). The 24 Stack Overflow tags remain out: they read as spelled.
+
 ## v2.54.0 — 2026-12-20
 
 **Genome, a gas and a race bend: three names that do not read as spelled.** 3 new entries (2,013 total): GNM, Gemini Helium, Chicane.

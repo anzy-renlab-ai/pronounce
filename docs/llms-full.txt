@@ -2015,3 +2015,6 @@ Gemini Titanium | /ˈdʒɛmɪnaɪ taɪˈteɪniəm/ | jem in eye tie TAY nee um |
 GNM | /ˈdʒiːnoʊm/ | JEE nome | product | creator-clarified | https://github.com/google/GNM/blob/main/README.md
 Gemini Helium | /ˈdʒɛmɪnaɪ ˈhiːliəm/ | jem in eye HEE lee um | product | creator-clarified | https://www.youtube.com/watch?v=ZDYE_WrlS0M&t=7s
 Chicane | /ʃɪˈkeɪn/ | shih KANE | tool | community-consensus | https://www.dictionary.com/browse/chicane
+garak | /ˈɡæræk/ | GAIR ack | tool | creator-clarified | https://github.com/NVIDIA/garak/blob/main/FAQ.md#how-do-i-pronounce-garak
+GPT-Ada | /ˌdʒiː piː ˈtiː ˈeɪdə/ | G P T EY duh | product | community-consensus | https://www.dictionary.com/browse/ada
+Ada | /ˈeɪdə/ | EY duh | product | community-consensus | https://www.dictionary.com/browse/ada
