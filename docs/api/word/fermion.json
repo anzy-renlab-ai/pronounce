@@ -1,0 +1,15 @@
+{
+  "word": "Fermion",
+  "ipa": "/ˈfɜːrmiɒn/",
+  "respelling_us": "FUR mee on",
+  "alt_ipa": ["/ˈfɛrmiɒn/"],
+  "alt_respelling_us": ["FAIR mee on"],
+  "source_url": "https://dictionary.cambridge.org/us/dictionary/english/fermion",
+  "source_label": "Cambridge Dictionary (US) — fermion: /ˈfɝː.miˌɑːn/ (UK /ˈfɜː.mi.ɒn/); Dictionary.com: /ˈfɜr miˌɒn/ [fur-mee-on, fer-]",
+  "category": "cs-term",
+  "confidence": "community-consensus",
+  "notes": "Fermion Research (maker of Neutrino-2 and Fermion-KV, 710 points on Hacker News on 2026-12-24) and the fundamental particle class in quantum computing and physics (named by Paul Dirac after Enrico Fermi; sibling to Majorana, already in the dictionary). Cambridge US gives /ˈfɝː.miˌɑːn/ and Dictionary.com gives /ˈfɜr miˌɒn/ with variant /ˈfɛr-/ — stress the first syllable (\"FUR mee on\" or \"FAIR mee on\"), not \"fer MEE on\" and not \"FER my on\".",
+  "audio_url": "https://pronounce.renlab.ai/audio/fermion.mp3",
+  "url": "https://pronounce.renlab.ai/word/fermion",
+  "date_modified": "2026-12-25"
+}

@@ -1,5 +1,16 @@
 # Changelog
 
+## v2.56.0 — 2026-12-25
+
+**Fermion's Neutrino-2, Rust task manager Argus, and Helvetica.**
+4 new entries (2,020 total): Neutrino, Fermion, Argus, Helvetica.
+
+- **Neutrino** /nuːˈtriːnoʊ/ "noo TREE noh" — Fermion Research's compressed reasoning model family (`Neutrino-2`, a 26.4B looped reasoning model compressed 10.87x to 4.80 GB on Inkling-2-Mini, launched 2026-12-24; 710 points on Hacker News and trending on Hugging Face), named after the elementary particle. Cambridge US gives `/nuːˈtriː.noʊ/` (UK `/njuːˈtriː.nəʊ/`, Dictionary.com `/nuˈtri noʊ, nju-/`) — stress the middle syllable `TREE` and keep the Italian `-ino` as `EE noh`, not `NOO trih noh` or `noo TRY noh`.
+- **Fermion** /ˈfɜːrmiɒn/ "FUR mee on" — Fermion Research (maker of `Neutrino-2` and `Fermion-KV`) and the fundamental quantum-computing particle class named after Enrico Fermi (sibling to `Majorana`, already in the dictionary). Cambridge US gives `/ˈfɝː.miˌɑːn/` and Dictionary.com gives `/ˈfɜr miˌɒn/` (variant `FAIR mee on`) — stress the first syllable, not `fer MEE on` or `FER my on`.
+- **Argus** /ˈɑːrɡəs/ "AR gus" — modern Windows task manager written in Rust and GPUI Kit (`github.com/Ray-lea/Argus`, 36,200 stars and +11,887 stars on GitHub weekly trending on 2026-12-25). Its README states it is named after Argus Panoptes, the hundred-eyed giant of Greek mythology; Dictionary.com gives `/ˈɑr gəs/` (UK `/ˈɑːɡəs/`) — first-syllable stress with a hard `g` as in "go", not `AR jus` or `ar GUS`.
+- **Helvetica** /hɛlˈvɛtɪkə/ "hel VET ih kuh" — the classic 1957 Swiss sans-serif typeface in CSS and PostScript, surfaced by `Shellvetica` (a Unix-like OS running inside a TrueType font, 1,341 points on HN on 2026-12-23). Wiktionary gives `/hɛlˈvɛ.tɪ.kə/` — stress `VET` with a hard `t`, not `HEL veh tih kuh` and not `hel VEE shuh` (`Helvetia`).
+- Rejected after reading their sources: **NOCA** (`NVIDIA/NOCA`, 1,669 stars today on GitHub trending, arXiv:2612.29645 — README, paper, NVIDIA blog, and docs never state whether to say it as a word or spell out N-O-C-A, and no official NVIDIA video says it aloud), **Shellvetica** (plain portmanteau of `shell` + `Helvetica`; added `Helvetica`), **Inferrax** (`erfanzar/inferrex`, 333 points on HN, no stated reading), **anacron** (304 points on HN, Wikipedia carries no IPA or stated reading), **Bodhan AI** (no stated English reading), **GLM-5.4 / Kimi K3.2 Flash / Claude 5.6 Opus & Sonnet / Mistral Discovery / Aurora Silicon** (base names already in the dictionary; `Discovery`, `Blood`, `Daybreak`, `Horizon`, `Relic`, `Monty`, `Dory` read as spelled), and **Cinetic / anarlog / NemoChonk / FLiTo / Rune** (already reviewed). The 24 Stack Overflow tags remain out.
+
 ## v2.55.0 — 2026-12-22
 
 **NVIDIA's LLM scanner garak (both a's as in "hat"), plus GPT-Ada & Ada.**

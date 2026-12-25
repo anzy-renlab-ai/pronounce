@@ -8064,4 +8064,20 @@
     <image:image><image:loc>https://pronounce.renlab.ai/og/ada.png</image:loc><image:caption>How to pronounce Ada — OG card</image:caption></image:image>
     <image:image><image:loc>https://pronounce.renlab.ai/badge/ada.svg</image:loc><image:caption>Pronunciation badge for Ada</image:caption></image:image>
   </url>
+  <url><loc>https://pronounce.renlab.ai/word/neutrino</loc>
+    <image:image><image:loc>https://pronounce.renlab.ai/og/neutrino.png</image:loc><image:caption>How to pronounce Neutrino — OG card</image:caption></image:image>
+    <image:image><image:loc>https://pronounce.renlab.ai/badge/neutrino.svg</image:loc><image:caption>Pronunciation badge for Neutrino</image:caption></image:image>
+  </url>
+  <url><loc>https://pronounce.renlab.ai/word/fermion</loc>
+    <image:image><image:loc>https://pronounce.renlab.ai/og/fermion.png</image:loc><image:caption>How to pronounce Fermion — OG card</image:caption></image:image>
+    <image:image><image:loc>https://pronounce.renlab.ai/badge/fermion.svg</image:loc><image:caption>Pronunciation badge for Fermion</image:caption></image:image>
+  </url>
+  <url><loc>https://pronounce.renlab.ai/word/argus</loc>
+    <image:image><image:loc>https://pronounce.renlab.ai/og/argus.png</image:loc><image:caption>How to pronounce Argus — OG card</image:caption></image:image>
+    <image:image><image:loc>https://pronounce.renlab.ai/badge/argus.svg</image:loc><image:caption>Pronunciation badge for Argus</image:caption></image:image>
+  </url>
+  <url><loc>https://pronounce.renlab.ai/word/helvetica</loc>
+    <image:image><image:loc>https://pronounce.renlab.ai/og/helvetica.png</image:loc><image:caption>How to pronounce Helvetica — OG card</image:caption></image:image>
+    <image:image><image:loc>https://pronounce.renlab.ai/badge/helvetica.svg</image:loc><image:caption>Pronunciation badge for Helvetica</image:caption></image:image>
+  </url>
 </urlset>

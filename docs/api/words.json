@@ -2014,5 +2014,9 @@
   {"word": "Chicane", "slug": "chicane", "category": "tool", "confidence": "community-consensus"},
   {"word": "garak", "slug": "garak", "category": "tool", "confidence": "creator-clarified"},
   {"word": "GPT-Ada", "slug": "gpt-ada", "category": "product", "confidence": "community-consensus"},
-  {"word": "Ada", "slug": "ada", "category": "product", "confidence": "community-consensus"}
+  {"word": "Ada", "slug": "ada", "category": "product", "confidence": "community-consensus"},
+  {"word": "Neutrino", "slug": "neutrino", "category": "product", "confidence": "community-consensus"},
+  {"word": "Fermion", "slug": "fermion", "category": "cs-term", "confidence": "community-consensus"},
+  {"word": "Argus", "slug": "argus", "category": "tool", "confidence": "community-consensus"},
+  {"word": "Helvetica", "slug": "helvetica", "category": "product", "confidence": "community-consensus"}
 ]

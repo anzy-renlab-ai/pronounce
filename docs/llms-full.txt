@@ -2018,3 +2018,7 @@ Chicane | /ʃɪˈkeɪn/ | shih KANE | tool | community-consensus | https://www.d
 garak | /ˈɡæræk/ | GAIR ack | tool | creator-clarified | https://github.com/NVIDIA/garak/blob/main/FAQ.md#how-do-i-pronounce-garak
 GPT-Ada | /ˌdʒiː piː ˈtiː ˈeɪdə/ | G P T EY duh | product | community-consensus | https://www.dictionary.com/browse/ada
 Ada | /ˈeɪdə/ | EY duh | product | community-consensus | https://www.dictionary.com/browse/ada
+Neutrino | /nuːˈtriːnoʊ/ | noo TREE noh | product | community-consensus | https://dictionary.cambridge.org/us/dictionary/english/neutrino
+Fermion | /ˈfɜːrmiɒn/ | FUR mee on | cs-term | community-consensus | https://dictionary.cambridge.org/us/dictionary/english/fermion
+Argus | /ˈɑːrɡəs/ | AR gus | tool | community-consensus | https://www.dictionary.com/browse/argus
+Helvetica | /hɛlˈvɛtɪkə/ | hel VET ih kuh | product | community-consensus | https://en.wiktionary.org/wiki/Helvetica

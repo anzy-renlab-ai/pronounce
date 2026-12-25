@@ -1,0 +1,15 @@
+{
+  "word": "Argus",
+  "ipa": "/ˈɑːrɡəs/",
+  "respelling_us": "AR gus",
+  "alt_ipa": [],
+  "alt_respelling_us": [],
+  "source_url": "https://www.dictionary.com/browse/argus",
+  "source_label": "Dictionary.com — Argus: American /ˈɑr gəs/, British /ˈɑːɡəs/; Wiktionary: /ˈɑɹ.ɡəs/",
+  "category": "tool",
+  "confidence": "community-consensus",
+  "notes": "Modern Windows task manager built in Rust and GPUI Kit (github.com/Ray-lea/Argus, 36,200 stars and +11,887 stars on GitHub weekly trending on 2026-12-25). The README notes: \"The project is named after Argus Panoptes, the hundred-eyed giant of Greek mythology.\" Dictionary.com gives /ˈɑr gəs/ (UK /ˈɑːɡəs/) — stress the first syllable with a hard g as in \"go\" (\"AR gus\"), not soft j (\"AR jus\") and not \"ar GUS\".",
+  "audio_url": "https://pronounce.renlab.ai/audio/argus.mp3",
+  "url": "https://pronounce.renlab.ai/word/argus",
+  "date_modified": "2026-12-25"
+}

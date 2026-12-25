@@ -1,0 +1,15 @@
+{
+  "word": "Neutrino",
+  "ipa": "/nuːˈtriːnoʊ/",
+  "respelling_us": "noo TREE noh",
+  "alt_ipa": ["/njuːˈtriːnoʊ/"],
+  "alt_respelling_us": ["nyoo TREE noh"],
+  "source_url": "https://dictionary.cambridge.org/us/dictionary/english/neutrino",
+  "source_label": "Cambridge Dictionary (US) — neutrino: /nuːˈtriː.noʊ/ (UK /njuːˈtriː.nəʊ/); Dictionary.com: /nuˈtri noʊ, nju-/",
+  "category": "product",
+  "confidence": "community-consensus",
+  "notes": "Fermion Research's compressed reasoning model family (Neutrino-2, a 26.4B looped reasoning model compressed 10.87x to 4.80 GB on Inkling-2-Mini, launched 2026-12-24 — 710 points on Hacker News and trending on Hugging Face), named after the nearly massless elementary particle coined by Enrico Fermi as Italian for \"little neutral one\". Cambridge US gives /nuːˈtriː.noʊ/ and Dictionary.com gives /nuˈtri noʊ, nju-/ — stress the middle syllable TREE and keep the Italian -ino as \"EE noh\", not \"NOO trih noh\" and not \"noo TRY noh\".",
+  "audio_url": "https://pronounce.renlab.ai/audio/neutrino.mp3",
+  "url": "https://pronounce.renlab.ai/word/neutrino",
+  "date_modified": "2026-12-25"
+}
