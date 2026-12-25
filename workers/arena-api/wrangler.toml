@@ -1,0 +1,7 @@
+name = "say-it-arena-api"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[[kv_namespaces]]
+binding = "ARENA_KV"
+id = "bd31e2baaafe4a57a7ed94e1608bff20"

@@ -26,8 +26,15 @@ AUDIO_DIR = DUEL_DIR / "audio"
 AUDIO_DIR.mkdir(parents=True, exist_ok=True)
 MANIFEST_PATH = AUDIO_DIR / "manifest.json"
 
+NEURAL_VOICES = [
+    "en-US-AndrewNeural",
+    "en-US-AriaNeural",
+    "en-US-BrianNeural",
+]
+EDGE_TTS_BIN = os.environ.get("EDGE_TTS_BIN", "/Users/baidu/.local/bin/edge-tts")
 VOICE = "Samantha"
 RATE = 158
+TTS_ENGINE = os.environ.get("DUEL_TTS_ENGINE", "neural")
 
 # 60 carefully curated high-controversy words across 3 decks (20 each).
 # Every entry has a verified canonical reading (real_tts) and a classic real-world
@@ -1130,28 +1137,64 @@ def load_manifest() -> dict:
     return {}
 
 
-def stamp_of(text: str) -> str:
-    return hashlib.sha1(f"{VOICE}|{RATE}|{text}".encode("utf-8")).hexdigest()[:16]
+def voice_for_slug(slug: str) -> str:
+    """Pick one deterministic studio neural voice per word so BOTH real and trap
+    for a given word share the exact same speaker (zero timbre giveaway)."""
+    idx = int(hashlib.sha1(slug.encode("utf-8")).hexdigest()[:8], 16) % len(NEURAL_VOICES)
+    return NEURAL_VOICES[idx]
 
 
-def render_clip(key: str, text: str, manifest: dict) -> tuple[str, bool]:
+def stamp_of(text: str, voice: str) -> str:
+    return hashlib.sha1(f"{TTS_ENGINE}|{voice}|{RATE}|{text}".encode("utf-8")).hexdigest()[:16]
+
+
+def render_clip(key: str, text: str, voice: str, manifest: dict) -> tuple[str, bool]:
     out_mp3 = AUDIO_DIR / f"{key}.mp3"
-    st = stamp_of(text)
+    st = stamp_of(text, voice)
     if out_mp3.exists() and out_mp3.stat().st_size > 500 and manifest.get(key) == st:
         return key, False
-    with tempfile.NamedTemporaryFile(suffix=".aiff", delete=False) as tf:
-        aiff_path = tf.name
+
+    use_neural = TTS_ENGINE == "neural" and os.path.exists(EDGE_TTS_BIN)
+    raw_suffix = ".mp3" if use_neural else ".aiff"
+    with tempfile.NamedTemporaryFile(suffix=raw_suffix, delete=False) as tf:
+        raw_path = tf.name
     try:
-        subprocess.run(
-            ["say", "-v", VOICE, "-r", str(RATE), "-o", aiff_path, text],
-            check=True,
-            capture_output=True,
-        )
+        if use_neural:
+            last_err = None
+            for attempt in range(3):
+                try:
+                    subprocess.run(
+                        [EDGE_TTS_BIN, "--voice", voice, "--rate=-6%", "--text", text, "--write-media", raw_path],
+                        check=True,
+                        capture_output=True,
+                        timeout=25,
+                    )
+                    if os.path.exists(raw_path) and os.path.getsize(raw_path) > 400:
+                        last_err = None
+                        break
+                except Exception as exc:
+                    last_err = exc
+            if last_err is not None:
+                # Fallback to macOS say if neural edge-tts transient failure
+                os.unlink(raw_path)
+                with tempfile.NamedTemporaryFile(suffix=".aiff", delete=False) as tf2:
+                    raw_path = tf2.name
+                subprocess.run(
+                    ["say", "-v", VOICE, "-r", str(RATE), "-o", raw_path, text],
+                    check=True,
+                    capture_output=True,
+                )
+        else:
+            subprocess.run(
+                ["say", "-v", VOICE, "-r", str(RATE), "-o", raw_path, text],
+                check=True,
+                capture_output=True,
+            )
         subprocess.run(
             [
-                "ffmpeg", "-y", "-i", aiff_path,
+                "ffmpeg", "-y", "-i", raw_path,
                 "-ac", "1", "-ar", "24000", "-b:a", "48k",
-                "-af", "silenceremove=start_periods=1:start_silence=0.05:start_threshold=-45dB",
+                "-af", "silenceremove=start_periods=1:start_silence=0.04:start_threshold=-42dB,areverse,silenceremove=start_periods=1:start_silence=0.04:start_threshold=-42dB,areverse",
                 str(out_mp3),
             ],
             check=True,
@@ -1159,8 +1202,8 @@ def render_clip(key: str, text: str, manifest: dict) -> tuple[str, bool]:
         )
         return key, True
     finally:
-        if os.path.exists(aiff_path):
-            os.unlink(aiff_path)
+        if os.path.exists(raw_path):
+            os.unlink(raw_path)
 
 
 def build_og_image():
@@ -1229,20 +1272,21 @@ def main():
     manifest = load_manifest()
     tasks = []
     for e in all_entries:
-        tasks.append((f"{e['slug']}-real", e["real_tts"]))
-        tasks.append((f"{e['slug']}-trap", e["trap_tts"]))
+        v = voice_for_slug(e["slug"])
+        tasks.append((f"{e['slug']}-real", e["real_tts"], v))
+        tasks.append((f"{e['slug']}-trap", e["trap_tts"], v))
 
     rendered = 0
-    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
-        futs = [pool.submit(render_clip, k, t, manifest) for k, t in tasks]
+    with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool:
+        futs = [pool.submit(render_clip, k, t, v, manifest) for k, t, v in tasks]
         for fut in concurrent.futures.as_completed(futs):
             k, did = fut.result()
             if did:
                 rendered += 1
 
     # Update manifest cleanly after all renders succeed
-    for k, t in tasks:
-        manifest[k] = stamp_of(t)
+    for k, t, v in tasks:
+        manifest[k] = stamp_of(t, v)
     MANIFEST_PATH.write_text(json.dumps(manifest, indent=2, sort_keys=True) + "\n", encoding="utf-8")
 
     # Emit clean JSON & JS bundle
@@ -1278,7 +1322,7 @@ def main():
 
     build_og_image()
 
-    total_bytes = sum((AUDIO_DIR / f"{k}.mp3").stat().st_size for k, _ in tasks)
+    total_bytes = sum((AUDIO_DIR / f"{k}.mp3").stat().st_size for k, _, _ in tasks)
     print(f"Done: {len(all_entries)} words, {len(tasks)} MP3s ({rendered} newly rendered, {total_bytes // 1024} KB total)")
 
 

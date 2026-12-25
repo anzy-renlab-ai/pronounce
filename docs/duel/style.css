@@ -1130,3 +1130,150 @@ body {
   .arena-tab { padding: 9px 10px; }
   .arena-tab-top { font-size: 13px; }
 }
+
+/* ==================== LIVE LEADERBOARD & TEAM ROAST ==================== */
+.lb-card, .builder-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 18px 16px;
+  box-shadow: 0 6px 0 var(--surface-lip);
+  margin-bottom: 14px;
+}
+
+.lb-tabs {
+  display: flex;
+  gap: 6px;
+  margin: 10px 0 12px;
+  flex-wrap: wrap;
+}
+
+.lb-tab {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  border-radius: 999px;
+  padding: 6px 11px;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.lb-tab.active { background: var(--lime); color: #0c0d11; border-color: var(--lime); }
+
+.lb-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 10px;
+  border-radius: 10px;
+  border-bottom: 1px solid rgba(39, 43, 56, 0.55);
+  font-size: 13px;
+}
+.lb-row:last-child { border-bottom: none; }
+.lb-row.me { background: var(--lime-dim); border: 1px solid rgba(198, 255, 77, 0.35); }
+.lb-rank { font-family: var(--mono); font-weight: 900; width: 28px; color: var(--amber); flex-shrink: 0; }
+.lb-who { flex: 1; min-width: 0; text-align: left; }
+.lb-name { font-weight: 800; color: var(--fg); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lb-gh { color: var(--cyan); font-family: var(--mono); font-size: 11.5px; text-decoration: none; }
+.lb-gh:hover { text-decoration: underline; }
+.lb-score { font-family: var(--mono); font-weight: 900; color: var(--lime); text-align: right; white-space: nowrap; }
+.lb-empty { text-align: center; padding: 18px 8px; color: var(--muted); font-size: 13px; }
+
+.lb-submit-box {
+  margin: 12px 0;
+  padding: 12px 13px;
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgba(198, 255, 77, 0.08), var(--surface-2));
+  border: 1px solid rgba(198, 255, 77, 0.35);
+  text-align: left;
+}
+.lb-submit-head {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  font-weight: 800;
+  color: var(--lime);
+  margin-bottom: 8px;
+}
+.lb-inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.lb-rank-badge {
+  margin-top: 8px;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  font-weight: 900;
+  color: var(--lime);
+}
+
+.live-votes-note {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  color: var(--muted);
+  text-align: right;
+  margin-top: 3px;
+}
+
+/* Team Roast Builder */
+.preset-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0 12px;
+}
+.preset-btn {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--fg);
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 11.5px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.preset-btn:hover { border-color: var(--lime); color: var(--lime); }
+
+.word-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  max-height: 220px;
+  overflow-y: auto;
+  padding: 8px;
+  border-radius: 12px;
+  background: #101218;
+  border: 1px solid var(--border);
+  margin: 10px 0 12px;
+}
+.word-chip {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  border-radius: 999px;
+  padding: 5px 10px;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.word-chip.picked {
+  background: var(--lime);
+  color: #0c0d11;
+  border-color: var(--lime);
+}
+.builder-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.custom-banner {
+  background: linear-gradient(135deg, rgba(198, 255, 77, 0.14), rgba(100, 210, 255, 0.1));
+  border: 1px solid var(--lime);
+  border-radius: 16px;
+  padding: 15px 16px;
+  margin-bottom: 14px;
+}

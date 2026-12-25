@@ -191,6 +191,7 @@ test('Ghost Duel URL round-trips legacy params and live per-question rmarks/rtms
   assert.deepEqual(parsed, {
     mode: 'boss',
     boss: 'barraiser',
+    custom: null,
     deck: 'papers',
     seed: 'X7K2M9',
     rival: '安子岩',
@@ -215,11 +216,27 @@ test('Ghost Duel URL round-trips legacy params and live per-question rmarks/rtms
   assert.equal(Engine.compareGhostTurn(false, 1000, true, 4000).winner, 'ghost');
 
   // Rejects invalid values cleanly
-  const bad = Engine.parseDuelParams('mode=hack&boss=nope&deck=hacked&seed=x&rhits=9999&rmarks=abc&rtms=bad&lang=fr');
+  const bad = Engine.parseDuelParams('mode=hack&boss=nope&custom=bad&deck=hacked&seed=x&rhits=9999&rmarks=abc&rtms=bad&lang=fr');
   assert.deepEqual(bad, {
-    mode: null, boss: null, deck: null, seed: null, rival: null,
+    mode: null, boss: null, custom: null, deck: null, seed: null, rival: null,
     rhits: null, rpts: null, rmarks: null, rtms: null, lang: null,
   });
+});
+
+test('Custom Team Roast deck encoder/decoder round-trips cleanly and builds exact rounds', () => {
+  const slugs = ['garak', 'kubectl', 'nginx', 'dijkstra', 'parquet'];
+  const encoded = Engine.encodeCustomDeck(DECK, 'Infra Team Quiz', slugs);
+  const decoded = Engine.decodeCustomDeck(DECK, encoded);
+  assert.deepEqual(decoded, { title: 'Infra Team Quiz', slugs });
+
+  const url = Engine.buildDuelUrl('https://pronounce.renlab.ai/duel', { custom: encoded, seed: 'TEAM01', lang: 'en' });
+  const parsed = Engine.parseDuelParams(url.split('?')[1]);
+  assert.equal(parsed.custom, encoded);
+
+  const round = Engine.buildCustomRound(DECK, decoded.slugs, 'TEAM01');
+  assert.equal(round.length, 5);
+  assert.deepEqual(round.map((q) => q.entry.slug), slugs);
+  assert.equal(Engine.decodeCustomDeck(DECK, 'too-few|1,2'), null);
 });
 
 test('scoreAnswer, rankForHits, and evaluateSpoken work on both classic and new 2026 words', () => {

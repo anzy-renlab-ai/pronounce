@@ -6,6 +6,30 @@
   var DECK = window.DUEL_DECK || [];
   if (!E || !DECK.length) return;
 
+  var API_BASE = 'https://say-it-arena-api.anzy.workers.dev';
+  var TEAM_PRESETS = {
+    ai: {
+      en: 'AI Lab Onboarding',
+      zh: 'AI 算法组早会防社死考卷',
+      slugs: ['arxiv', 'claude', 'garak', 'gnm', 'neutrino', 'fermion', 'lecun', 'karpathy'],
+    },
+    frontend: {
+      en: 'Frontend Crew Quiz',
+      zh: '前端团队面试防社死考卷',
+      slugs: ['vite', 'svelte', 'helvetica', 'bezier', 'cache', 'json', 'wasm', 'gui'],
+    },
+    infra: {
+      en: 'Infra & K8s Gauntlet',
+      zh: '基础架构 / K8s 灵魂拷问',
+      slugs: ['kubectl', 'nginx', 'traefik', 'postgresql', 'etcd', 'sudo', 'chmod', 'tmux'],
+    },
+    papers: {
+      en: 'Paper Reading Club',
+      zh: '论文精读组生死考卷',
+      slugs: ['dijkstra', 'euler', 'fr-chet', 'cauchy', 'wasserstein', 'dirichlet', 'majorana', 'sch-lkopf'],
+    },
+  };
+
   var I18N = {
     en: {
       brand: 'SAY IT RIGHT!',
@@ -116,6 +140,28 @@
       suddenCleared: '👑 IMMORTAL — CLEARED ALL 120 WORDS!',
       repoCtaTitle: 'Want 2,020 sourced words in your terminal or IDE?',
       repoCtaLink: 'Star on GitHub (anzy-renlab-ai/pronounce) ↗',
+      boardBtn: '🏆 Board',
+      roastBtn: '🧪 Roast',
+      boardTitle: '🏆 Global Arena Leaderboard',
+      boardSub: 'Real-time scores synced via Cloudflare KV. Add your GitHub @handle to flex on the board.',
+      boardToday: 'Today',
+      boardAll: 'All-Time',
+      boardEmpty: 'No scores logged yet — be the first to claim #1!',
+      submitTitle: '🏆 CLAIM YOUR SPOT ON THE GLOBAL BOARD',
+      ghPlaceholder: 'GitHub @handle (optional)',
+      submitBtn: 'Submit Score',
+      submittedRank: function (r) { return '🎉 Live on board — Ranked #' + r + ' Today!'; },
+      liveVotes: function (n) { return 'Live global votes: ' + n; },
+      builderTitle: '🧪 Team Roast Quiz Builder',
+      builderSub: 'Pick 5–12 trap words your coworkers mispronounce, name the exam, and drop the link in Slack or WeChat.',
+      builderTitlePh: 'Quiz title (e.g. Frontend Onboarding Roast)',
+      builderSearchPh: 'Search 120 trap words (kubectl, garak, Dijkstra…)',
+      builderPlay: '▶ Preview Quiz',
+      builderCopy: '⚔️ Copy Team Link',
+      builderNeed5: 'Pick at least 5 words first!',
+      builderCopied: 'Team Roast quiz link copied — drop it in your team chat!',
+      customKicker: '🧪 CUSTOM TEAM ROAST EXAM',
+      customAccept: '▶ Take This Team Exam',
       footerHtml: 'Built on <a href="/">Pronounce</a> (2,020 sourced dev words) · <a href="https://github.com/anzy-renlab-ai/pronounce" target="_blank" rel="noopener">GitHub</a>',
     },
     zh: {
@@ -227,22 +273,46 @@
       suddenCleared: '👑 不死神话！全库 120 词零失误通关！',
       repoCtaTitle: '想要在终端 / VS Code 里随时查 2,020 个技术词？',
       repoCtaLink: '去 GitHub 点个 Star（anzy-renlab-ai/pronounce）↗',
+      boardBtn: '🏆 榜单',
+      roastBtn: '🧪 出卷',
+      boardTitle: '🏆 全球实时排行榜',
+      boardSub: '全网实时同步（Cloudflare KV）。填上你的 GitHub 账号，上榜直接挂主页外链！',
+      boardToday: '今日榜',
+      boardAll: '总榜',
+      boardEmpty: '今日榜暂无记录——快打一局抢下第 1 名！',
+      submitTitle: '🏆 提交成绩冲上全球榜（可挂 GitHub ID）',
+      ghPlaceholder: 'GitHub 账号（可选，如 torvalds）',
+      submitBtn: '上榜打卡',
+      submittedRank: function (r) { return '🎉 已实时上榜——当前今日第 #' + r + ' 名！'; },
+      liveVotes: function (n) { return '全球实时投票：' + n + ' 票'; },
+      builderTitle: '🧪 30 秒定制团队防社死考卷',
+      builderSub: '勾 5–12 个你们组天天念错的词，起个毒舌考卷名，生成链接直接甩进飞书/微信群！',
+      builderTitlePh: '考卷名称（如：前端组早会防社死考卷）',
+      builderSearchPh: '搜索 120 个社死词（kubectl / garak / 欧拉…）',
+      builderPlay: '▶ 立刻试考',
+      builderCopy: '⚔️ 复制考卷链接',
+      builderNeed5: '请先至少选满 5 个词！',
+      builderCopied: '定制考卷链接已复制，快甩进工作群！',
+      customKicker: '🧪 团队定制防社死考卷',
+      customAccept: '▶ 接受这份考卷',
       footerHtml: '词库源自开源项目 <a href="/zh">Pronounce</a>（2,020 词） · <a href="https://github.com/anzy-renlab-ai/pronounce" target="_blank" rel="noopener">GitHub</a>',
     },
   };
 
   var urlParams = E.parseDuelParams(window.location.search);
+  var parsedCustom = urlParams.custom ? E.decodeCustomDeck(DECK, urlParams.custom) : null;
   var defaultLang = urlParams.lang || (navigator.language && navigator.language.toLowerCase().startsWith('zh') ? 'zh' : 'en');
 
   var state = {
     lang: defaultLang,
     sfxOn: true,
-    arenaMode: urlParams.mode || 'boss', // 'boss' | 'sudden' | 'blitz' | 'wars' | 'classic'
+    arenaMode: urlParams.mode || (parsedCustom ? 'classic' : 'boss'), // 'boss' | 'sudden' | 'blitz' | 'wars' | 'classic'
     bossId: urlParams.boss || 'barraiser',
     playMode: 'ear', // 'ear' | 'speak' (used in classic)
-    screen: 'home', // 'home' | 'play' | 'result'
+    screen: 'home', // 'home' | 'play' | 'result' | 'board' | 'builder'
     deck: urlParams.deck || 'today',
     seed: urlParams.seed || E.todayISO(),
+    customDeck: parsedCustom, // { title, slugs } | null
     rival: urlParams.rival ? {
       name: urlParams.rival,
       hits: urlParams.rhits,
@@ -266,6 +336,7 @@
     playedB: false,
     playingSlot: null,
     playerName: '',
+    githubHandle: '',
     // Boss state
     playerHp: 100,
     bossHp: 120,
@@ -285,9 +356,99 @@
     ghostPlayerScore: 0,
     ghostRivalScore: 0,
     lastGhostVerdict: null,
+    // Live Cloudflare KV state
+    liveWars: {},
+    lbMode: 'sudden',
+    lbScope: 'daily', // 'daily' | 'allTime'
+    lbData: { daily: [], allTime: [], loading: false },
+    lbSubmitted: false,
+    lbRank: null,
+    // Team Roast Builder state
+    builderTitle: '',
+    builderQuery: '',
+    builderSlugs: ['garak', 'kubectl', 'nginx', 'arxiv', 'dijkstra', 'parquet', 'cache', 'vite'],
   };
 
-  try { state.playerName = localStorage.getItem('duel-name') || ''; } catch (e) {}
+  try {
+    state.playerName = localStorage.getItem('duel-name') || '';
+    state.githubHandle = localStorage.getItem('duel-github') || '';
+  } catch (e) {}
+
+  function fetchLiveWars() {
+    fetch(API_BASE + '/api/wars').then(function (r) { return r.json(); }).then(function (d) {
+      if (d && d.ok && d.wars) {
+        state.liveWars = d.wars;
+        if (state.screen === 'play' && state.arenaMode === 'wars' && state.answered) render();
+      }
+    }).catch(function () {});
+  }
+
+  function postWarVote(slug, pickedReal) {
+    fetch(API_BASE + '/api/wars/vote', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ slug: slug, side: pickedReal ? 'real' : 'rebel' }),
+    }).then(function (r) { return r.json(); }).then(function (d) {
+      if (d && d.ok && d.tally) {
+        state.liveWars[slug] = d.tally;
+        if (state.screen === 'play' && state.arenaMode === 'wars' && state.answered) render();
+      }
+    }).catch(function () {});
+  }
+
+  function fetchLeaderboard(mode) {
+    var m = mode || state.lbMode || 'sudden';
+    state.lbMode = m;
+    state.lbData.loading = true;
+    if (state.screen === 'board') render();
+    fetch(API_BASE + '/api/leaderboard?mode=' + encodeURIComponent(m) + '&day=' + encodeURIComponent(E.todayISO()))
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        state.lbData = {
+          daily: (d && d.daily) || [],
+          allTime: (d && d.allTime) || [],
+          loading: false,
+        };
+        if (state.screen === 'board' || state.screen === 'result') render();
+      })
+      .catch(function () {
+        state.lbData.loading = false;
+        if (state.screen === 'board') render();
+      });
+  }
+
+  function submitScoreToBoard() {
+    if (state.lbSubmitted) return;
+    var mode = state.arenaMode === 'wars' ? 'classic' : state.arenaMode;
+    var hits = state.marks.filter(Boolean).length;
+    fetch(API_BASE + '/api/leaderboard', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        mode: mode,
+        day: E.todayISO(),
+        name: state.playerName || (state.githubHandle ? '@' + state.githubHandle : (state.lang === 'zh' ? '匿名极客' : 'Dev')),
+        github: state.githubHandle,
+        hits: hits,
+        score: state.points,
+        killedBy: state.killedBy ? state.killedBy.entry.word : '',
+        bossId: state.arenaMode === 'boss' ? state.bossId : '',
+      }),
+    }).then(function (r) { return r.json(); }).then(function (d) {
+      if (d && d.ok) {
+        state.lbSubmitted = true;
+        state.lbRank = d.dailyRank || d.allRank || 1;
+        state.lbMode = mode;
+        state.lbData = { daily: d.daily || [], allTime: d.allTime || [], loading: false };
+        showToast(t().submittedRank(state.lbRank));
+        render();
+      }
+    }).catch(function () {
+      showToast(state.lang === 'zh' ? '网络波动，稍后再试' : 'Network hiccup — try again');
+    });
+  }
+
+  fetchLiveWars();
 
   var activeAudio = null;
   var audioCache = {};
@@ -540,8 +701,15 @@
     else state.seed = E.randomSeedCode();
 
     if (!opts.keepRival) state.rival = null;
+    if (!opts.customDeck) state.customDeck = null;
+    else state.customDeck = opts.customDeck;
+    state.lbSubmitted = false;
+    state.lbRank = null;
 
-    if (mode === 'boss') {
+    if (opts.customDeck && opts.customDeck.slugs) {
+      state.arenaMode = 'classic';
+      state.questions = E.buildCustomRound(DECK, opts.customDeck.slugs, state.seed);
+    } else if (mode === 'boss') {
       var boss = E.BOSSES[state.bossId] || E.BOSSES.staff;
       state.questions = E.buildBossRound(DECK, boss.id, state.seed);
       state.playerHp = boss.playerHp;
@@ -639,6 +807,7 @@
       state.warChoices.push({ entry: q.entry, pickedReal: pickedReal });
       state.marks.push(pickedReal);
       state.points += 100;
+      postWarVote(q.entry.slug, pickedReal);
       playSfx('hit', 2);
       render('pop');
       preloadPair(state.questions[state.idx + 1]);
@@ -807,6 +976,7 @@
     return E.buildDuelUrl(base, {
       mode: state.arenaMode,
       boss: state.arenaMode === 'boss' ? state.bossId : null,
+      custom: state.customDeck ? E.encodeCustomDeck(DECK, state.customDeck.title, state.customDeck.slugs) : null,
       deck: state.deck,
       seed: freshSeed ? E.randomSeedCode() : state.seed,
       rival: state.playerName || (state.lang === 'zh' ? '神秘挑战者' : 'Challenger'),
@@ -1010,10 +1180,94 @@
       '<header class="topbar">' +
         '<a class="brand" id="go-home"><span class="brand-dot"></span><span>' + esc(t().brand) + '</span></a>' +
         '<div class="top-controls">' +
-          '<button class="chip-btn" id="toggle-sfx" aria-label="Toggle sound effects">' + (state.sfxOn ? '🔊 SFX' : '🔇 SFX') + '</button>' +
-          '<button class="chip-btn" id="toggle-lang">' + (state.lang === 'zh' ? 'EN' : '中文') + '</button>' +
+          '<button class="chip-btn ' + (state.screen === 'board' ? 'active' : '') + '" id="open-board">' + esc(t().boardBtn) + '</button>' +
+          '<button class="chip-btn ' + (state.screen === 'builder' ? 'active' : '') + '" id="open-builder">' + esc(t().roastBtn) + '</button>' +
+          '<button class="chip-btn" id="toggle-sfx" aria-label="Toggle sound effects">' + (state.sfxOn ? '🔊' : '🔇') + '</button>' +
+          '<button class="chip-btn" id="toggle-lang">' + (state.lang === 'zh' ? 'EN' : '中') + '</button>' +
         '</div>' +
       '</header>'
+    );
+  }
+
+  function renderBoardRows(rows, mode) {
+    if (state.lbData.loading) {
+      return '<div class="lb-empty">' + esc(state.lang === 'zh' ? '正在拉取全网实时榜…' : 'Loading live global board…') + '</div>';
+    }
+    if (!rows || !rows.length) {
+      return '<div class="lb-empty">' + esc(t().boardEmpty) + '</div>';
+    }
+    return rows.map(function (r, idx) {
+      var ghHtml = r.github ? ' <a class="lb-gh" href="https://github.com/' + esc(r.github) + '" target="_blank" rel="noopener">@' + esc(r.github) + ' ↗</a>' : '';
+      var meta = mode === 'sudden'
+        ? (r.hits + (state.lang === 'zh' ? ' 词' : ' words') + (r.killedBy ? ' · 💀 ' + r.killedBy : ''))
+        : (r.score + ' ' + t().pts + ' · ' + r.hits + (state.lang === 'zh' ? ' 命中' : ' hits'));
+      return (
+        '<div class="lb-row">' +
+          '<span class="lb-rank">#' + (idx + 1) + '</span>' +
+          '<div class="lb-who"><div class="lb-name">' + esc(r.name) + ghHtml + '</div></div>' +
+          '<div class="lb-score">' + esc(meta) + '</div>' +
+        '</div>'
+      );
+    }).join('');
+  }
+
+  function renderBoard() {
+    var rows = state.lbScope === 'allTime' ? state.lbData.allTime : state.lbData.daily;
+    return (
+      '<section class="lb-card">' +
+        '<h1 class="hero-h1" style="font-size:24px;">' + esc(t().boardTitle) + '</h1>' +
+        '<p class="hero-sub" style="margin-bottom:10px;">' + esc(t().boardSub) + '</p>' +
+        '<div class="lb-tabs">' +
+          ['sudden', 'blitz', 'boss'].map(function (m) {
+            var lbl = m === 'sudden' ? '💀 ' + t().arenas.sudden.name : m === 'blitz' ? '⏱️ ' + t().arenas.blitz.name : '⚔️ ' + t().arenas.boss.name;
+            return '<button class="lb-tab ' + (state.lbMode === m ? 'active' : '') + '" data-lb-mode="' + m + '">' + esc(lbl) + '</button>';
+          }).join('') +
+        '</div>' +
+        '<div class="lb-tabs" style="margin-top:0;">' +
+          '<button class="lb-tab ' + (state.lbScope === 'daily' ? 'active' : '') + '" data-lb-scope="daily">' + esc(t().boardToday) + '</button>' +
+          '<button class="lb-tab ' + (state.lbScope === 'allTime' ? 'active' : '') + '" data-lb-scope="allTime">' + esc(t().boardAll) + '</button>' +
+        '</div>' +
+        '<div>' + renderBoardRows(rows, state.lbMode) + '</div>' +
+        '<button class="primary-btn" id="back-home" style="margin-top:14px;">' + esc(t().backHome) + '</button>' +
+      '</section>'
+    );
+  }
+
+  function renderBuilder() {
+    var isZh = state.lang === 'zh';
+    var q = (state.builderQuery || '').toLowerCase().trim();
+    var filtered = DECK.filter(function (e) {
+      if (!q) return true;
+      return e.word.toLowerCase().indexOf(q) !== -1 || e.slug.indexOf(q) !== -1 || e.deck.indexOf(q) !== -1;
+    });
+    var pickedSet = {};
+    state.builderSlugs.forEach(function (s) { pickedSet[s] = true; });
+
+    return (
+      '<section class="builder-card">' +
+        '<span class="hero-tag">🧪 TEAM ROAST · ZERO BACKEND</span>' +
+        '<h1 class="hero-h1" style="font-size:24px;">' + esc(t().builderTitle) + '</h1>' +
+        '<p class="hero-sub" style="margin-bottom:12px;">' + esc(t().builderSub) + '</p>' +
+        '<input class="name-input" id="builder-title" style="width:100%;margin-bottom:8px;" maxlength="36" placeholder="' + esc(t().builderTitlePh) + '" value="' + esc(state.builderTitle) + '">' +
+        '<div class="preset-row">' +
+          Object.keys(TEAM_PRESETS).map(function (k) {
+            var p = TEAM_PRESETS[k];
+            return '<button class="preset-btn" data-preset="' + k + '">' + esc(isZh ? p.zh : p.en) + '</button>';
+          }).join('') +
+        '</div>' +
+        '<input class="name-input" id="builder-search" style="width:100%;" placeholder="' + esc(t().builderSearchPh) + '" value="' + esc(state.builderQuery) + '">' +
+        '<div class="section-label" style="margin-top:10px;">' + esc((isZh ? '已选 ' : 'SELECTED ') + state.builderSlugs.length + ' / 12') + '</div>' +
+        '<div class="word-picker">' +
+          filtered.map(function (e) {
+            return '<button class="word-chip ' + (pickedSet[e.slug] ? 'picked' : '') + '" data-toggle-slug="' + esc(e.slug) + '">' + esc(e.word) + '</button>';
+          }).join('') +
+        '</div>' +
+        '<div class="builder-actions">' +
+          '<button class="primary-btn" id="builder-copy">' + esc(t().builderCopy) + '</button>' +
+          '<button class="sec-btn" id="builder-play">' + esc(t().builderPlay) + '</button>' +
+        '</div>' +
+        '<button class="text-link-btn" id="back-home" style="margin-top:12px;width:100%;">' + esc(t().backHome) + '</button>' +
+      '</section>'
     );
   }
 
@@ -1132,7 +1386,17 @@
         '</div>';
     }
 
-    return rivalHtml + arenaTabsHtml + bodyCardHtml;
+    var customHtml = '';
+    if (state.customDeck && state.customDeck.slugs && !state.rival) {
+      customHtml =
+        '<section class="custom-banner">' +
+          '<div class="rival-kicker" style="color:var(--lime)">' + esc(t().customKicker) + '</div>' +
+          '<p class="rival-title">' + esc(state.customDeck.title + ' (' + state.customDeck.slugs.length + (isZh ? ' 词' : ' words') + ')') + '</p>' +
+          '<button class="primary-btn" id="accept-custom">' + esc(t().customAccept) + '</button>' +
+        '</section>';
+    }
+
+    return customHtml + rivalHtml + arenaTabsHtml + bodyCardHtml;
   }
 
   function renderPlay(animClass) {
@@ -1299,16 +1563,20 @@
 
       var warSplitHtml = '';
       if (isWars && Array.isArray(e.campSplit)) {
+        var live = state.liveWars[e.slug];
+        var sp = (live && Array.isArray(live.split)) ? live.split : e.campSplit;
+        var totalV = live ? live.total : 100;
         warSplitHtml =
           '<div class="war-split">' +
             '<div class="war-split-labels">' +
-              '<span style="color:var(--lime)">' + e.campSplit[0] + '% ' + esc(isZh ? '官方/主流' : 'Official') + '</span>' +
-              '<span style="color:var(--purple)">' + e.campSplit[1] + '% ' + esc(isZh ? '反骨派' : 'Rebel') + '</span>' +
+              '<span style="color:var(--lime)">' + sp[0] + '% ' + esc(isZh ? '官方/主流' : 'Official') + '</span>' +
+              '<span style="color:var(--purple)">' + sp[1] + '% ' + esc(isZh ? '反骨派' : 'Rebel') + '</span>' +
             '</div>' +
             '<div class="war-bar">' +
-              '<div class="war-bar-real" style="width:' + e.campSplit[0] + '%"></div>' +
-              '<div class="war-bar-rebel" style="width:' + e.campSplit[1] + '%"></div>' +
+              '<div class="war-bar-real" style="width:' + sp[0] + '%"></div>' +
+              '<div class="war-bar-rebel" style="width:' + sp[1] + '%"></div>' +
             '</div>' +
+            '<div class="live-votes-note">' + esc(t().liveVotes(totalV)) + '</div>' +
           '</div>';
       }
 
@@ -1460,8 +1728,15 @@
         '<div class="result-score">' + scoreLine + '</div>' +
         '<div class="result-grid">' + tiles + '</div>' +
         extraHtml +
-        '<div class="name-row">' +
-          '<input class="name-input" id="player-name" maxlength="20" placeholder="' + esc(t().namePlaceholder) + '" value="' + esc(state.playerName) + '">' +
+        '<div class="lb-submit-box">' +
+          '<div class="lb-submit-head">' + esc(t().submitTitle) + '</div>' +
+          '<div class="lb-inputs">' +
+            '<input class="name-input" id="player-name" maxlength="20" placeholder="' + esc(t().namePlaceholder) + '" value="' + esc(state.playerName) + '">' +
+            '<input class="name-input" id="github-handle" maxlength="39" placeholder="' + esc(t().ghPlaceholder) + '" value="' + esc(state.githubHandle) + '">' +
+          '</div>' +
+          (state.lbSubmitted
+            ? '<div class="lb-rank-badge">' + esc(t().submittedRank(state.lbRank || 1)) + '</div>'
+            : '<button class="sec-btn" id="submit-lb" style="width:100%;border-color:var(--lime);color:var(--lime);">' + esc(t().submitBtn) + '</button>') +
         '</div>' +
         '<button class="primary-btn" id="copy-duel-link">' + esc(t().challengeBtn) + '</button>' +
         '<div class="share-grid">' +
@@ -1490,6 +1765,8 @@
     if (!root) return;
     var mainHtml = state.screen === 'play' ? renderPlay(animClass)
       : state.screen === 'result' ? renderResult()
+      : state.screen === 'board' ? renderBoard()
+      : state.screen === 'builder' ? renderBuilder()
       : renderHome();
     root.innerHTML = renderTopbar() + '<main>' + mainHtml + '</main><footer class="footer">' + t().footerHtml + '</footer>';
     bindEvents();
@@ -1498,6 +1775,93 @@
   function bindEvents() {
     var goHome = document.getElementById('go-home');
     if (goHome) goHome.addEventListener('click', function () { clearTimers(); stopAudio(); state.screen = 'home'; render(); });
+
+    var openBoard = document.getElementById('open-board');
+    if (openBoard) openBoard.addEventListener('click', function () {
+      clearTimers(); stopAudio();
+      state.screen = 'board';
+      fetchLeaderboard(state.lbMode || 'sudden');
+    });
+
+    var openBuilder = document.getElementById('open-builder');
+    if (openBuilder) openBuilder.addEventListener('click', function () {
+      clearTimers(); stopAudio();
+      state.screen = 'builder';
+      render();
+    });
+
+    document.querySelectorAll('[data-lb-mode]').forEach(function (btn) {
+      btn.addEventListener('click', function () { fetchLeaderboard(btn.dataset.lbMode); });
+    });
+
+    document.querySelectorAll('[data-lb-scope]').forEach(function (btn) {
+      btn.addEventListener('click', function () { state.lbScope = btn.dataset.lbScope; render(); });
+    });
+
+    var bTitle = document.getElementById('builder-title');
+    if (bTitle) bTitle.addEventListener('input', function () { state.builderTitle = bTitle.value.slice(0, 36); });
+
+    var bSearch = document.getElementById('builder-search');
+    if (bSearch) bSearch.addEventListener('input', function () {
+      state.builderQuery = bSearch.value;
+      render();
+      var el = document.getElementById('builder-search');
+      if (el) { el.focus(); el.setSelectionRange(el.value.length, el.value.length); }
+    });
+
+    document.querySelectorAll('[data-preset]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var p = TEAM_PRESETS[btn.dataset.preset];
+        if (!p) return;
+        state.builderTitle = state.lang === 'zh' ? p.zh : p.en;
+        state.builderSlugs = p.slugs.slice();
+        render();
+      });
+    });
+
+    document.querySelectorAll('[data-toggle-slug]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var slug = btn.dataset.toggleSlug;
+        var i = state.builderSlugs.indexOf(slug);
+        if (i !== -1) state.builderSlugs.splice(i, 1);
+        else if (state.builderSlugs.length < 12) state.builderSlugs.push(slug);
+        render();
+      });
+    });
+
+    var bCopy = document.getElementById('builder-copy');
+    if (bCopy) bCopy.addEventListener('click', function () {
+      if (state.builderSlugs.length < 5) { showToast(t().builderNeed5); return; }
+      var base = window.location.origin && window.location.origin.startsWith('http')
+        ? window.location.origin + window.location.pathname
+        : 'https://pronounce.renlab.ai/duel';
+      var encoded = E.encodeCustomDeck(DECK, state.builderTitle || (state.lang === 'zh' ? '团队防社死考卷' : 'Team Roast'), state.builderSlugs);
+      var url = E.buildDuelUrl(base, { custom: encoded, seed: E.randomSeedCode(), lang: state.lang });
+      copyStr(url, t().builderCopied);
+    });
+
+    var bPlay = document.getElementById('builder-play');
+    if (bPlay) bPlay.addEventListener('click', function () {
+      if (state.builderSlugs.length < 5) { showToast(t().builderNeed5); return; }
+      startGame({
+        mode: 'classic',
+        customDeck: { title: state.builderTitle || (state.lang === 'zh' ? '团队防社死考卷' : 'Team Roast'), slugs: state.builderSlugs.slice() },
+      });
+    });
+
+    var acceptCustom = document.getElementById('accept-custom');
+    if (acceptCustom) acceptCustom.addEventListener('click', function () {
+      startGame({ mode: 'classic', customDeck: state.customDeck, seed: state.seed });
+    });
+
+    var ghInput = document.getElementById('github-handle');
+    if (ghInput) ghInput.addEventListener('input', function () {
+      state.githubHandle = ghInput.value.trim().replace(/^@+/, '').slice(0, 39);
+      try { localStorage.setItem('duel-github', state.githubHandle); } catch (e) {}
+    });
+
+    var submitLb = document.getElementById('submit-lb');
+    if (submitLb) submitLb.addEventListener('click', submitScoreToBoard);
 
     var langBtn = document.getElementById('toggle-lang');
     if (langBtn) langBtn.addEventListener('click', function () { state.lang = state.lang === 'zh' ? 'en' : 'zh'; render(); });
@@ -1525,7 +1889,7 @@
 
     var acceptBtn = document.getElementById('accept-duel');
     if (acceptBtn) acceptBtn.addEventListener('click', function () {
-      startGame({ mode: state.arenaMode, bossId: state.bossId, deck: state.deck, seed: state.seed, keepRival: true });
+      startGame({ mode: state.arenaMode, bossId: state.bossId, deck: state.deck, seed: state.seed, customDeck: state.customDeck, keepRival: true });
     });
 
     var startBossBtn = document.getElementById('start-boss');

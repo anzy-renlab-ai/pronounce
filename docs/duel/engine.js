@@ -509,6 +509,62 @@
     return { correct: false, matched: list[0] || '', reason: 'mismatch' };
   }
 
+  /**
+   * Build a deterministic round from an explicit list of slugs (for Custom Team Roast quizzes).
+   */
+  function buildCustomRound(entries, slugs, seedStr) {
+    var bySlug = {};
+    entries.forEach(function (e) { bySlug[e.slug] = e; });
+    var picked = [];
+    var seen = {};
+    (slugs || []).forEach(function (s) {
+      if (bySlug[s] && !seen[s] && picked.length < 15) {
+        seen[s] = true;
+        picked.push(bySlug[s]);
+      }
+    });
+    return assignSlots(picked, seedStr + '|custom');
+  }
+
+  /**
+   * Compact URL codec for Custom Team Roast quizzes: "<title>|<idx1,idx2,...>"
+   */
+  function encodeCustomDeck(entries, title, slugs) {
+    var idxBySlug = {};
+    entries.forEach(function (e, idx) { idxBySlug[e.slug] = idx; });
+    var indices = [];
+    var seen = {};
+    (slugs || []).forEach(function (s) {
+      var idx = idxBySlug[s];
+      if (typeof idx === 'number' && !seen[idx] && indices.length < 12) {
+        seen[idx] = true;
+        indices.push(idx);
+      }
+    });
+    var cleanTitle = String(title || '').replace(/[|\r\n<>]/g, ' ').trim().slice(0, 36) || 'Team Roast';
+    return cleanTitle + '|' + indices.join(',');
+  }
+
+  function decodeCustomDeck(entries, raw) {
+    if (!raw || typeof raw !== 'string') return null;
+    var sep = raw.lastIndexOf('|');
+    if (sep <= 0) return null;
+    var title = raw.slice(0, sep).trim().slice(0, 36);
+    var idxStr = raw.slice(sep + 1);
+    if (!/^\d{1,3}(,\d{1,3}){2,14}$/.test(idxStr)) return null;
+    var slugs = [];
+    var seen = {};
+    idxStr.split(',').forEach(function (tok) {
+      var idx = parseInt(tok, 10);
+      if (idx >= 0 && idx < entries.length && !seen[idx]) {
+        seen[idx] = true;
+        slugs.push(entries[idx].slug);
+      }
+    });
+    if (slugs.length < 3) return null;
+    return { title: title || 'Team Roast', slugs: slugs };
+  }
+
   function buildDuelUrl(baseUrl, opts) {
     var cleanBase = String(baseUrl || 'https://pronounce.renlab.ai/duel').split('?')[0].split('#')[0];
     var params = [];
@@ -517,6 +573,9 @@
     }
     if (opts.boss && BOSSES[opts.boss]) {
       params.push('boss=' + encodeURIComponent(opts.boss));
+    }
+    if (opts.custom) {
+      params.push('custom=' + encodeURIComponent(String(opts.custom).slice(0, 120)));
     }
     params.push('deck=' + encodeURIComponent(opts.deck || 'today'));
     params.push('seed=' + encodeURIComponent(opts.seed || todayISO()));
@@ -541,6 +600,7 @@
     var out = {
       mode: null,
       boss: null,
+      custom: null,
       deck: null,
       seed: null,
       rival: null,
@@ -558,6 +618,7 @@
       var v = decodeURIComponent(pair.slice(eq + 1));
       if (k === 'mode' && MODE_IDS.indexOf(v) !== -1) out.mode = v;
       if (k === 'boss' && BOSSES[v]) out.boss = v;
+      if (k === 'custom' && v.indexOf('|') > 0 && v.length <= 120) out.custom = v;
       if (k === 'deck' && /^(today|daily|ai|dev|papers|wars|fresh|mix)$/.test(v)) out.deck = v;
       if (k === 'seed' && /^[A-Za-z0-9_-]{4,24}$/.test(v)) out.seed = v;
       if (k === 'rival') out.rival = v.trim().slice(0, 20);
@@ -704,6 +765,9 @@
     randomSeedCode: randomSeedCode,
     buildRound: buildRound,
     buildBossRound: buildBossRound,
+    buildCustomRound: buildCustomRound,
+    encodeCustomDeck: encodeCustomDeck,
+    decodeCustomDeck: decodeCustomDeck,
     resolveBossTurn: resolveBossTurn,
     suddenDeathConfig: suddenDeathConfig,
     suddenDeathRank: suddenDeathRank,
