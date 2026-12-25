@@ -16,7 +16,7 @@
 🌐 <a href="https://pronounce.renlab.ai"><strong>pronounce.renlab.ai</strong></a> ·
 🇨🇳 <a href="https://pronounce.renlab.ai/zh" hreflang="zh-Hans">中文</a> ·
 📖 <a href="https://pronounce.renlab.ai/browse">Browse</a> ·
-🎯 <a href="https://pronounce.renlab.ai/duel"><strong>Say-It Duel (Audio PK)</strong></a> ·
+🎯 <a href="https://pronounce.renlab.ai/duel"><strong>Say-It Duel Arena (5 Modes · 120 Traps)</strong></a> ·
 🎮 <a href="https://pronounce.renlab.ai/daily">Dev Jargon 5</a> ·
 🎤 <a href="https://pronounce.renlab.ai/#hero-search">Voice search</a> ·
 🔗 Short link to any entry: <code>pronounce.renlab.ai/say/&lt;word&gt;</code> ·

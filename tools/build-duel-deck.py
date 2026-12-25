@@ -17,6 +17,9 @@ import sys
 import tempfile
 from PIL import Image, ImageDraw, ImageFont
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from duel_entries_v2 import EXTRA_ENTRIES
+
 REPO = pathlib.Path(__file__).resolve().parent.parent
 DUEL_DIR = REPO / "docs" / "duel"
 AUDIO_DIR = DUEL_DIR / "audio"
@@ -1185,15 +1188,15 @@ def build_og_image():
     # Subtle studio grid border
     draw.rounded_rectangle([28, 28, W - 28, H - 28], radius=24, fill="#13151b", outline="#262a35", width=2)
     # Top pill
-    pill_text = "EAR DUEL  ·  60 TRAP WORDS"
+    pill_text = "SAY-IT DUEL ARENA  ·  120 TRAP WORDS  ·  5 MODES"
     pill_font = font(20, True)
     pill_w = int(draw.textlength(pill_text, font=pill_font))
     draw.rounded_rectangle([72, 68, 72 + pill_w + 48, 114], radius=23, fill="#1f232e", outline="#c6ff4d", width=2)
     draw.text((96, 79), pill_text, fill="#c6ff4d", font=pill_font)
 
     # Headline
-    draw.text((72, 146), "Say It Right!", fill="#f7f4ec", font=font(76, True))
-    draw.text((72, 240), "Two clips. One is real. One is how everyone says it wrong.", fill="#a2a9b8", font=font(30, False))
+    draw.text((72, 146), "Say It Right! Arena", fill="#f7f4ec", font=font(72, True))
+    draw.text((72, 236), "Boss Battle · Sudden Death · 60s Blitz · Holy Wars · 1v1 Ghost Duel", fill="#a2a9b8", font=font(28, False))
 
     # Mini visual duel preview card
     draw.rounded_rectangle([72, 316, 1128, 494], radius=18, fill="#181b23", outline="#2e3342", width=2)
@@ -1210,7 +1213,7 @@ def build_og_image():
     draw.text((824, 404), '"AR-kive"  (REAL)', fill="#f7f4ec", font=font(26, True))
 
     # Footer
-    draw.text((72, 540), "pronounce.renlab.ai/duel   ·   Blind Audio PK  ·  Speak Mode  ·  1v1 Challenge Links", fill="#7d8596", font=font(24, False))
+    draw.text((72, 540), "pronounce.renlab.ai/duel   ·   120 Curated Traps  ·  Live Ghost 1v1  ·  Boss Battles", fill="#7d8596", font=font(24, False))
 
     out = REPO / "docs" / "og-duel.png"
     img.save(out, optimize=True)
@@ -1218,13 +1221,14 @@ def build_og_image():
 
 
 def main():
-    assert len(DECK_ENTRIES) == 60, f"Expected 60 entries, got {len(DECK_ENTRIES)}"
-    slugs = [e["slug"] for e in DECK_ENTRIES]
-    assert len(slugs) == len(set(slugs)), "Duplicate slugs in DECK_ENTRIES"
+    all_entries = DECK_ENTRIES + EXTRA_ENTRIES
+    assert len(all_entries) == 120, f"Expected 120 entries, got {len(all_entries)}"
+    slugs = [e["slug"] for e in all_entries]
+    assert len(slugs) == len(set(slugs)), "Duplicate slugs in all_entries"
 
     manifest = load_manifest()
     tasks = []
-    for e in DECK_ENTRIES:
+    for e in all_entries:
         tasks.append((f"{e['slug']}-real", e["real_tts"]))
         tasks.append((f"{e['slug']}-trap", e["trap_tts"]))
 
@@ -1241,10 +1245,10 @@ def main():
         manifest[k] = stamp_of(t)
     MANIFEST_PATH.write_text(json.dumps(manifest, indent=2, sort_keys=True) + "\n", encoding="utf-8")
 
-    # Emit clean JSON & JS bundle (strip internal *_tts cues? keep them minimal for debugging/reuse)
+    # Emit clean JSON & JS bundle
     public_entries = []
-    for e in DECK_ENTRIES:
-        public_entries.append({
+    for e in all_entries:
+        row = {
             "slug": e["slug"],
             "deck": e["deck"],
             "word": e["word"],
@@ -1261,7 +1265,10 @@ def main():
             "badgeZh": e["badge_zh"],
             "sourceUrl": e["source_url"],
             "speakAccept": e["speak_accept"],
-        })
+        }
+        if "camp_split" in e:
+            row["campSplit"] = e["camp_split"]
+        public_entries.append(row)
 
     json_path = DUEL_DIR / "deck.json"
     json_path.write_text(json.dumps(public_entries, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -1272,7 +1279,7 @@ def main():
     build_og_image()
 
     total_bytes = sum((AUDIO_DIR / f"{k}.mp3").stat().st_size for k, _ in tasks)
-    print(f"Done: {len(DECK_ENTRIES)} words, {len(tasks)} MP3s ({rendered} newly rendered, {total_bytes // 1024} KB total)")
+    print(f"Done: {len(all_entries)} words, {len(tasks)} MP3s ({rendered} newly rendered, {total_bytes // 1024} KB total)")
 
 
 if __name__ == "__main__":
