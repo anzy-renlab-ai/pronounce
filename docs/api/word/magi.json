@@ -1,0 +1,15 @@
+{
+  "word": "MAGI",
+  "ipa": "/ˈmeɪdʒaɪ/",
+  "respelling_us": "MAY jye",
+  "alt_ipa": ["/ˈmædʒaɪ/"],
+  "alt_respelling_us": ["MAJ eye"],
+  "source_url": "https://dictionary.cambridge.org/us/dictionary/english/magi",
+  "source_label": "Cambridge Dictionary (US/UK) — Magi: /ˈmeɪ.dʒaɪ/; Dictionary.com: /ˈmeɪ dʒaɪ, ˈmædʒ aɪ/",
+  "category": "product",
+  "confidence": "community-consensus",
+  "notes": "Sand.ai's open-weight audio-video generation MoE model family (MAGI-1 and the 482B MAGI-2, trending on Hugging Face on 2026-12-29), sharing its name with the classic English plural of magus (and Evangelion's three-node supercomputer). Sand.ai's model card and website do not state a reading, so this row stays community-consensus on Cambridge Dictionary (/ˈmeɪ.dʒaɪ/) and Dictionary.com (/ˈmeɪ dʒaɪ, ˈmædʒ aɪ/) — soft g and long i (\"MAY jye\", or \"MAJ eye\"), not \"MAH jee\" and not hard-g \"MAG ee\".",
+  "audio_url": "https://pronounce.renlab.ai/audio/magi.mp3",
+  "url": "https://pronounce.renlab.ai/word/magi",
+  "date_modified": "2026-12-29"
+}

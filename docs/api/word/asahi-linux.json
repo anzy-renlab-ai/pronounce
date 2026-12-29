@@ -1,0 +1,15 @@
+{
+  "word": "Asahi Linux",
+  "ipa": "/ɑːˈsɑːhi ˈlɪnəks/",
+  "respelling_us": "ah SAH hee LIN uks",
+  "alt_ipa": ["/ˈɑːsɑːhi ˈlɪnəks/"],
+  "alt_respelling_us": ["AH sah hee LIN uks"],
+  "source_url": "https://www.youtube.com/watch?v=COlvP4hODpY&t=35s",
+  "source_label": "Hector Martin (Asahi Linux founder) — KDE Akademy 2022 keynote (0:35); Wiktionary 朝日: [a̠sa̠çi]",
+  "category": "product",
+  "confidence": "creator-clarified",
+  "notes": "The community project porting Linux to Apple Silicon Macs (Progress Report: Linux 7.4 hit 547 points on Hacker News on 2026-12-27). Named after Japanese asahi (朝日 / 旭りんご, \"rising sun\" and the Japanese cultivar name for the McIntosh apple). At 0:35 of his KDE Akademy 2022 keynote, founder Hector Martin says: \"I'm gonna be talking about a little project of mine that is called Asahi Linux\" — open \"ah\" vowels with stress on SAH (\"ah SAH hee LIN uks\"), not \"uh SAY hee\", not \"ASS uh hee\", and not \"uh SAH high\".",
+  "audio_url": "https://pronounce.renlab.ai/audio/asahi-linux.mp3",
+  "url": "https://pronounce.renlab.ai/word/asahi-linux",
+  "date_modified": "2026-12-29"
+}

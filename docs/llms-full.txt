@@ -2022,3 +2022,6 @@ Neutrino | /nuːˈtriːnoʊ/ | noo TREE noh | product | community-consensus | ht
 Fermion | /ˈfɜːrmiɒn/ | FUR mee on | cs-term | community-consensus | https://dictionary.cambridge.org/us/dictionary/english/fermion
 Argus | /ˈɑːrɡəs/ | AR gus | tool | community-consensus | https://www.dictionary.com/browse/argus
 Helvetica | /hɛlˈvɛtɪkə/ | hel VET ih kuh | product | community-consensus | https://en.wiktionary.org/wiki/Helvetica
+Asahi Linux | /ɑːˈsɑːhi ˈlɪnəks/ | ah SAH hee LIN uks | product | creator-clarified | https://www.youtube.com/watch?v=COlvP4hODpY&t=35s
+MAGI | /ˈmeɪdʒaɪ/ | MAY jye | product | community-consensus | https://dictionary.cambridge.org/us/dictionary/english/magi
+Hyphanet | /ˈhaɪfənɛt/ | HYE fuh net | project | community-consensus | https://dictionary.cambridge.org/us/dictionary/english/hypha

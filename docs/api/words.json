@@ -2018,5 +2018,8 @@
   {"word": "Neutrino", "slug": "neutrino", "category": "product", "confidence": "community-consensus"},
   {"word": "Fermion", "slug": "fermion", "category": "cs-term", "confidence": "community-consensus"},
   {"word": "Argus", "slug": "argus", "category": "tool", "confidence": "community-consensus"},
-  {"word": "Helvetica", "slug": "helvetica", "category": "product", "confidence": "community-consensus"}
+  {"word": "Helvetica", "slug": "helvetica", "category": "product", "confidence": "community-consensus"},
+  {"word": "Asahi Linux", "slug": "asahi-linux", "category": "product", "confidence": "creator-clarified"},
+  {"word": "MAGI", "slug": "magi", "category": "product", "confidence": "community-consensus"},
+  {"word": "Hyphanet", "slug": "hyphanet", "category": "project", "confidence": "community-consensus"}
 ]

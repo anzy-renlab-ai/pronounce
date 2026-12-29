@@ -8080,4 +8080,16 @@
     <image:image><image:loc>https://pronounce.renlab.ai/og/helvetica.png</image:loc><image:caption>How to pronounce Helvetica — OG card</image:caption></image:image>
     <image:image><image:loc>https://pronounce.renlab.ai/badge/helvetica.svg</image:loc><image:caption>Pronunciation badge for Helvetica</image:caption></image:image>
   </url>
+  <url><loc>https://pronounce.renlab.ai/word/asahi-linux</loc>
+    <image:image><image:loc>https://pronounce.renlab.ai/og/asahi-linux.png</image:loc><image:caption>How to pronounce Asahi Linux — OG card</image:caption></image:image>
+    <image:image><image:loc>https://pronounce.renlab.ai/badge/asahi-linux.svg</image:loc><image:caption>Pronunciation badge for Asahi Linux</image:caption></image:image>
+  </url>
+  <url><loc>https://pronounce.renlab.ai/word/magi</loc>
+    <image:image><image:loc>https://pronounce.renlab.ai/og/magi.png</image:loc><image:caption>How to pronounce MAGI — OG card</image:caption></image:image>
+    <image:image><image:loc>https://pronounce.renlab.ai/badge/magi.svg</image:loc><image:caption>Pronunciation badge for MAGI</image:caption></image:image>
+  </url>
+  <url><loc>https://pronounce.renlab.ai/word/hyphanet</loc>
+    <image:image><image:loc>https://pronounce.renlab.ai/og/hyphanet.png</image:loc><image:caption>How to pronounce Hyphanet — OG card</image:caption></image:image>
+    <image:image><image:loc>https://pronounce.renlab.ai/badge/hyphanet.svg</image:loc><image:caption>Pronunciation badge for Hyphanet</image:caption></image:image>
+  </url>
 </urlset>

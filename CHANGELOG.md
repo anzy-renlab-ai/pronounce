@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.57.0 — 2026-12-29
+
+**Asahi Linux (founder-spoken), Sand.ai's MAGI-2, and Hyphanet.**
+3 new entries (2,023 total): Asahi Linux, MAGI, Hyphanet.
+
+- **Asahi Linux** /ɑːˈsɑːhi ˈlɪnəks/ "ah SAH hee LIN uks" — the Apple Silicon Linux port (`Progress Report: Linux 7.4` hit 547 points on Hacker News on 2026-12-27), named after Japanese *asahi* (朝日 / 旭りんご, "rising sun" and the Japanese name of the McIntosh apple). At 0:35 of his KDE Akademy 2022 keynote (`youtube.com/watch?v=COlvP4hODpY&t=35s`), founder Hector Martin says "a little project of mine that is called Asahi Linux" (`ah-SAH-hee LIN-uks`) — `creator-clarified`, not `uh-SAY-hee` or `ASS-uh-hee`.
+- **MAGI** /ˈmeɪdʒaɪ/ "MAY jye" — Sand.ai's open-weight 482B audio-video generation MoE model family (`sand-ai/MAGI-2`, trending on Hugging Face on 2026-12-29). Neither Sand.ai's site nor its model card states a reading, so this row stays `community-consensus` on Cambridge Dictionary (`/ˈmeɪ.dʒaɪ/`) and Dictionary.com (`/ˈmeɪ dʒaɪ, ˈmædʒ aɪ/`, variant `MAJ eye`) — soft `g` and long `i`, not `MAH-jee` or hard-g `MAG-ee`.
+- **Hyphanet** /ˈhaɪfənɛt/ "HYE fuh net" — the community continuation of the original 1999 Freenet decentralized P2P network, resurfaced by `Freenet 1.0` (1,421 points on HN on 2026-12-25) and named after fungal *hyphae*. Cambridge Dictionary, Dictionary.com, and Wiktionary all give `hypha` as `/ˈhaɪfə/` (`HYE fuh`) — not `HIF-uh-net` and not `HYPE-uh-net`.
+- Rejected after reading their sources: **gyurareru** (`ギュられる`, 569 points on HN on 12-27, Sanseidō's 2026 Japanese word of the year for losing one's job to AI — Nippon.com explains the *singularity* + *-rareru* pun without an English IPA or pronunciation guide), **MinerU** (`opendatalab/MinerU`, 88.7k stars, GitHub trending daily — README states no reading and no official creator pronunciation clip found), **lusor** (`lusor-ai/lusor`, 2.9k stars, GitHub trending daily — README states no reading and the linked 51s product video is instrumental music only), **LVGL** (`lvgl/lvgl`, 259 points Show HN on 12-26 — spelled-out initialism), **Zonos / Zyphra** (`Zyphra/ZONOS3-Small`, HF trending — blog and repo state no reading), **Umber Finch** (926 points HN on 12-28 — ordinary English words reading as spelled), **Fraude** (490 points HN on 12-28 — satire site with no stated reading), **Freenet / Claymation / Stem Fission / Rogue / Decepticon / TinyASR / Horizon / 3FS / Moltskin** (ordinary words or plain compounds), and **Cinetic / anarlog / NemoChonk / Kiri** (already reviewed or already in the dictionary). The 24 Stack Overflow tags remain out.
+
 ## v2.56.0 — 2026-12-25
 
 **Fermion's Neutrino-2, Rust task manager Argus, and Helvetica.**
