@@ -224,10 +224,10 @@ test('Ghost Duel URL round-trips legacy params and live per-question rmarks/rtms
 });
 
 test('Custom Team Roast deck encoder/decoder round-trips cleanly and builds exact rounds', () => {
-  const slugs = ['garak', 'kubectl', 'nginx', 'dijkstra', 'parquet'];
-  const encoded = Engine.encodeCustomDeck(DECK, 'Infra Team Quiz', slugs);
+  const slugs = ['claude', 'arxiv', 'nike', 'hermes', 'kettu'];
+  const encoded = Engine.encodeCustomDeck(DECK, 'Tech Team Quiz', slugs);
   const decoded = Engine.decodeCustomDeck(DECK, encoded);
-  assert.deepEqual(decoded, { title: 'Infra Team Quiz', slugs });
+  assert.deepEqual(decoded, { title: 'Tech Team Quiz', slugs });
 
   const url = Engine.buildDuelUrl('https://pronounce.renlab.ai/duel', { custom: encoded, seed: 'TEAM01', lang: 'en' });
   const parsed = Engine.parseDuelParams(url.split('?')[1]);
@@ -252,10 +252,10 @@ test('scoreAnswer, rankForHits, and evaluateSpoken work on both classic and new 
   assert.equal(Engine.evaluateSpoken(['cloud'], bySlug('claude')).correct, false);
   assert.equal(Engine.evaluateSpoken(['oiler'], bySlug('euler')).correct, true);
   assert.equal(Engine.evaluateSpoken(['you ler'], bySlug('euler')).correct, false);
-  assert.equal(Engine.evaluateSpoken(['traffic'], bySlug('traefik')).correct, true);
-  assert.equal(Engine.evaluateSpoken(['tray feek'], bySlug('traefik')).correct, false);
-  assert.equal(Engine.evaluateSpoken(['gair ack'], bySlug('garak')).correct, true);
-  assert.equal(Engine.evaluateSpoken(['guh rack'], bySlug('garak')).correct, false);
+  assert.equal(Engine.evaluateSpoken(['nye kee'], bySlug('nike')).correct, true);
+  assert.equal(Engine.evaluateSpoken(['bike'], bySlug('nike')).correct, false);
+  assert.equal(Engine.evaluateSpoken(['keh too'], bySlug('kettu')).correct, true);
+  assert.equal(Engine.evaluateSpoken(['kee too'], bySlug('kettu')).correct, false);
 });
 
 test('buildShareText produces mode-specific bilingual provocation text across all 5 modes', () => {
@@ -263,17 +263,17 @@ test('buildShareText produces mode-specific bilingual provocation text across al
   const bossEn = Engine.buildShareText({ mode: 'boss', bossId: 'barraiser', bossWon: true, playerHp: 62, marks: [true, true, true], lang: 'en', duelUrl: url });
   assert.match(bossEn, /BOSS KO'D with 62 HP/);
 
-  const sudZh = Engine.buildShareText({ mode: 'sudden', survived: 14, killedBy: 'garak', lang: 'zh', duelUrl: url });
-  assert.match(sudZh, /连续存活 14 词.*死于「garak」/);
+  const sudZh = Engine.buildShareText({ mode: 'sudden', survived: 14, killedBy: 'Hermès', lang: 'zh', duelUrl: url });
+  assert.match(sudZh, /连续存活 14 词.*死于「Hermès」/);
 
   const blitzEn = Engine.buildShareText({ mode: 'blitz', marks: [true, true, true, true], points: 1600, maxCombo: 6, lang: 'en', duelUrl: url });
   assert.match(blitzEn, /Cleared 4 traps in 60s.*1600 pts/);
 
   const warsZh = Engine.buildShareText({
     mode: 'wars',
-    alignment: { creatorPct: 40, rebelPct: 60, archetype: { emoji: '🏴‍☠️', en: 'Chaos Rebel', zh: '开源江湖反骨仔' }, hillWord: 'kubectl', hillZh: 'kube-cuddle' },
+    alignment: { creatorPct: 40, rebelPct: 60, archetype: { emoji: '🏴‍☠️', en: 'Chaos Rebel', zh: '开源江湖反骨仔' }, hillWord: 'SQL', hillZh: 'S-Q-L' },
     lang: 'zh',
     duelUrl: url,
   });
-  assert.match(warsZh, /开源江湖反骨仔[\s\S]*kubectl/);
+  assert.match(warsZh, /开源江湖反骨仔[\s\S]*SQL/);
 });
