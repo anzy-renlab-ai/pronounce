@@ -41,8 +41,15 @@ def slugify(word: str) -> str:
     # C# and mismatches the canonical /word/ page slug (c--). See README §Contributing.
     return re.sub(r"[^a-z0-9._-]", "-", word.lower())
 
+def normalize_for_tts(text: str) -> str:
+    """Lowercase 2+ consecutive ALL-CAPS stress markers so macOS Samantha speaks
+    them as syllables instead of spelling them out letter-by-letter, while
+    preserving single-letter acronyms (G P T, S Q L)."""
+    return re.sub(r"\b[A-Z]{2,}\b", lambda m: m.group(0).lower(), text)
+
 def build_body(resp: str, alts: list[str]) -> str:
     """Same logic as bin/say-it build_audible_body in default mode."""
+    resp = normalize_for_tts(resp)
     parts = []
     for i in range(TIMES):
         parts.append(resp + ".")
@@ -51,7 +58,7 @@ def build_body(resp: str, alts: list[str]) -> str:
     body = " ".join(parts)
     for a in alts:
         if not a: continue
-        body += f" {PAUSE_INTER} or: {a}."
+        body += f" {PAUSE_INTER} or: {normalize_for_tts(a)}."
     return body
 
 def body_stamp(body: str) -> str:

@@ -123,6 +123,10 @@ tts_report() {
 
 tts_speak() {
   local _text="$1" _rate="${2:-$RATE}" _err="" _rc=0
+  # Lowercase 2+ consecutive ALL-CAPS stress markers (e.g. SAH, AR, VET) so TTS
+  # reads them as syllables instead of spelling them out letter-by-letter, while
+  # keeping single-letter acronyms (G P T, S Q L) uppercase.
+  _text="$(printf '%s' "$_text" | perl -pe 's/\b([A-Z]{2,})\b/lc($1)/ge')"
   # `[[slnc N]]` pause markup is macOS `say`-only; on espeak/PowerShell it would
   # be spoken/garbled as literal text. Strip it for every non-`say` backend.
   [[ "$TTS_BACKEND" != say ]] && _text="$(printf '%s' "$_text" | sed -E 's/\[\[[^]]*\]\]//g')"
@@ -153,6 +157,7 @@ tts_speak() {
 # Saves the rendered audio to a file. AIFF on macOS, WAV elsewhere.
 tts_save() {
   local _text="$1" _out="$2" _err="" _rc=0
+  _text="$(printf '%s' "$_text" | perl -pe 's/\b([A-Z]{2,})\b/lc($1)/ge')"
   [[ "$TTS_BACKEND" != say ]] && _text="$(printf '%s' "$_text" | sed -E 's/\[\[[^]]*\]\]//g')"
   case "$TTS_BACKEND" in
     say)        _err="$(say -v "$VOICE" -r "$RATE" -o "$_out" "$_text" 2>&1 >/dev/null)" || _rc=$? ;;

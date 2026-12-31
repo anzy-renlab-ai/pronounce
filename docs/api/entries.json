@@ -30152,7 +30152,7 @@
 {
   "word": "GNM",
   "ipa": "/ˈdʒiːnoʊm/",
-  "respelling_us": "JEE nome",
+  "respelling_us": "genome",
   "alt_ipa": [],
   "alt_respelling_us": [],
   "source_url": "https://github.com/google/GNM/blob/main/README.md",
@@ -30162,7 +30162,7 @@
   "notes": "Google's open-source 3D parametric human model ecosystem: GNM Head, and GNM Prediction, released 2026-12-17 (3,228 stars on GitHub and #1 on GitHub trending on 2026-12-20). GNM stands for Generative aNthropometric Model, and the README states the reading itself: \"GNM - pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome.\" Say the word \"genome\" — JEE-nome — not the letters G-N-M and not \"gunm\".",
   "audio_url": "https://pronounce.renlab.ai/audio/gnm.mp3",
   "url": "https://pronounce.renlab.ai/word/gnm",
-  "date_modified": "2026-12-20"
+  "date_modified": "2026-12-31"
 },
 {
   "word": "Gemini Helium",
@@ -30287,17 +30287,17 @@
 {
   "word": "Helvetica",
   "ipa": "/hɛlˈvɛtɪkə/",
-  "respelling_us": "hel VET ih kuh",
+  "respelling_us": "hel VET uh kuh",
   "alt_ipa": [],
   "alt_respelling_us": [],
   "source_url": "https://en.wiktionary.org/wiki/Helvetica",
   "source_label": "Wiktionary — Helvetica: /hɛlˈvɛ.tɪ.kə/",
   "category": "product",
   "confidence": "community-consensus",
-  "notes": "The ubiquitous neo-grotesque sans-serif typeface designed in 1957 by Max Miedinger and Eduard Hoffmann at Haas Type Foundry (Latin for \"Swiss\") and the namesake of Shellvetica (a Unix-like OS running inside a TrueType font, 1,341 points on Hacker News on 2026-12-23). Wiktionary gives /hɛlˈvɛ.tɪ.kə/ — stress the second syllable VET with a hard t (\"hel VET ih kuh\"), not \"HEL veh tih kuh\", not \"hel veh TEE kuh\", and not \"hel VEE shuh\" (which is Helvetia, Switzerland).",
+  "notes": "The ubiquitous neo-grotesque sans-serif typeface designed in 1957 by Max Miedinger and Eduard Hoffmann at Haas Type Foundry (Latin for \"Swiss\") and the namesake of Shellvetica (a Unix-like OS running inside a TrueType font, 1,341 points on Hacker News on 2026-12-23). Wiktionary gives /hɛlˈvɛ.tɪ.kə/ — stress the second syllable VET with a hard t (\"hel VET uh kuh\"), not \"HEL veh tih kuh\", not \"hel veh TEE kuh\", and not \"hel VEE shuh\" (which is Helvetia, Switzerland).",
   "audio_url": "https://pronounce.renlab.ai/audio/helvetica.mp3",
   "url": "https://pronounce.renlab.ai/word/helvetica",
-  "date_modified": "2026-12-25"
+  "date_modified": "2026-12-31"
 },
 {
   "word": "Asahi Linux",
@@ -30347,14 +30347,14 @@
 {
   "word": "Kettu",
   "ipa": "/ˈkɛtuː/",
-  "respelling_us": "KEH too",
-  "alt_ipa": ["/ˈketːu/"],
-  "alt_respelling_us": ["KET too"],
+  "respelling_us": "KET too",
+  "alt_ipa": [],
+  "alt_respelling_us": [],
   "source_url": "https://en.wiktionary.org/wiki/kettu#Finnish",
   "source_label": "Wiktionary (Finnish) — kettu ('fox'): /ˈketːu/; KettuAI/Kettu (3,794★ GitHub)",
   "category": "tool",
   "confidence": "community-consensus",
-  "notes": "The open-source desktop and mobile workbench for running Claude Code, Codex, OpenCode, Pi, and 50+ AI coding agents side by side (github.com/KettuAI/Kettu, 3,794 stars on 2026-12-31, with an orange fox logo). Named after the Finnish word kettu ('fox'); Wiktionary gives Finnish /ˈketːu/ — stress the first syllable ('KEH too' or geminate 'KET too'), not 'keh TOO', not 'KEE too', and not 'KET yoo'.",
+  "notes": "The open-source desktop and mobile workbench for running Claude Code, Codex, OpenCode, Pi, and 50+ AI coding agents side by side (github.com/KettuAI/Kettu, 3,794 stars on 2026-12-31, with an orange fox logo). Named after the Finnish word kettu ('fox'); Wiktionary gives Finnish /ˈketːu/ — stress the first syllable ('KET too' (short e like 'kettle')), not 'keh TOO', not 'KEE too', and not 'KET yoo'.",
   "audio_url": "https://pronounce.renlab.ai/audio/kettu.mp3",
   "url": "https://pronounce.renlab.ai/word/kettu",
   "date_modified": "2026-12-31"

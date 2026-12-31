@@ -2012,7 +2012,7 @@ Thesys | /ˈθiː sɪs/ | THEE sis | product | creator-clarified | https://www.y
 Infisical | /ɪnˈfɪz ɪ kəl/ | in FIZ ickle | product | creator-clarified | https://www.youtube.com/watch?v=T9oFAxu_jAM
 Vega | /ˈveɪ ɡə/ | VAY guh | product | creator-clarified | https://www.youtube.com/watch?v=aNpavcLgR0U&t=5s
 Gemini Titanium | /ˈdʒɛmɪnaɪ taɪˈteɪniəm/ | jem in eye tie TAY nee um | product | community-consensus | https://dictionary.cambridge.org/us/pronunciation/english/titanium
-GNM | /ˈdʒiːnoʊm/ | JEE nome | product | creator-clarified | https://github.com/google/GNM/blob/main/README.md
+GNM | /ˈdʒiːnoʊm/ | genome | product | creator-clarified | https://github.com/google/GNM/blob/main/README.md
 Gemini Helium | /ˈdʒɛmɪnaɪ ˈhiːliəm/ | jem in eye HEE lee um | product | creator-clarified | https://www.youtube.com/watch?v=ZDYE_WrlS0M&t=7s
 Chicane | /ʃɪˈkeɪn/ | shih KANE | tool | community-consensus | https://www.dictionary.com/browse/chicane
 garak | /ˈɡæræk/ | GAIR ack | tool | creator-clarified | https://github.com/NVIDIA/garak/blob/main/FAQ.md#how-do-i-pronounce-garak
@@ -2021,8 +2021,8 @@ Ada | /ˈeɪdə/ | EY duh | product | community-consensus | https://www.dictiona
 Neutrino | /nuːˈtriːnoʊ/ | noo TREE noh | product | community-consensus | https://dictionary.cambridge.org/us/dictionary/english/neutrino
 Fermion | /ˈfɜːrmiɒn/ | FUR mee on | cs-term | community-consensus | https://dictionary.cambridge.org/us/dictionary/english/fermion
 Argus | /ˈɑːrɡəs/ | AR gus | tool | community-consensus | https://www.dictionary.com/browse/argus
-Helvetica | /hɛlˈvɛtɪkə/ | hel VET ih kuh | product | community-consensus | https://en.wiktionary.org/wiki/Helvetica
+Helvetica | /hɛlˈvɛtɪkə/ | hel VET uh kuh | product | community-consensus | https://en.wiktionary.org/wiki/Helvetica
 Asahi Linux | /ɑːˈsɑːhi ˈlɪnəks/ | ah SAH hee LIN uks | product | creator-clarified | https://www.youtube.com/watch?v=COlvP4hODpY&t=35s
 MAGI | /ˈmeɪdʒaɪ/ | MAY jye | product | community-consensus | https://dictionary.cambridge.org/us/dictionary/english/magi
 Hyphanet | /ˈhaɪfənɛt/ | HYE fuh net | project | community-consensus | https://dictionary.cambridge.org/us/dictionary/english/hypha
-Kettu | /ˈkɛtuː/ | KEH too | tool | community-consensus | https://en.wiktionary.org/wiki/kettu#Finnish
+Kettu | /ˈkɛtuː/ | KET too | tool | community-consensus | https://en.wiktionary.org/wiki/kettu#Finnish
