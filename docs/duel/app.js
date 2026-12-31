@@ -10,8 +10,8 @@
   var TEAM_PRESETS = {
     ai: {
       en: 'AI Lab Onboarding',
-      zh: 'AI 算法组早会防社死考卷',
-      slugs: ['arxiv', 'claude', 'garak', 'gnm', 'neutrino', 'fermion', 'lecun', 'karpathy'],
+      zh: 'AI 热门词早会防社死考卷',
+      slugs: ['claude', 'gemini', 'nvidia', 'anthropic', 'qwen', 'kettu', 'llama', 'ollama'],
     },
     frontend: {
       en: 'Frontend Crew Quiz',
@@ -38,7 +38,7 @@
         boss: { icon: '⚔️', name: 'Boss Battle', sub: 'HP tug-of-war vs savage AI Bosses', pill: 'HOT' },
         sudden: { icon: '💀', name: 'Sudden Death', sub: '1 HP endless · clock speeds up', pill: '1 HP' },
         blitz: { icon: '⏱️', name: '60s Blitz', sub: 'Auto-play A→B · Fever ×4 combo', pill: '60s' },
-        wars: { icon: '🔥', name: 'Holy Wars', sub: 'GIF / SQL / kubectl camp split', pill: 'VOTE' },
+        wars: { icon: '🔥', name: 'Holy Wars', sub: 'GIF / SQL / JSON / Linux camp split', pill: 'VOTE' },
         classic: { icon: '🎧', name: 'Classic 10 / Speak Mic', sub: 'Today\'s 10 + 6 themed decks + voice mode', pill: '6 DECKS' },
       },
       bossHeroTitle: 'Defeat the Pedantic Boss',
@@ -53,7 +53,7 @@
       startBlitz: '⏱️ Start 60s Blitz',
       blitzBest: function (n) { return '⚡ Your High Score: ' + n + ' pts'; },
       warsHeroTitle: 'Pick Your Hill to Die On',
-      warsHeroSub: '10 legendary developer pronunciation wars (SQL, kubectl, regex, sudo, trie, daemon…). Vote blind by ear and get your Purist vs Rebel alignment.',
+      warsHeroSub: '10 legendary pronunciation wars (GIF, SQL, JSON, Linux, regex, sudo…). Vote blind by ear and get your Purist vs Rebel alignment.',
       startWars: '🔥 Enter Holy Wars',
       classicHeroTitle: 'Two clips. One is real.',
       classicHeroSub: 'Listen to how everyone says it wrong vs. how the creator says it. Play Today\'s 10 or pick any of 6 decks — then send a Live Ghost 1v1 link.',
@@ -62,12 +62,12 @@
       modeEar: '🎧 Ear Duel',
       modeSpeak: '🎤 Speak Mode',
       decks: {
-        ai: { icon: '🤖', name: 'AI Frontier', desc: 'arXiv, Claude, Gemini, NCCL, Paseo…' },
+        ai: { icon: '🤖', name: 'AI Frontier', desc: 'Claude, Gemini, Nvidia, Anthropic, Qwen…' },
         papers: { icon: '📜', name: 'Papers & Legends', desc: 'Dijkstra, Euler, Fréchet, LeCun, Neutrino…' },
-        fresh: { icon: '✨', name: '2026 OSS Traps', desc: 'garak, Argus, Helvetica, Traefik, Godot…' },
-        wars: { icon: '🔥', name: 'Holy Wars', desc: 'SQL, kubectl, regex, sudo, trie, daemon…' },
-        daily: { icon: '💼', name: 'Workplace Traps', desc: 'Cache, Queue, Suite, Niche, Colonel…' },
-        dev: { icon: '⚡', name: 'Dev Hell', desc: 'nginx, Vite, Iosevka, Pkl, Guix, Tcl…' },
+        fresh: { icon: '✨', name: '2026 Hot Tools', desc: 'Kettu, Argus, Helvetica, Godot, Svelte…' },
+        wars: { icon: '🔥', name: 'Holy Wars', desc: 'GIF, SQL, JSON, Linux, regex, sudo…' },
+        daily: { icon: '💼', name: 'Everyday Traps', desc: 'Adobe, Cache, Meme, Excel, Queue, Suite…' },
+        dev: { icon: '⚡', name: 'Dev Classics', desc: 'nginx, Vite, LaTeX, Django, Debian…' },
         mix: { icon: '🎲', name: '120-Word Chaos Mix', desc: '10 random traps across the entire 120-word arena' },
       },
       rivalKicker: '⚔️ LIVE 1v1 GHOST CHALLENGE',
@@ -155,14 +155,14 @@
       builderTitle: '🧪 Team Roast Quiz Builder',
       builderSub: 'Pick 5–12 trap words your coworkers mispronounce, name the exam, and drop the link in Slack or WeChat.',
       builderTitlePh: 'Quiz title (e.g. Frontend Onboarding Roast)',
-      builderSearchPh: 'Search 120 trap words (kubectl, garak, Dijkstra…)',
+      builderSearchPh: 'Search 120 trap words (Claude, Gemini, Adobe, Kettu…)',
       builderPlay: '▶ Preview Quiz',
       builderCopy: '⚔️ Copy Team Link',
       builderNeed5: 'Pick at least 5 words first!',
       builderCopied: 'Team Roast quiz link copied — drop it in your team chat!',
       customKicker: '🧪 CUSTOM TEAM ROAST EXAM',
       customAccept: '▶ Take This Team Exam',
-      footerHtml: 'Built on <a href="/">Pronounce</a> (2,020 sourced dev words) · <a href="https://github.com/anzy-renlab-ai/pronounce" target="_blank" rel="noopener">GitHub</a>',
+      footerHtml: 'Built on <a href="/">Pronounce</a> (2,024 sourced words) · <a href="https://github.com/anzy-renlab-ai/pronounce" target="_blank" rel="noopener">GitHub</a>',
     },
     zh: {
       brand: '发音对不对！',
@@ -171,7 +171,7 @@
         boss: { icon: '⚔️', name: 'BOSS 死斗', sub: '与毒舌架构师/面试官血条互殴', pill: '热门' },
         sudden: { icon: '💀', name: '一命地狱', sub: '1 滴血无尽闯关 · 语速倒计时狂飙', pill: '1HP' },
         blitz: { icon: '⏱️', name: '60秒极速', sub: '自动连播 A→B · 最高 4 倍狂热', pill: '60s' },
-        wars: { icon: '🔥', name: '千古圣战', sub: 'SQL/kubectl/regex 测正统还是反骨', pill: '投票' },
+        wars: { icon: '🔥', name: '千古圣战', sub: 'GIF/SQL/JSON/Linux 测正统还是反骨', pill: '投票' },
         classic: { icon: '🎧', name: '经典 10 题 · 麦克风', sub: '今日 10 题 + 6 大专场 + 张嘴挑战', pill: '6专场' },
       },
       bossHeroTitle: '干翻毒舌 BOSS，还是当场社死？',
@@ -186,7 +186,7 @@
       startBlitz: '⏱️ 开冲 60 秒极速',
       blitzBest: function (n) { return '⚡ 你的 60 秒最高纪录：' + n + ' 分'; },
       warsHeroTitle: '全网神仙打架，你死守哪个阵营？',
-      warsHeroSub: '10 个程序员吵了十年的发音圣战（SQL、kubectl、regex、sudo、trie、daemon…），盲听选边，看全球开发者投票分裂比！',
+      warsHeroSub: '10 个全网吵了十年的发音圣战（GIF、SQL、JSON、Linux、regex、sudo…），盲听选边，看全球玩家投票分裂比！',
       startWars: '🔥 进入圣战投票',
       classicHeroTitle: '两段发音，只有一个是真的',
       classicHeroSub: '盲听对比“大家天天念错的翻车音”和“作者实锤的标准音”，打完把你的实时幽灵战书甩给朋友 1v1 竞速！',
@@ -195,12 +195,12 @@
       modeEar: '🎧 盲听 PK（全端秒玩）',
       modeSpeak: '🎤 张嘴挑战（麦克风）',
       decks: {
-        ai: { icon: '🤖', name: 'AI 圈不翻车', desc: 'arXiv, Claude, Gemini, NCCL, Paseo…' },
+        ai: { icon: '🤖', name: 'AI 顶流不翻车', desc: 'Claude, Gemini, Nvidia, Anthropic, Qwen…' },
         papers: { icon: '📜', name: '论文大佬与数学地狱', desc: 'Dijkstra, Euler, Fréchet, LeCun, Neutrino…' },
-        fresh: { icon: '✨', name: '2026 新词开源坑', desc: 'garak, Argus, Helvetica, Traefik, Godot…' },
-        wars: { icon: '🔥', name: '千古圣战词库', desc: 'SQL, kubectl, regex, sudo, trie, daemon…' },
-        daily: { icon: '💼', name: '职场日常防社死', desc: 'Cache, Queue, Suite, Niche, Colonel…' },
-        dev: { icon: '⚡', name: '硬核程序员地狱', desc: 'nginx, Vite, Iosevka, Pkl, Guix, Tcl…' },
+        fresh: { icon: '✨', name: '2026 爆火新词', desc: 'Kettu, Argus, Helvetica, Godot, Svelte…' },
+        wars: { icon: '🔥', name: '千古圣战词库', desc: 'GIF, SQL, JSON, Linux, regex, sudo…' },
+        daily: { icon: '💼', name: '人人必见日常坑', desc: 'Adobe, Cache, Meme, Excel, Queue, Suite…' },
+        dev: { icon: '⚡', name: '经典开发工具', desc: 'nginx, Vite, LaTeX, Django, Debian…' },
         mix: { icon: '🎲', name: '120 词全库大乱斗', desc: '从全部 120 个高社死词里随机狂抽 10 题' },
       },
       rivalKicker: '⚔️ 好友实时幽灵 1v1 战书',
@@ -288,14 +288,14 @@
       builderTitle: '🧪 30 秒定制团队防社死考卷',
       builderSub: '勾 5–12 个你们组天天念错的词，起个毒舌考卷名，生成链接直接甩进飞书/微信群！',
       builderTitlePh: '考卷名称（如：前端组早会防社死考卷）',
-      builderSearchPh: '搜索 120 个社死词（kubectl / garak / 欧拉…）',
+      builderSearchPh: '搜索 120 个社死词（Claude / Gemini / Adobe / Kettu…）',
       builderPlay: '▶ 立刻试考',
       builderCopy: '⚔️ 复制考卷链接',
       builderNeed5: '请先至少选满 5 个词！',
       builderCopied: '定制考卷链接已复制，快甩进工作群！',
       customKicker: '🧪 团队定制防社死考卷',
       customAccept: '▶ 接受这份考卷',
-      footerHtml: '词库源自开源项目 <a href="/zh">Pronounce</a>（2,020 词） · <a href="https://github.com/anzy-renlab-ai/pronounce" target="_blank" rel="noopener">GitHub</a>',
+      footerHtml: '词库源自开源项目 <a href="/zh">Pronounce</a>（2,024 词） · <a href="https://github.com/anzy-renlab-ai/pronounce" target="_blank" rel="noopener">GitHub</a>',
     },
   };
 
@@ -366,7 +366,7 @@
     // Team Roast Builder state
     builderTitle: '',
     builderQuery: '',
-    builderSlugs: ['garak', 'kubectl', 'nginx', 'arxiv', 'dijkstra', 'parquet', 'cache', 'vite'],
+    builderSlugs: ['claude', 'gemini', 'adobe', 'nvidia', 'gif', 'cache', 'linux', 'kettu'],
   };
 
   try {
@@ -1748,7 +1748,7 @@
         (state.rival ? '<button class="text-link-btn" id="send-rematch" style="margin-top:10px;color:var(--lime);">' + esc(t().rematchBtn) + '</button>' : '') +
         '<div class="repo-cta">' +
           '<div class="repo-cta-title"><span>' + esc(t().repoCtaTitle) + '</span></div>' +
-          '<code>brew install anzy-renlab-ai/tap/say-it && say-it garak</code>' +
+          '<code>brew install anzy-renlab-ai/tap/say-it && say-it Kettu</code>' +
           '<a href="https://github.com/anzy-renlab-ai/pronounce" target="_blank" rel="noopener">' + esc(t().repoCtaLink) + '</a>' +
         '</div>' +
         '<div class="autopsy-list">' +

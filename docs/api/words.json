@@ -2021,5 +2021,6 @@
   {"word": "Helvetica", "slug": "helvetica", "category": "product", "confidence": "community-consensus"},
   {"word": "Asahi Linux", "slug": "asahi-linux", "category": "product", "confidence": "creator-clarified"},
   {"word": "MAGI", "slug": "magi", "category": "product", "confidence": "community-consensus"},
-  {"word": "Hyphanet", "slug": "hyphanet", "category": "project", "confidence": "community-consensus"}
+  {"word": "Hyphanet", "slug": "hyphanet", "category": "project", "confidence": "community-consensus"},
+  {"word": "Kettu", "slug": "kettu", "category": "tool", "confidence": "community-consensus"}
 ]

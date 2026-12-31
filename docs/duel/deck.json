@@ -2340,25 +2340,25 @@
     ]
   },
   {
-    "slug": "chicane",
+    "slug": "kettu",
     "deck": "fresh",
-    "word": "Chicane",
-    "ipa": "/ʃɪˈkeɪn/",
-    "realAudio": "audio/chicane-real.mp3",
-    "trapAudio": "audio/chicane-trap.mp3",
-    "realEn": "\"shih-KANE\" (sh + cane)",
-    "trapEn": "\"chih-KAHN\" / \"CHICK-ane\"",
-    "realZh": "shih-KANE（像 sh + cane）",
-    "trapZh": "chih-KAHN（奇坎）",
-    "receiptEn": "Manifold's AI security decoy proxy — named after the S-bend on racetracks: French 'ch' = sh, rhymes with 'cane'.",
-    "receiptZh": "AI 攻击诱饵代理，词源是赛车场减速弯道，法语借词 ch 读 sh，押韵 cane，读 shih-KANE。",
-    "badgeEn": "Cambridge US",
-    "badgeZh": "剑桥美音",
-    "sourceUrl": "/word/chicane",
+    "word": "Kettu",
+    "ipa": "/ˈkɛtuː/",
+    "realAudio": "audio/kettu-real.mp3",
+    "trapAudio": "audio/kettu-trap.mp3",
+    "realEn": "\"KEH-too\" (Finnish for fox, stress 1st)",
+    "trapEn": "\"keh-TOO\" / \"KEE-too\"",
+    "realZh": "KEH-too（芬兰语“狐狸”，重音在首）",
+    "trapZh": "keh-TOO / KEE-too（重音偏后）",
+    "receiptEn": "Viral multi-agent coding workbench (KettuAI/Kettu, orange fox logo). Named after Finnish kettu ('fox') — stress the first syllable: KEH-too.",
+    "receiptZh": "爆火的开源多 Agent 编码工作台（橘色狐狸 Logo），源自芬兰语 kettu（狐狸），重音在首音节 KEH-too，不是 keh-TOO。",
+    "badgeEn": "Finnish Origin",
+    "badgeZh": "芬兰原音",
+    "sourceUrl": "/word/kettu",
     "speakAccept": [
-      "chicane",
-      "shih kane",
-      "she kane"
+      "kettu",
+      "keh too",
+      "ket too"
     ]
   },
   {

@@ -2025,3 +2025,4 @@ Helvetica | /hɛlˈvɛtɪkə/ | hel VET ih kuh | product | community-consensus |
 Asahi Linux | /ɑːˈsɑːhi ˈlɪnəks/ | ah SAH hee LIN uks | product | creator-clarified | https://www.youtube.com/watch?v=COlvP4hODpY&t=35s
 MAGI | /ˈmeɪdʒaɪ/ | MAY jye | product | community-consensus | https://dictionary.cambridge.org/us/dictionary/english/magi
 Hyphanet | /ˈhaɪfənɛt/ | HYE fuh net | project | community-consensus | https://dictionary.cambridge.org/us/dictionary/english/hypha
+Kettu | /ˈkɛtuː/ | KEH too | tool | community-consensus | https://en.wiktionary.org/wiki/kettu#Finnish

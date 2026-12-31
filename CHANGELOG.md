@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.58.0 — 2026-12-31
+
+**Kettu (3,794★ multi-agent coding workbench) + hot-word front-loading for Say-It Duel.**
+1 new entry (2,024 total): Kettu.
+
+- **Kettu** /ˈkɛtuː/ "KEH too" (alt Finnish /ˈketːu/ "KET too") — the open-source desktop and mobile workbench for running Claude Code, Codex, OpenCode, Pi, and 50+ AI coding agents side by side (`github.com/KettuAI/Kettu`, 3,794 stars on 2026-12-31, with an orange fox logo). Named after the Finnish word *kettu* ("fox"); Wiktionary gives Finnish `/ˈketːu/` — stress the first syllable (`KEH too` / `KET too`), not `keh TOO`, `KEE too`, or `KET yoo`.
+- Updated `Say-It Duel Arena` (`docs/duel/`) and `README.md` hero showcase to lead with universally recognized high-mispronunciation words (**Claude**, **Gemini**, **Nvidia**, **Adobe**, **GIF**, **Cache**, **Meme**, **Excel**, **Linux**, **Kettu**) instead of obscure DevOps/CLI names on the first screen.
+
 ## v2.57.0 — 2026-12-29
 
 **Asahi Linux (founder-spoken), Sand.ai's MAGI-2, and Hyphanet.**

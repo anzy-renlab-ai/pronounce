@@ -30343,5 +30343,20 @@
   "audio_url": "https://pronounce.renlab.ai/audio/hyphanet.mp3",
   "url": "https://pronounce.renlab.ai/word/hyphanet",
   "date_modified": "2026-12-29"
+},
+{
+  "word": "Kettu",
+  "ipa": "/ˈkɛtuː/",
+  "respelling_us": "KEH too",
+  "alt_ipa": ["/ˈketːu/"],
+  "alt_respelling_us": ["KET too"],
+  "source_url": "https://en.wiktionary.org/wiki/kettu#Finnish",
+  "source_label": "Wiktionary (Finnish) — kettu ('fox'): /ˈketːu/; KettuAI/Kettu (3,794★ GitHub)",
+  "category": "tool",
+  "confidence": "community-consensus",
+  "notes": "The open-source desktop and mobile workbench for running Claude Code, Codex, OpenCode, Pi, and 50+ AI coding agents side by side (github.com/KettuAI/Kettu, 3,794 stars on 2026-12-31, with an orange fox logo). Named after the Finnish word kettu ('fox'); Wiktionary gives Finnish /ˈketːu/ — stress the first syllable ('KEH too' or geminate 'KET too'), not 'keh TOO', not 'KEE too', and not 'KET yoo'.",
+  "audio_url": "https://pronounce.renlab.ai/audio/kettu.mp3",
+  "url": "https://pronounce.renlab.ai/word/kettu",
+  "date_modified": "2026-12-31"
 }
 ]
