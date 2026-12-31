@@ -7,18 +7,38 @@ on:
       - 'docs/sitemap.xml'
       - 'docs/sitemap-seo.xml'
       - 'docs/sitemap-zh.xml'
-      - 'docs/sitemap-images.xml'
       - 'tools/indexnow-submit.sh'
-  schedule:
-    - cron: '0 6 * * *'   # daily 06:00 UTC
   workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Submission mode (only-new | git-diff | force-full)'
+        required: false
+        default: 'only-new'
 
 jobs:
   ping:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Submit URLs to Bing + Yandex
-        run: bash tools/indexnow-submit.sh --only-new
+        with:
+          fetch-depth: 20
+      - name: Restore IndexNow dedup cache
+        uses: actions/cache@v4
+        with:
+          path: .indexnow
+          key: indexnow-state-${{ github.sha }}
+          restore-keys: |
+            indexnow-state-
+      - name: Submit newly added URLs to Bing + Yandex
+        run: |
+          if [[ "${{ github.event_name }}" == "push" ]]; then
+            bash tools/indexnow-submit.sh --git-diff "${{ github.event.before }}..${{ github.sha }}"
+          elif [[ "${{ inputs.mode }}" == "force-full" ]]; then
+            bash tools/indexnow-submit.sh --force-full
+          elif [[ "${{ inputs.mode }}" == "git-diff" ]]; then
+            bash tools/indexnow-submit.sh --git-diff
+          else
+            bash tools/indexnow-submit.sh --only-new
+          fi
         env:
           SITE_URL: https://pronounce.renlab.ai

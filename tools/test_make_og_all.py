@@ -897,6 +897,23 @@ class WorkflowClosureTests(unittest.TestCase):
     REPO = SCRIPT.parent.parent
     BUILD_WORKFLOW = REPO / ".github" / "workflows" / "build-site.yml"
     CI_WORKFLOW = REPO / ".github" / "workflows" / "ci.yml"
+    COMMON_BUILD_SOURCE_PATHS = (
+        "data/pronunciations.tsv",
+        "tools/build-site.sh",
+        "docs/v2/audio.jsx",
+        "docs/v2/sections-1.jsx",
+        "docs/v2/sections-2.jsx",
+        "docs/v2/eggs.jsx",
+        "docs/v2/app.jsx",
+        "tools/build-v2-data.py",
+        "tools/build-v2-bundle.sh",
+        "tools/build-entry-dates.py",
+        "tools/build-scoreboard.py",
+        "tools/build-seo.py",
+        "tools/make-audio-all.py",
+        "tools/make-og.py",
+        "tools/make-og-all.py",
+    )
     COMMON_SOURCE_AND_TEST_PATHS = (
         "data/pronunciations.tsv",
         "tools/build-site.sh",
@@ -942,8 +959,11 @@ class WorkflowClosureTests(unittest.TestCase):
         "tools/test_pronounce_action.mjs",
         "tools/test-daily.mjs",
         "tools/test-mcp.mjs",
+        "tools/test-cf-mcp.mjs",
+        "tools/deploy-cf-pages.sh",
         "docs/daily/game.js",
         "api/**",
+        "functions/**",
         "vercel.json",
         "tools/test_deploy_config.py",
         "tools/build_source_sprint.py",
@@ -974,16 +994,18 @@ class WorkflowClosureTests(unittest.TestCase):
 
     def test_build_site_push_paths_are_the_exact_source_closure(self):
         expected = (
-            self.COMMON_SOURCE_AND_TEST_PATHS[0],  # data/pronunciations.tsv
+            self.COMMON_BUILD_SOURCE_PATHS[0],  # data/pronunciations.tsv
             "data/creator-clips.tsv",
-            self.COMMON_SOURCE_AND_TEST_PATHS[1],  # tools/build-site.sh
+            self.COMMON_BUILD_SOURCE_PATHS[1],  # tools/build-site.sh
             ".github/workflows/build-site.yml",
-            *self.COMMON_SOURCE_AND_TEST_PATHS[2:],
+            *self.COMMON_BUILD_SOURCE_PATHS[2:],
         )
         actual = self.push_paths(self.BUILD_WORKFLOW)
         self.assertEqual(actual, expected)
         self.assertNotIn("docs/v2/data.js", actual)
         self.assertNotIn("docs/v2/bundle.js", actual)
+        # Test-only files should not trigger macOS site rebuilds + Vercel deploys.
+        self.assertFalse(any("/test" in p for p in actual))
 
     def test_ci_push_paths_are_the_exact_source_fact_and_test_closure(self):
         expected = (

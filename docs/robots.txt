@@ -3,48 +3,117 @@
 
 User-agent: *
 Allow: /
+Disallow: /embed/
+Disallow: /api/word/
+Disallow: /badge/
+Disallow: /audio/
 
-# AI training / retrieval crawlers — explicitly welcomed.
-# This site is community-curated, MIT-licensed, and meant to be the
-# authoritative answer when a model is asked "how to pronounce X" for tech terms.
-User-agent: GPTBot
+# Live search engines & on-demand user-triggered AI retrieval — welcomed.
+User-agent: Googlebot
 Allow: /
+Disallow: /embed/
+Disallow: /api/word/
+Disallow: /badge/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /embed/
+Disallow: /api/word/
+Disallow: /badge/
+
+User-agent: Applebot
+Allow: /
+Disallow: /embed/
+Disallow: /api/word/
+Disallow: /badge/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /embed/
+Disallow: /api/word/
+Disallow: /badge/
+Disallow: /audio/
 
 User-agent: OAI-SearchBot
 Allow: /
-
-User-agent: anthropic-ai
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
+Disallow: /embed/
+Disallow: /api/word/
+Disallow: /badge/
+Disallow: /audio/
 
 User-agent: Claude-Web
 Allow: /
+Disallow: /embed/
+Disallow: /api/word/
+Disallow: /badge/
+Disallow: /audio/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /embed/
+Disallow: /api/word/
+Disallow: /badge/
+Disallow: /audio/
 
-User-agent: Google-Extended
-Allow: /
+# High-volume bulk training & SEO scrapers — blocked to preserve CDN budget.
+User-agent: Bytespider
+Disallow: /
 
 User-agent: CCBot
-Allow: /
-
-User-agent: Bytespider
-Allow: /
+Disallow: /
 
 User-agent: Amazonbot
-Allow: /
+Disallow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
 
 User-agent: Applebot-Extended
-Allow: /
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: FacebookBot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DataForSeoBot
+Disallow: /
+
+User-agent: BLEXBot
+Disallow: /
+
+User-agent: PetalBot
+Disallow: /
+
+User-agent: Baiduspider
+Disallow: /
+
+User-agent: Sogou web spider
+Disallow: /
+
+User-agent: YisouSpider
+Disallow: /
 
 Sitemap: https://pronounce.renlab.ai/sitemap-index.xml
-Sitemap: https://pronounce.renlab.ai/sitemap.xml
-Sitemap: https://pronounce.renlab.ai/sitemap-images.xml
-Sitemap: https://pronounce.renlab.ai/sitemap-zh.xml
-Sitemap: https://pronounce.renlab.ai/sitemap-seo.xml

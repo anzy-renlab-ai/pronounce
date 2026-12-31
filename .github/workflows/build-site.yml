@@ -16,16 +16,11 @@ on:
       - 'tools/build-v2-data.py'
       - 'tools/build-v2-bundle.sh'
       - 'tools/build-entry-dates.py'
-      - 'tools/test_build_entry_dates.py'
       - 'tools/build-scoreboard.py'
       - 'tools/build-seo.py'
-      - 'tools/test_build_seo.py'
       - 'tools/make-audio-all.py'
       - 'tools/make-og.py'
       - 'tools/make-og-all.py'
-      - 'tools/test-v2-audio.mjs'
-      - 'tools/test_build_v2_data.py'
-      - 'tools/test_make_og_all.py'
   workflow_dispatch:
 
 concurrency:

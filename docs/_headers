@@ -1,0 +1,82 @@
+/
+  Cache-Control: public, max-age=600, s-maxage=3600, stale-while-revalidate=86400
+
+/browse
+  Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800
+
+/about
+  Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800
+
+/say/*
+  Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800
+
+/api/*
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, OPTIONS
+  Access-Control-Allow-Headers: Content-Type
+  Cache-Control: public, max-age=300, s-maxage=3600, stale-while-revalidate=86400
+
+/audio/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=604800, immutable
+
+/duel/audio/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=604800, immutable
+
+/og/*
+  Cache-Control: public, max-age=86400, s-maxage=604800, stale-while-revalidate=2592000
+
+/badge/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=86400, s-maxage=604800, stale-while-revalidate=2592000
+
+/embed/*
+  Cache-Control: public, max-age=86400, s-maxage=604800, stale-while-revalidate=2592000
+
+/word/*
+  Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800
+
+/zh/*
+  Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800
+
+/collection/*
+  Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800
+
+/compare/*
+  Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800
+
+/daily/*
+  Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800
+
+/duel/*
+  Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800
+
+/v2/*
+  Cache-Control: public, max-age=86400, s-maxage=604800, stale-while-revalidate=2592000
+
+/style.css
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/script.js
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/sw.js
+  Cache-Control: public, max-age=0, must-revalidate
+  Service-Worker-Allowed: /
+
+/manifest.webmanifest
+  Content-Type: application/manifest+json
+  Cache-Control: public, max-age=86400
+
+/sitemap*.xml
+  Content-Type: application/xml
+  Cache-Control: public, max-age=21600, s-maxage=86400
+
+/robots.txt
+  Content-Type: text/plain
+  Cache-Control: public, max-age=21600, s-maxage=86400
+
+/feed.atom
+  Content-Type: application/atom+xml
+  Cache-Control: public, max-age=3600

@@ -942,8 +942,7 @@ def emit_zh_word(e: dict, out_dir: Path, clips: dict[str, dict]) -> None:
             ("x-default", en_url),
         ],
     )
-    html += f'\n  <link rel="preload" as="audio" href="{SITE_URL}/audio/{slug}.mp3" type="audio/mpeg">\n'
-    html += f'  <script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>\n'
+    html += f'\n  <script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>\n'
     html += "</head>\n<body>\n"
     html += f'  <div class="gh-banner">⭐ <a href="https://github.com/{GH_REPO}">在 GitHub 给个 Star</a> — 社区维护的发音词典</div>\n'
     html += f"""  <nav class="topbar">

@@ -12,6 +12,7 @@
 /node_modules
 /.audit-audio
 .vercel
+.wrangler/
 
 .draft-*
 .indexnow/
